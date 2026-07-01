@@ -1,0 +1,56 @@
+{
+  "proyecto": "semillero_diosgenina_2026",
+  "actualizado": "2026-07-01",
+  "decks": [
+    {
+      "id": "fq",
+      "nombre": "Fisicoquímica",
+      "archivo": "fq.json",
+      "descripcion": "Solubilidad, hidrólisis ácida, extracción líquido-líquido, espectrofotometría, cinética",
+      "total_tarjetas": 59,
+      "orden": 1
+    },
+    {
+      "id": "bq",
+      "nombre": "Bioquímica",
+      "archivo": "bq.json",
+      "descripcion": "Ruta biosintética, saponinas, dioscorina, PPO, variabilidad interespecífica",
+      "total_tarjetas": 55,
+      "orden": 2
+    },
+    {
+      "id": "qo",
+      "nombre": "Química Orgánica",
+      "archivo": "qo.json",
+      "descripcion": "Estructura de diosgenina, mecanismo Baccou, hemisíntesis de Marker, estereoquímica",
+      "total_tarjetas": 55,
+      "orden": 3
+    },
+    {
+      "id": "qa",
+      "nombre": "Química Analítica",
+      "archivo": "qa.json",
+      "descripcion": "Validación, calibración, batch effect, estadística, criterios de sesión",
+      "total_tarjetas": 55,
+      "orden": 4
+    },
+    {
+      "id": "prot",
+      "nombre": "Protocolo y Práctica",
+      "archivo": "prot.json",
+      "descripcion": "Checkpoints operativos del laboratorio real, casos_problema de campo",
+      "total_tarjetas": 0,
+      "orden": 5,
+      "pendiente": true
+    },
+    {
+      "id": "int",
+      "nombre": "Casos Integradores",
+      "archivo": "int.json",
+      "descripcion": "Escenarios que cruzan los cuatro decks anteriores simultáneamente",
+      "total_tarjetas": 0,
+      "orden": 6,
+      "pendiente": true
+    }
+  ]
+}

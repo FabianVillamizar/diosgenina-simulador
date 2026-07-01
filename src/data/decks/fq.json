@@ -1,0 +1,1301 @@
+[
+  {
+    "id": "dio_fq_001",
+    "deck": "fisicoquimica",
+    "nivel": 1,
+    "tipo": "opcion_multiple",
+    "area": "solubilidad",
+    "pregunta": "Si mezclas aceite de cocina con agua y agitas fuerte, al dejarlo reposar el aceite vuelve a separarse en la superficie. Esta propiedad de una sustancia — mezclarse completamente con otra o no — se llama:",
+    "opciones": {
+      "A": "Solubilidad: la capacidad de un soluto para dispersarse uniformemente en un solvente hasta formar una fase homogénea",
+      "B": "Densidad: la relación entre la masa de una sustancia y el volumen que ocupa a una temperatura dada",
+      "C": "Viscosidad: la resistencia interna de un fluido a fluir cuando se le aplica una fuerza de corte",
+      "D": "Punto de ebullición: la temperatura a la que la presión de vapor de un líquido iguala la presión atmosférica externa"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "La solubilidad (A) es la capacidad de un soluto de dispersarse uniformemente en un solvente hasta formar una mezcla homogénea; el aceite y el agua no se disuelven porque tienen polaridades opuestas. La densidad (B) explica que el aceite flote arriba, no que no se mezcle. La viscosidad (C) mide resistencia al flujo, sin relación con miscibilidad. El punto de ebullición (D) no determina si dos líquidos se mezclan a temperatura ambiente.",
+    "hint": "Piensa en qué determina si dos líquidos terminan en una sola fase o en dos fases separadas.",
+    "conexion_protocolo": "Todo el protocolo es una cadena de decisiones de solubilidad: por qué el agua sirve para hidrolizar, por qué el DCM extrae la diosgenina liberada, por qué el EtOAc disuelve el residuo seco.",
+    "dato_extra": "El principio 'lo similar disuelve lo similar' lo formalizó Hildebrand en el siglo XX con su parámetro de solubilidad, pero los alquimistas ya lo aplicaban empíricamente siglos antes sin poder explicarlo.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": [
+      "dio_fq_005",
+      "dio_fq_009"
+    ]
+  },
+  {
+    "id": "dio_fq_002",
+    "deck": "fisicoquimica",
+    "nivel": 1,
+    "tipo": "opcion_multiple",
+    "area": "saponinas",
+    "pregunta": "Si agitas agua con jabón se forma espuma persistente, porque el jabón tiene una parte que 'ama' el agua y otra que la 'rechaza'. Las plantas producen una familia de moléculas con esa misma doble personalidad, usada como defensa contra hongos e insectos. Se llaman:",
+    "opciones": {
+      "A": "Alcaloides: compuestos nitrogenados básicos, frecuentemente con actividad farmacológica potente, como la cafeína o la morfina",
+      "B": "Saponinas: glucósidos anfifílicos con una aglicona lipofílica unida a azúcares hidrofílicos, capaces de formar espuma estable en agua",
+      "C": "Taninos: polifenoles que precipitan proteínas al formar puentes de hidrógeno múltiples con sus cadenas laterales",
+      "D": "Flavonoides: pigmentos polifenólicos responsables de buena parte del color amarillo, rojo o morado en flores y frutos"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Las saponinas (B) son glucósidos anfifílicos: aglicona lipofílica unida a azúcares hidrofílicos, con propiedades tensioactivas iguales a las del jabón. Los alcaloides (A) son nitrogenados básicos sin esta estructura anfifílica. Los taninos (C) precipitan proteínas por un mecanismo distinto, sin formar espuma. Los flavonoides (D) son pigmentos, no tensioactivos.",
+    "hint": "Piensa en qué tienen en común el jabón y esta familia de moléculas vegetales.",
+    "conexion_protocolo": "El índice espumante (IS) del protocolo mide exactamente esta propiedad tensioactiva — un proxy indirecto y semicuantitativo del contenido de saponinas.",
+    "dato_extra": "El nombre 'saponina' viene del latín sapo (jabón): las raíces de Saponaria officinalis se usaban literalmente como jabón natural en Europa antes del siglo XIX.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": [
+      "dio_fq_019"
+    ]
+  },
+  {
+    "id": "dio_fq_003",
+    "deck": "fisicoquimica",
+    "nivel": 1,
+    "tipo": "opcion_multiple",
+    "area": "diosgenina",
+    "pregunta": "Cuando le quitas los azúcares a una saponina esteroidal y te quedas solo con su núcleo estructural, obtienes:",
+    "opciones": {
+      "A": "Un flavonoide, un pigmento polifenólico sin relación estructural directa con los glucósidos esteroidales",
+      "B": "Un alcaloide, un compuesto nitrogenado básico que no deriva de la ruptura de enlaces glucosídicos",
+      "C": "La aglicona (sapogenina): el núcleo estructural que queda tras remover las cadenas de azúcar de un glucósido",
+      "D": "Un ácido graso, una cadena hidrocarbonada larga con un grupo carboxilo terminal"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "La aglicona o sapogenina (C) es la parte no-azucarada que queda tras hidrolizar un glucósido; la diosgenina es exactamente eso. A, B y D son familias químicas distintas sin esta relación estructural glucósido-aglicona.",
+    "hint": "Piensa en qué le queda a un glucósido después de que le quitas los azúcares.",
+    "conexion_protocolo": "Toda la etapa de hidrólisis del protocolo existe para producir exactamente esto: convertir las saponinas glicosiladas del tubérculo en diosgenina libre, extraíble con DCM.",
+    "dato_extra": "La diosgenina no existe como tal en el tubérculo vivo — se libera solo cuando se rompe artificialmente el enlace glucosídico con ácido.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_002"
+    ],
+    "desbloquea": [
+      "dio_fq_004",
+      "dio_fq_010"
+    ]
+  },
+  {
+    "id": "dio_fq_004",
+    "deck": "fisicoquimica",
+    "nivel": 1,
+    "tipo": "opcion_multiple",
+    "area": "hidrolisis",
+    "pregunta": "Cuando dejas leche cortarse con limón, el ácido rompe estructuras que mantenían unida a la proteína. La reacción química en la que el agua (o un ácido en medio acuoso) rompe un enlace entre dos moléculas se llama:",
+    "opciones": {
+      "A": "Oxidación: una reacción en la que una sustancia pierde electrones, cambiando su estado de oxidación",
+      "B": "Neutralización: la reacción entre un ácido y una base que produce una sal y agua",
+      "C": "Destilación: un método físico de separación basado en diferencias de punto de ebullición",
+      "D": "Hidrólisis: la ruptura de un enlace químico por reacción con agua, frecuentemente catalizada por ácido o base"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "Hidrólisis (D) es la ruptura de un enlace por reacción con agua, catalizada por ácido en este caso — el H+ ataca el oxígeno glucosídico y lo rompe. La oxidación (A) implica pérdida de electrones, no ruptura por agua. La neutralización (B) produce sal y agua a partir de ácido+base. La destilación (C) es separación física, no una reacción química.",
+    "hint": "El nombre de la reacción contiene la palabra griega para 'agua'.",
+    "conexion_protocolo": "El reflujo con H₂SO₄ 2N en iPrOH/H₂O 70:30 es exactamente esta reacción: hidrólisis ácida del enlace glucosídico de las saponinas.",
+    "dato_extra": "La misma reacción que corta la leche con limón (hidrólisis de la caseína) es, mecanísticamente, familia cercana de la que libera diosgenina de sus azúcares.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_003"
+    ],
+    "desbloquea": [
+      "dio_fq_010",
+      "dio_fq_022"
+    ]
+  },
+  {
+    "id": "dio_fq_005",
+    "deck": "fisicoquimica",
+    "nivel": 1,
+    "tipo": "opcion_multiple",
+    "area": "solventes",
+    "pregunta": "El agua, el alcohol y la acetona pueden disolver ciertas sustancias que la gasolina o el aceite mineral no disuelven, y viceversa. Los líquidos capaces de disolver otras sustancias, que no son agua, se agrupan bajo el nombre de:",
+    "opciones": {
+      "A": "Solventes orgánicos: compuestos basados en carbono, líquidos a temperatura ambiente, clasificados por su polaridad",
+      "B": "Ácidos fuertes: sustancias que se disocian completamente en agua liberando una alta concentración de H+",
+      "C": "Electrolitos: sustancias que conducen electricidad en solución acuosa al disociarse en iones",
+      "D": "Agentes oxidantes: sustancias que ganan electrones de otra especie durante una reacción redox"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Un solvente orgánico (A) es un compuesto de carbono, líquido, clasificado por su polaridad. Un ácido fuerte (B) puede o no ser buen solvente — su definición es sobre acidez. Un electrolito (C) conduce electricidad al disociarse en iones. Un agente oxidante (D) participa en redox, no es una categoría de solvente.",
+    "hint": "Piensa en qué tienen en común el alcohol, la acetona y el DCM, más allá de disolver cosas.",
+    "conexion_protocolo": "DCM, isopropanol y EtOAc — los tres solventes orgánicos del protocolo — se eligieron cada uno por su polaridad específica para una etapa distinta.",
+    "dato_extra": "El diclorometano (DCM) fue clasificado por la IARC como posible cancerígeno humano (grupo 2A) — de ahí la exigencia de campana extractora en el protocolo.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_001"
+    ],
+    "desbloquea": [
+      "dio_fq_009",
+      "dio_fq_011"
+    ]
+  },
+  {
+    "id": "dio_fq_006",
+    "deck": "fisicoquimica",
+    "nivel": 1,
+    "tipo": "opcion_multiple",
+    "area": "espectrofotometria",
+    "pregunta": "Un vaso de jugo de naranja concentrado bloquea más luz al pasar tu mano detrás de él que un vaso de agua con una gota de jugo. La medida de cuánta luz absorbe una solución coloreada, proporcional a su concentración, se llama:",
+    "opciones": {
+      "A": "Refracción: el cambio de dirección de la luz al pasar de un medio a otro con distinto índice óptico",
+      "B": "Absorbancia: la medida de cuánta luz de una longitud de onda específica es absorbida por una solución",
+      "C": "Turbidez: la dispersión de luz causada por partículas sólidas en suspensión dentro de un líquido",
+      "D": "Fluorescencia: la reemisión de luz a una longitud de onda distinta tras la absorción inicial de un fotón"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "La absorbancia (B) cuantifica cuánta luz absorbe una solución, proporcional a la concentración (Beer-Lambert) — base de todo el índice colorimétrico del protocolo. La refracción (A) es cambio de dirección de la luz, fenómeno distinto. La turbidez (C) mide dispersión por partículas en suspensión, no absorción molecular. La fluorescencia (D) es reemisión a otra longitud de onda, fenómeno adicional que la mayoría de compuestos no presenta.",
+    "hint": "Piensa en qué mide un espectrofotómetro cuando haces pasar luz por tu muestra.",
+    "conexion_protocolo": "La lectura final del protocolo — A430 tras la reacción de Baccou — es una medida de absorbancia, y de ella se calcula el índice colorimétrico IC.",
+    "dato_extra": "El ojo humano hace una versión burda de esto todo el tiempo: un té más oscuro 'absorbe' más luz visible que uno claro, aunque no lo cuantifiquemos.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": [
+      "dio_fq_012",
+      "dio_fq_020"
+    ]
+  },
+  {
+    "id": "dio_fq_007",
+    "deck": "fisicoquimica",
+    "nivel": 1,
+    "tipo": "opcion_multiple",
+    "area": "acido_base",
+    "pregunta": "El jugo de limón sabe agrio y puede quemar una herida abierta; el jabón de manos se siente resbaloso. La escala que mide qué tan ácida o básica es una solución acuosa se llama:",
+    "opciones": {
+      "A": "Densidad relativa: la razón entre la densidad de una sustancia y la del agua a la misma temperatura",
+      "B": "Conductividad: la capacidad de una solución de conducir corriente eléctrica gracias a sus iones disueltos",
+      "C": "pH: la escala logarítmica que mide la concentración de iones hidrógeno en una solución acuosa",
+      "D": "Molaridad: la concentración de una solución expresada en moles de soluto por litro de disolución"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "El pH (C) mide la concentración de H+ en escala logarítmica de 0 a 14. La densidad relativa (A) compara masas por volumen, sin relación con acidez. La conductividad (B) mide capacidad de conducir electricidad, relacionada pero no idéntica al pH. La molaridad (D) es una unidad de concentración general, no específica de H+.",
+    "hint": "Piensa en la escala de 0 a 14 que aparece en cualquier tira reactiva de piscina.",
+    "conexion_protocolo": "El protocolo trabaja en dos extremos de pH: fuertemente ácido durante la hidrólisis (H₂SO₄ 2N, pH<0) y neutro (6.5-7.0) tras la neutralización con NaHCO₃ antes de extraer con DCM.",
+    "dato_extra": "El pH de la hidrólisis del protocolo (H₂SO₄ 2N) es más ácido que el jugo gástrico humano, que ronda pH 1.5-3.5.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": [
+      "dio_fq_016"
+    ]
+  },
+  {
+    "id": "dio_fq_008",
+    "deck": "fisicoquimica",
+    "nivel": 1,
+    "tipo": "opcion_multiple",
+    "area": "extraccion",
+    "pregunta": "Si agitas aceite y agua con un poco de sal disuelta en un frasco, y luego lo dejas reposar, se forman dos capas separadas: si el compuesto que buscas era más soluble en el aceite, ahora está concentrado ahí y puedes separarlo del agua. Este método de separar un compuesto usando dos líquidos inmiscibles se llama:",
+    "opciones": {
+      "A": "Cromatografía: la separación de compuestos por diferencias de afinidad hacia una fase estacionaria sólida",
+      "B": "Filtración: la separación de un sólido de un líquido haciendo pasar la mezcla por un medio poroso",
+      "C": "Centrifugación: la separación de componentes de una mezcla según su densidad, mediante fuerza centrífuga",
+      "D": "Extracción líquido-líquido: el reparto de un compuesto entre dos fases líquidas inmiscibles, concentrándolo en la de mayor afinidad"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "La extracción líquido-líquido (D) aprovecha que un compuesto se reparte desigualmente entre dos fases inmiscibles, concentrándose donde es más soluble. La cromatografía (A) separa usando una fase estacionaria sólida, no dos líquidos. La filtración (B) separa sólidos de líquidos por tamaño de poro. La centrifugación (C) separa por densidad, útil para romper emulsiones pero no el mecanismo principal de extracción.",
+    "hint": "Piensa en las dos capas que se forman cuando agitas aceite y agua, y en dónde termina un compuesto que 'prefiere' el aceite.",
+    "conexion_protocolo": "Las tres extracciones de 25 mL de DCM tras la hidrólisis son exactamente esto: extracción L-L repetida para maximizar la recuperación de diosgenina hacia la fase orgánica.",
+    "dato_extra": "Hacer tres extracciones pequeñas recupera sistemáticamente más compuesto que una sola extracción grande con el mismo volumen total de solvente — una consecuencia matemática directa del coeficiente de distribución.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_001",
+      "dio_fq_005"
+    ],
+    "desbloquea": [
+      "dio_fq_013",
+      "dio_fq_022"
+    ]
+  },
+  {
+    "id": "dio_fq_009",
+    "deck": "fisicoquimica",
+    "nivel": 2,
+    "tipo": "opcion_multiple",
+    "area": "solubilidad",
+    "pregunta": "El parámetro de solubilidad de Hildebrand (δ) cuantifica la polaridad de un solvente en unidades de MPa^0.5. El DCM tiene δ≈20.2, valor intermedio entre el agua (δ≈47.8, muy polar) y el hexano (δ≈14.9, muy apolar). ¿Por qué esto hace del DCM un buen extractor de diosgenina tras la hidrólisis?",
+    "opciones": {
+      "A": "Porque su δ intermedio se aproxima al de la diosgenina, una aglicona moderadamente apolar, maximizando la afinidad soluto-solvente",
+      "B": "Porque cualquier solvente con δ numéricamente alto disuelve mejor compuestos orgánicos, sin excepción alguna",
+      "C": "Porque el DCM reacciona químicamente con la diosgenina, formando un complejo covalente soluble",
+      "D": "Porque el DCM es más denso que el agua, y por eso arrastra mecánicamente a la diosgenina hacia el fondo"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "El principio de Hildebrand (A) predice máxima solubilidad cuando los δ de soluto y solvente son cercanos — el δ de la diosgenina está cerca del δ del DCM. B es falso: un δ alto (como el agua) disolvería polares, no apolares. C es incorrecto: no hay reacción química, es disolución física. D confunde densidad (relevante para separar fases, no para solubilidad) con afinidad química.",
+    "hint": "Busca qué solvente tiene un δ numéricamente parecido al de la diosgenina, no el más polar ni el más denso.",
+    "conexion_protocolo": "Esta es la razón física exacta por la que el protocolo elige DCM y no agua para la extracción L-L tras la hidrólisis.",
+    "dato_extra": "El δ estimado de la diosgenina (~21.4 MPa^0.5) está notablemente cerca del δ del DCM (20.2) — una coincidencia útil que explica por qué este solvente funciona tan bien en la práctica.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_001",
+      "dio_fq_005"
+    ],
+    "desbloquea": [
+      "dio_fq_011",
+      "dio_fq_022"
+    ]
+  },
+  {
+    "id": "dio_fq_010",
+    "deck": "fisicoquimica",
+    "nivel": 2,
+    "tipo": "abierta",
+    "area": "hidrolisis",
+    "pregunta": "Explica, a nivel de mecanismo, qué le pasa exactamente al enlace O-glucosídico de una saponina cuando se somete a hidrólisis ácida (H₂SO₄ en medio acuoso-alcohólico).",
+    "respuesta_modelo": "El enlace O-glucosídico conecta la aglicona (diosgenina) con el primer azúcar de la cadena a través de un oxígeno. En medio ácido fuerte, un protón (H+) del H₂SO₄ protona ese oxígeno glicosídico, haciéndolo un mejor grupo saliente. El enlace C-O se rompe heterolíticamente, generando un intermediario oxocarbenio (catión estabilizado por resonancia con el oxígeno del anillo del azúcar) del lado del carbohidrato, mientras la aglicona queda libre con su oxígeno como -OH. El oxocarbenio del azúcar es luego atrapado por una molécula de agua, regenerando el azúcar libre. El resultado neto es la ruptura completa del glucósido en sus dos componentes: diosgenina (aglicona libre) y los monosacáridos que formaban la cadena. Este es esencialmente el mismo tipo de mecanismo SN1 que opera en la hidrólisis ácida de cualquier glucósido, desde la sacarosa hasta el almidón.",
+    "hint": "Piensa en qué le pasa al oxígeno del enlace cuando lo protonas, y qué tipo de intermediario cargado se forma del lado del azúcar.",
+    "conexion_protocolo": "Esto es exactamente lo que ocurre durante las 4h de reflujo con H₂SO₄ 2N — el mecanismo molecular detrás de por qué el protocolo necesita ácido fuerte y calor sostenido.",
+    "dato_extra": "El mismo mecanismo de oxocarbenio explica por qué el azúcar de mesa (sacarosa) se 'invierte' (se hidroliza a glucosa+fructosa) cuando hierves un jarabe con un poco de limón.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_003",
+      "dio_fq_004"
+    ],
+    "desbloquea": [
+      "dio_fq_022"
+    ]
+  },
+  {
+    "id": "dio_fq_011",
+    "deck": "fisicoquimica",
+    "nivel": 2,
+    "tipo": "opcion_multiple",
+    "area": "solubilidad",
+    "pregunta": "Chen et al. (2012) midieron experimentalmente la solubilidad de diosgenina en varios solventes usando observación láser. ¿Cuál es el ranking correcto de mayor a menor solubilidad que reportaron?",
+    "opciones": {
+      "A": "Metanol > etanol > isopropanol > acetato de etilo > propil acetato, de mayor a menor solubilidad",
+      "B": "Acetato de etilo > propil acetato > (acetona, isopropanol y etanol 95%, similares entre sí) > metanol",
+      "C": "Ácido acético glacial > propil acetato > acetona > metanol > etanol, según el estudio original",
+      "D": "Isopropanol > acetato de etilo > propil acetato > metanol > acetona, de mayor a menor solubilidad"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "El ranking real de Chen 2012 (B) es acetato de etilo > propil acetato > (acetona≈isopropanol≈etanol 95%) > metanol. C es un distractor por error de traducción: 'acetic ether' en inglés antiguo significa acetato de etilo, NO ácido acético — son compuestos distintos con solubilidades muy diferentes. A y D invierten el orden real sin respaldo experimental.",
+    "hint": "El primer solvente de la lista real NO es un ácido — 'acetic ether' es un nombre histórico para un éster común, no para ácido acético.",
+    "conexion_protocolo": "Justifica indirectamente por qué el EtOAc (acetato de etilo) es el solvente elegido para reconstituir el residuo seco antes de la derivatización Baccou — es de los mejores solventes para diosgenina.",
+    "dato_extra": "'Acetic ether' es terminología química inglesa del siglo XIX que sobrevive en algunas traducciones automáticas y snippets — confundirla con ácido acético es un error de traducción, no de química.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_009"
+    ],
+    "desbloquea": [
+      "dio_fq_021"
+    ]
+  },
+  {
+    "id": "dio_fq_012",
+    "deck": "fisicoquimica",
+    "nivel": 2,
+    "tipo": "opcion_multiple",
+    "area": "espectrofotometria",
+    "pregunta": "La Ley de Beer-Lambert (A = εbc) predice que la absorbancia es directamente proporcional a la concentración. En la práctica, esta relación deja de ser lineal quedar por encima de aproximadamente A≈1.2. ¿Cuál es la razón física principal de esta ruptura de linealidad a alta concentración?",
+    "opciones": {
+      "A": "El detector del espectrofotómetro se satura físicamente y empieza a registrar valores negativos de forma sistemática",
+      "B": "El coeficiente de extinción molar ε cambia de signo cuando la concentración supera cierto umbral crítico",
+      "C": "La ley de Beer-Lambert solo aplica a compuestos inorgánicos simples, nunca a moléculas orgánicas complejas",
+      "D": "A alta concentración, las moléculas del analito interactúan entre sí y dispersan luz parásita, desviando el sistema del comportamiento ideal"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "A alta concentración (D), la independencia molecular que asume Beer-Lambert se rompe por agregación y luz parásita, causando desviación de la linealidad. A es un error de mecanismo: los detectores no 'saturan a negativo'. B es falso: ε es una propiedad intrínseca del cromóforo. C es falso: la ley aplica igual a orgánicos e inorgánicos dentro de su rango de validez.",
+    "hint": "Piensa en qué deja de ser cierto sobre las moléculas del analito cuando hay demasiadas juntas en el mismo volumen.",
+    "conexion_protocolo": "Por esto el protocolo especifica que la muestra debe leerse dentro del rango 0.05-1.20 de absorbancia, diluyendo si es necesario antes de calcular el IC.",
+    "dato_extra": "Este mismo fenómeno es la razón práctica por la que los laboratorios clínicos diluyen muestras de sangre muy concentradas antes de medir glucosa o colesterol — no es una peculiaridad de la química de plantas.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_006"
+    ],
+    "desbloquea": [
+      "dio_fq_020"
+    ]
+  },
+  {
+    "id": "dio_fq_013",
+    "deck": "fisicoquimica",
+    "nivel": 2,
+    "tipo": "abierta",
+    "area": "extraccion",
+    "pregunta": "Explica por qué tres extracciones sucesivas de 25 mL de DCM recuperan más diosgenina que una sola extracción con 75 mL de DCM, aunque el volumen total de solvente sea idéntico en ambos casos.",
+    "respuesta_modelo": "El coeficiente de distribución D describe cómo se reparte un compuesto entre dos fases inmiscibles en equilibrio, y ese reparto es siempre parcial: por más afín que sea la diosgenina al DCM, una fracción minúscula siempre queda en la fase acuosa en cada equilibrio. Con una sola extracción de 75 mL, alcanzas un único equilibrio y una fracción fija del compuesto se queda atrapada en el agua sin remedio. Con tres extracciones de 25 mL, cada una establece un nuevo equilibrio: la primera extrae la mayor parte, pero deja un remanente en la fase acuosa; la segunda extracción, aplicada sobre ese remanente, vuelve a repartirlo y extrae la mayor parte de lo que quedaba; la tercera repite el proceso sobre lo que aún resta. Matemáticamente, la fracción NO extraída después de n extracciones sucesivas decae exponencialmente (proporcional a [Vacuosa/(D·Vorgánica+Vacuosa)]^n), mientras que con una sola extracción decae solo linealmente con el volumen. El resultado neto es que dividir el mismo volumen total en varias extracciones pequeñas siempre recupera más soluto que una sola extracción grande, para cualquier D finito.",
+    "hint": "Piensa en que cada extracción es un equilibrio parcial e independiente, no un proceso acumulativo continuo.",
+    "conexion_protocolo": "Esta es la justificación matemática exacta de por qué el protocolo especifica 3×25mL en vez de 1×75mL para la extracción con DCM.",
+    "dato_extra": "Este principio — dividir en extracciones múltiples siempre gana — es tan universal en química analítica que se enseña como regla general mucho antes de derivar la fórmula exacta detrás.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_008"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_014",
+    "deck": "fisicoquimica",
+    "nivel": 2,
+    "tipo": "opcion_multiple",
+    "area": "evaporacion",
+    "pregunta": "El DCM tiene un punto de ebullición normal de ~40°C a presión atmosférica, pero en un rotaevaporador se evapora fácilmente a esa misma temperatura o incluso menos. ¿Cuál es la razón física de esto?",
+    "opciones": {
+      "A": "El rotaevaporador calienta el DCM a una temperatura mucho más alta que 40°C, aunque el baño externo marque esa cifra",
+      "B": "El rotaevaporador trabaja a presión reducida, y la presión de vapor necesaria para hervir se alcanza a menor temperatura cuando la presión externa baja",
+      "C": "El movimiento rotatorio del matraz rompe los enlaces intermoleculares del DCM por fricción mecánica pura",
+      "D": "El DCM reacciona con el vidrio del matraz, generando calor adicional que acelera su propia evaporación"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Un líquido hierve cuando su presión de vapor iguala la presión externa (B); al reducir la presión con vacío, el DCM alcanza esa igualdad a menor temperatura (Clausius-Clapeyron). A es falso: el baño no sobrecalienta internamente. C es una fantasía sin base termodinámica. D no ocurre: el DCM no reacciona con vidrio borosilicato en condiciones normales.",
+    "hint": "Piensa en qué relación hay entre la presión externa sobre un líquido y la temperatura a la que hierve.",
+    "conexion_protocolo": "Esta es la razón por la que el protocolo evapora el DCM a 40°C bajo vacío parcial (rotaevaporador) en vez de necesitar temperaturas mucho más altas a presión atmosférica, lo cual reduciría el riesgo de degradación térmica de la diosgenina.",
+    "dato_extra": "El mismo principio explica por qué el agua hierve a menor temperatura en la cima de una montaña alta (menor presión atmosférica) que a nivel del mar.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_005"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_015",
+    "deck": "fisicoquimica",
+    "nivel": 2,
+    "tipo": "opcion_multiple",
+    "area": "interferentes",
+    "pregunta": "Durante la hidrólisis ácida, los azúcares liberados de las saponinas (pentosas y hexosas) pueden sufrir una reacción secundaria de deshidratación que genera furfurales — compuestos que interfieren en la lectura colorimétrica a 430 nm. ¿Qué reacción específica produce los furfurales?",
+    "opciones": {
+      "A": "Deshidratación ácida de los azúcares liberados, que forma un anillo furánico conjugado capaz de absorber luz visible",
+      "B": "Oxidación directa de la diosgenina por el oxígeno disuelto en el medio durante el reflujo",
+      "C": "Polimerización del propio ácido sulfúrico a alta temperatura, formando cadenas coloreadas de polisulfato",
+      "D": "Reacción del isopropanol del solvente con el vidrio del matraz, liberando compuestos furánicos del sellado"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Los furfurales (A) se forman cuando azúcares libres pierden agua bajo catálisis ácida, ciclándose en un anillo furánico conjugado con absorción residual a 430nm. B, C y D describen procesos que no ocurren en estas condiciones: no hay oxidación relevante por O2 en reflujo cerrado, el H2SO4 no polimeriza consigo mismo, y el vidrio borosilicato no reacciona con isopropanol.",
+    "hint": "Piensa en qué les pasa a los azúcares —no a la diosgenina— cuando están en el mismo ácido fuerte y calor.",
+    "conexion_protocolo": "Este es el fundamento químico exacto de por qué el protocolo incluye dos lavados con agua (2×10mL) tras la extracción con DCM: eliminar furfurales polares antes de la derivatización.",
+    "dato_extra": "El furfural es también el compuesto responsable del característico olor 'a almendra tostada' de ciertos jarabes y bebidas destiladas sobrecalentadas — un subproducto de la misma química de deshidratación de azúcares.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_010"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_016",
+    "deck": "fisicoquimica",
+    "nivel": 2,
+    "tipo": "opcion_multiple",
+    "area": "acido_base",
+    "pregunta": "El pH se define como pH = -log[H+]. Si una solución A tiene pH=1 y una solución B tiene pH=3, ¿cuántas veces más concentrada en H+ es la solución A respecto a B?",
+    "opciones": {
+      "A": "2 veces más concentrada, porque el pH es una escala aproximadamente lineal en concentración de H+",
+      "B": "20 veces más concentrada, tomando el factor 10 y multiplicándolo por la diferencia numérica de pH",
+      "C": "100 veces más concentrada, porque cada unidad de pH representa un factor de 10 en la concentración de H+",
+      "D": "1000 veces más concentrada, porque tres unidades de pH equivalen siempre a un factor de 1000"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Cada unidad de pH representa un factor de 10 en [H+]; dos unidades de diferencia equivalen a 10²=100 veces (C). A y B confunden la escala logarítmica con una relación lineal. D sobreestima el efecto de una diferencia de solo 2 unidades.",
+    "hint": "Recuerda que cada unidad de pH representa un factor de 10 en concentración de H+, no un cambio proporcional simple.",
+    "conexion_protocolo": "Esto explica por qué el protocolo distingue tan drásticamente entre el pH<0 de la hidrólisis (H₂SO₄ 2N, extremadamente ácido) y el pH 6.5-7.0 tras neutralizar con NaHCO₃ — no son cambios pequeños, son órdenes de magnitud de concentración de H+.",
+    "dato_extra": "Por esta misma razón logarítmica, el jugo gástrico humano (pH~1.5) es aproximadamente 100 veces más ácido que un refresco de cola (pH~3.5), aunque la diferencia numérica parezca pequeña.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_007"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_017",
+    "deck": "fisicoquimica",
+    "nivel": 2,
+    "tipo": "abierta",
+    "area": "extraccion",
+    "pregunta": "El protocolo exige diluir el hidrolizado con 150 mL de agua antes de intentar la extracción con DCM. Explica por qué esta pre-dilución es necesaria: ¿qué pasaría si se saltara este paso e intentaras extraer directamente?",
+    "respuesta_modelo": "El medio de hidrólisis es iPrOH/H₂O 70:30 — un 70% de isopropanol, un solvente miscible tanto en agua como (parcialmente) en DCM. Cuando la concentración de un alcohol como el iPrOH en la fase acuosa supera aproximadamente 15%, actúa como cosolvente puente entre el agua y el DCM, reduciendo drásticamente la tensión interfacial entre ambas fases e impidiendo que se separen limpiamente al agitar: en vez de dos capas nítidas, se forma una emulsión estable o incluso una sola fase parcialmente miscible. Al añadir 150 mL de agua adicional, se diluye la concentración relativa de iPrOH muy por debajo de ese umbral crítico (aproximadamente de 70% a menos de 15% del volumen total), restaurando la inmiscibilidad clásica agua-DCM necesaria para que la extracción líquido-líquido funcione como se espera: dos fases bien definidas, separables por simple decantación en el embudo de separación. Si se saltara este paso, la extracción con DCM produciría una emulsión persistente, muy difícil de romper incluso con NaCl saturado, y gran parte de la diosgenina quedaría atrapada en una interfase turbia en vez de pasar limpiamente a la fase orgánica.",
+    "hint": "Piensa en qué porcentaje de isopropanol tiene el hidrolizado antes de diluir, y qué papel juega el isopropanol como 'puente' entre agua y DCM.",
+    "conexion_protocolo": "Esta es la razón fisicoquímica exacta detrás del paso de pre-dilución con 150 mL de H₂O que precede a la extracción con DCM en el protocolo.",
+    "dato_extra": "Este mismo principio de cosolvente-puente es la razón por la que un daiquiri (agua+alcohol+aceites cítricos) permanece como una sola fase homogénea mientras que el aceite puro nunca se mezclaría con agua sola.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_008",
+      "dio_fq_009"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_018",
+    "deck": "fisicoquimica",
+    "nivel": 2,
+    "tipo": "opcion_multiple",
+    "area": "emulsiones",
+    "pregunta": "Cuando la extracción con DCM forma una emulsión persistente, el protocolo indica añadir NaCl saturado para romperla. ¿Cuál es el mecanismo fisicoquímico de este 'salting-out'?",
+    "opciones": {
+      "A": "El NaCl reacciona químicamente con el DCM, formando cloruro de metileno modificado más denso que arrastra el agua",
+      "B": "El NaCl neutraliza directamente el ácido residual de la hidrólisis, y es esa neutralización la que rompe la emulsión",
+      "C": "Los iones Na+ y Cl- compiten por las moléculas de agua que estabilizan la interfase, forzando la coalescencia de las gotas emulsionadas",
+      "D": "Los cristales de NaCl actúan como un filtro físico microscópico que separa mecánicamente las gotas de agua y DCM"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "El salting-out (C) ocurre porque Na+ y Cl- se hidratan intensamente, compitiendo por el agua que estabiliza la interfase emulsionada, permitiendo que las gotas coalescan. A es una fantasía sin base química. B es incorrecto: la neutralización con NaHCO3 ya ocurrió en un paso previo; el NaCl actúa por efecto iónico. D confunde un efecto molecular con una filtración mecánica inexistente a esta escala.",
+    "hint": "Piensa en qué 'compite' por las moléculas de agua que mantienen estable la emulsión, no en efectos mecánicos o de neutralización.",
+    "conexion_protocolo": "Este es el fundamento de por qué el protocolo usa NaCl saturado, no simplemente agua adicional, para romper emulsiones persistentes en la extracción L-L.",
+    "dato_extra": "El mismo principio de salting-out se usa industrialmente para precipitar proteínas de soluciones acuosas con sulfato de amonio — es una herramienta general de bioquímica, no exclusiva de extracciones orgánicas.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_017"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_019",
+    "deck": "fisicoquimica",
+    "nivel": 2,
+    "tipo": "opcion_multiple",
+    "area": "espumante",
+    "pregunta": "Las saponinas forman espuma estable al agitarse en agua porque tienen estructura anfifílica (parte hidrofílica + parte hidrofóbica), igual que un jabón. ¿Qué concepto fisicoquímico describe la concentración mínima de este tipo de molécula necesaria para que empiece a formarse una monocapa organizada en la interfase aire-agua, dando lugar a espuma estable?",
+    "opciones": {
+      "A": "Punto isoeléctrico: el pH al cual una molécula anfótera, como una proteína, presenta carga neta nula",
+      "B": "Producto de solubilidad (Kps): la constante de equilibrio que describe la disolución de una sal poco soluble",
+      "C": "Constante de disociación ácida (Ka): la medida cuantitativa de la fuerza de un ácido en solución",
+      "D": "Concentración micelar crítica (CMC): la concentración a partir de la cual moléculas anfifílicas se organizan en micelas y monocapas interfaciales"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "La CMC (D) es la concentración a partir de la cual tensioactivos como las saponinas se organizan en micelas y monocapas, generando espuma estable. El punto isoeléctrico (A) aplica a proteínas con carga neta nula, no a tensioactivos en general. El Kps (B) aplica a sales poco solubles. La Ka (C) mide fuerza ácida, sin relación con formación de espuma.",
+    "hint": "Piensa en el concepto que describe cuándo un tensioactivo empieza a organizarse en estructuras ordenadas en agua, no en su carga ni en su acidez.",
+    "conexion_protocolo": "El índice espumante (IS) del protocolo detecta indirectamente si la concentración de saponinas en el extracto acuoso supera esta concentración crítica.",
+    "dato_extra": "La CMC de las saponinas suele ser considerablemente más baja que la de detergentes sintéticos comunes — una de las razones por las que pequeñas cantidades de saponina bastan para producir espuma visible en agua.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_002"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_020",
+    "deck": "fisicoquimica",
+    "nivel": 2,
+    "tipo": "opcion_multiple",
+    "area": "espectrofotometria",
+    "pregunta": "Antes de leer la absorbancia de una muestra a 430 nm, el protocolo exige medir también un blanco de reactivo (solo Baccou + EtOAc, sin extracto). ¿Por qué es indispensable restar esta lectura de la absorbancia de la muestra?",
+    "opciones": {
+      "A": "Los propios reactivos del Baccou tienen absorbancia residual a 430 nm, y esa señal de fondo debe descontarse para aislar la señal real del cromóforo",
+      "B": "El espectrofotómetro necesita 'calentarse' con una primera lectura antes de poder medir con precisión la muestra",
+      "C": "La normativa exige por ley un blanco en todo análisis colorimétrico, sin relación con ninguna interferencia química real",
+      "D": "El blanco sirve para calibrar el volumen exacto de la celda, no la absorbancia de la muestra en sí"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "El blanco de reactivo (A) mide la absorbancia de fondo de los propios componentes del Baccou, independiente de si hay diosgenina; sin restarla, se infla artificialmente el IC de todas las muestras por igual. B es un mito sin base técnica. C ignora que hay una razón química real. D confunde corrección de señal con calibración volumétrica, procedimiento distinto.",
+    "hint": "Piensa en si el reactivo de Baccou, por sí solo sin ninguna muestra, tiene algo de color o absorbancia propia.",
+    "conexion_protocolo": "Esta resta es exactamente el paso que da la 'A430 neta' en la fórmula del IC: A430_neta = A430_muestra - A430_blanco.",
+    "dato_extra": "Omitir el blanco es uno de los errores más comunes en química analítica de principiantes, y sistemáticamente hace ver 'más rico' en el compuesto de interés a cualquier muestra analizada, sin excepción.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_012"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_021",
+    "deck": "fisicoquimica",
+    "nivel": 2,
+    "tipo": "abierta",
+    "area": "cinetica",
+    "pregunta": "Cualitativamente, ¿por qué aumentar la temperatura de reflujo acelera la velocidad de hidrólisis del enlace glucosídico, más allá de simplemente 'dar más energía'?",
+    "respuesta_modelo": "La velocidad de cualquier reacción química, incluida la hidrólisis ácida, depende de la fracción de moléculas que en un instante dado tienen energía cinética suficiente para superar la barrera energética de la reacción (energía de activación, Ea) — esto es lo que describe cualitativamente la ecuación de Arrhenius. A mayor temperatura, la distribución de energías moleculares (distribución de Boltzmann) se desplaza hacia valores más altos, y una fracción exponencialmente mayor de las moléculas de saponina y de H+ colisionan con energía suficiente para romper el enlace O-glucosídico en el mismo instante. No es solo que 'hay más energía disponible en general': es que la proporción de colisiones efectivas (con la orientación y energía correctas) crece de forma no lineal, típicamente duplicándose o más cada 10°C de aumento para muchas reacciones orgánicas. Por eso el protocolo necesita 100°C sostenidos: a temperatura ambiente, la misma reacción ocurriría, pero tan lentamente que requeriría días o semanas en vez de horas.",
+    "hint": "Piensa en la fracción de moléculas con suficiente energía para reaccionar, no solo en la energía total del sistema.",
+    "conexion_protocolo": "Esto justifica por qué el protocolo especifica 100°C exactos y no una temperatura menor: es la temperatura mínima práctica para que la hidrólisis se complete en un tiempo de laboratorio razonable.",
+    "dato_extra": "Una regla empírica común en química orgánica dice que la velocidad de muchas reacciones se duplica aproximadamente cada 10°C de aumento — útil como estimación rápida, aunque no universal.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_010",
+      "dio_fq_011"
+    ],
+    "desbloquea": [
+      "dio_fq_022"
+    ]
+  },
+  {
+    "id": "dio_fq_022",
+    "deck": "fisicoquimica",
+    "nivel": 2,
+    "tipo": "abierta",
+    "area": "extraccion",
+    "pregunta": "Antes de la hidrólisis, la diosgenina existe en el tubérculo como saponina glicosilada (con azúcares), no como aglicona libre. Explica por qué la hidrólisis es un paso obligatorio antes de intentar la extracción con DCM: ¿qué pasaría si intentaras extraer directamente el polvo de ñame con DCM sin hidrolizar primero?",
+    "respuesta_modelo": "Las saponinas intactas son moléculas anfifílicas: tienen la aglicona esteroidal lipofílica, pero también una o más cadenas de azúcares hidrofílicos unidas covalentemente en C3. Esa parte de azúcar domina la solubilidad global de la molécula, dándole una polaridad efectiva mucho más alta que la de la aglicona sola — el δ de Hildebrand de una saponina intacta como la dioscina puede superar los 25 MPa^0.5, muy por encima del δ≈20.2 del DCM. Como resultado, las saponinas glicosiladas son poco solubles en un solvente apolar-moderado como el DCM y permanecerían mayormente en la fase acuosa o en el sólido sin disolver. Solo tras la hidrólisis ácida, que remueve los azúcares y libera la aglicona diosgenina (con δ≈21.4 MPa^0.5, muy cercano al del DCM), el compuesto adquiere la polaridad correcta para disolverse eficientemente en DCM y ser extraído. Intentar extraer directamente el polvo sin hidrolizar resultaría en un rendimiento extremadamente bajo de diosgenina en la fase DCM, no porque el compuesto de interés no esté presente, sino porque está 'enmascarado' químicamente por los azúcares que cambian por completo su comportamiento de solubilidad. Esto explica también por qué el índice 2 (fracción gravimétrica lipofílica, FGL) del protocolo, que sí hace maceración directa con DCM sin hidrolizar, mide principalmente fitoesteroles y ceras libres —no saponinas glicosiladas— y por tanto es un índice fisicoquímicamente distinto e independiente del índice colorimétrico basado en hidrólisis.",
+    "hint": "Piensa en cómo cambia la polaridad global de una molécula cuando le quitas azúcares hidrofílicos y te quedas solo con el núcleo lipofílico.",
+    "conexion_protocolo": "Esto explica por qué el Índice 1 (IC, vía hidrólisis) y el Índice 2 (FGL, vía maceración directa) del protocolo miden fracciones químicamente distintas, y por qué ambos son necesarios como líneas de evidencia independientes.",
+    "dato_extra": "Este mismo principio —quitar azúcares cambia radicalmente la solubilidad— es la razón por la que la aspirina (polar, soluble en agua) y muchos fármacos derivados de plantas se modifican sintéticamente añadiendo o quitando grupos polares para ajustar su absorción en el cuerpo.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_009",
+      "dio_fq_010",
+      "dio_fq_021"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_023",
+    "deck": "fisicoquimica",
+    "nivel": 3,
+    "tipo": "calculo",
+    "area": "preparacion_reactivos",
+    "pregunta": "Calcula el volumen de H₂SO₄ concentrado (98% p/p, densidad 1.84 g/mL) necesario para preparar 500 mL de una solución 2N en la mezcla iPrOH/H₂O 70:30 del protocolo.",
+    "respuesta_modelo": "N/A",
+    "solucion_detallada": "1) H₂SO₄ es diácido, así que 2N = 1 mol/L en este contexto (N = M × #H+). 2) Moles necesarios: n = 1 mol/L × 0.500 L = 0.500 mol. 3) Masa de H₂SO₄ puro: m = 0.500 mol × 98.08 g/mol = 49.04 g. 4) Concentración real del ácido concentrado: [H₂SO₄]conc = 1.84 g/mL × 0.98 = 1.803 g/mL. 5) Volumen a tomar: V = 49.04 g / 1.803 g/mL = 27.2 mL de H₂SO₄ concentrado. 6) Procedimiento: sobre baño de hielo, mezclar aproximadamente 350 mL de iPrOH y 123 mL de H₂O (proporción 70:30 del volumen restante), añadir los 27.2 mL de ácido gota a gota con agitación constante (ácido sobre la mezcla, nunca al revés), y aforar a 500 mL con agua.",
+    "hint": "Recuerda que la normalidad de un diácido es el doble de su molaridad — no confundas N con M directamente.",
+    "conexion_protocolo": "Esta es la Solución A del protocolo real, usada en el reflujo de 4h para la hidrólisis de saponinas.",
+    "dato_extra": "El H₂SO₄ concentrado libera calor considerable al diluirse en agua (proceso muy exotérmico) — por eso el baño de hielo y la adición gota a gota no son precauciones opcionales, sino necesarias para evitar salpicaduras por ebullición local.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_016"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_024",
+    "deck": "fisicoquimica",
+    "nivel": 3,
+    "tipo": "calculo",
+    "area": "extraccion",
+    "pregunta": "Si el coeficiente de distribución D de diosgenina entre DCM y agua es 50, y partes de 100 mg de diosgenina disuelta en 150 mL de fase acuosa, calcula qué porcentaje recuperas con (a) una sola extracción de 75 mL de DCM, y (b) tres extracciones sucesivas de 25 mL de DCM cada una.",
+    "respuesta_modelo": "N/A",
+    "solucion_detallada": "Fórmula: fracción remanente en fase acuosa tras n extracciones = [Vac / (D·Vorg + Vac)]^n, donde Vac es el volumen de fase acuosa y Vorg el volumen de DCM por extracción. (a) Una extracción de 75 mL: fracción remanente = [150 / (50×75 + 150)]^1 = [150/3900] = 0.0385 → recuperas 96.15% (96.15 mg). (b) Tres extracciones de 25 mL: fracción remanente por extracción = [150 / (50×25 + 150)]^1 = [150/1400] = 0.1071 por paso. Tras 3 pasos sucesivos: 0.1071³ = 0.001228 → recuperas 99.877% (99.88 mg). Diferencia: 3.7 puntos porcentuales más de recuperación dividiendo el mismo volumen total en 3 extracciones en vez de 1, aunque el volumen total de DCM usado es idéntico (75 mL) en ambos casos.",
+    "hint": "La fracción remanente se eleva a la potencia n cuando repites la extracción — no simplemente se divide entre n.",
+    "conexion_protocolo": "Este es el cálculo exacto que justifica que el protocolo especifique 3×25mL de DCM en vez de 1×75mL para la extracción tras la hidrólisis.",
+    "dato_extra": "Con D=50 el efecto es modesto (96% vs 99.9%), pero para compuestos con D más bajo (digamos D=5), la diferencia entre una extracción y tres puede ser de 20 puntos porcentuales o más — el beneficio de dividir en varias extracciones crece cuanto peor es la afinidad del compuesto por el solvente extractor.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_013"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_025",
+    "deck": "fisicoquimica",
+    "nivel": 3,
+    "tipo": "calculo",
+    "area": "espectrofotometria",
+    "pregunta": "Con los siguientes datos de una muestra de D. rotundata: A430_muestra = 0.72, A430_blanco_reactivo = 0.06, A430_blanco_matriz = 0.02, masa de polvo seco analizada = 0.118 g. Calcula la A430 neta correcta y el índice colorimétrico (IC).",
+    "respuesta_modelo": "N/A",
+    "solucion_detallada": "1) La A430 neta debe descontar AMBAS fuentes de señal de fondo, no solo el blanco de reactivo: A430_neta = A430_muestra - A430_blanco_reactivo - A430_blanco_matriz = 0.72 - 0.06 - 0.02 = 0.64. 2) IC = A430_neta / masa_seca = 0.64 / 0.118 g = 5.42 u.a./g DW. Nota importante: si solo hubieras restado el blanco de reactivo (error común), obtendrías A430_neta=0.66 e IC=5.59 — una sobreestimación del 3% por no descontar también la contribución de la matriz (pardeamiento residual, pigmentos propios del tubérculo).",
+    "hint": "Hay dos blancos distintos en el protocolo — asegúrate de restar ambos, no solo uno.",
+    "conexion_protocolo": "Esta es la fórmula operativa completa del IC tal como se calcula en la Tabla T-04 de registro de datos del protocolo.",
+    "dato_extra": "Omitir el blanco de matriz es un error sutil porque el blanco de reactivo solo, sin extracto real, puede parecer suficiente — pero el pardeamiento y pigmentos propios del tubérculo también absorben algo a 430nm independientemente de la diosgenina.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_020"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_026",
+    "deck": "fisicoquimica",
+    "nivel": 3,
+    "tipo": "calculo",
+    "area": "evaporacion",
+    "pregunta": "Usando la ecuación de Clausius-Clapeyron y sabiendo que el DCM tiene Tb=39.6°C a 1 atm (760 mmHg) y ΔHvap≈28.7 kJ/mol, estima aproximadamente a qué presión (en mmHg) hervirá el DCM a 40°C — prácticamente la misma temperatura de ebullición normal. Comenta qué te dice esto sobre por qué el rotaevaporador apenas necesita vacío parcial para el DCM.",
+    "respuesta_modelo": "N/A",
+    "solucion_detallada": "La ecuación de Clausius-Clapeyron integrada: ln(P2/P1) = -(ΔHvap/R)×(1/T2 - 1/T1). Tomando P1=760 mmHg a T1=312.75 K (39.6°C) y T2=313.15 K (40°C, prácticamente la misma): ln(P2/760) = -(28700/8.314)×(1/313.15 - 1/312.75) = -3451.4×(-0.0000041) ≈ 0.0141. P2 = 760×e^0.0141 ≈ 771 mmHg. Como 40°C está apenas 0.4°C por encima del punto de ebullición normal, la presión de vapor necesaria (≈771 mmHg) es casi idéntica a la atmosférica — de hecho, a 40°C el DCM prácticamente ya hierve a presión atmosférica normal sin necesitar vacío en absoluto. El rotaevaporador con vacío parcial (~200 mbar ≈ 150 mmHg) simplemente acelera drásticamente la evaporación al reducir la presión mucho más de lo estrictamente necesario, no porque sea indispensable para que el DCM hierva a esa temperatura.",
+    "hint": "Nota que 40°C está solo 0.4°C por encima del punto de ebullición normal del DCM — no necesitas mucho vacío para que ya esté hirviendo a esa temperatura.",
+    "conexion_protocolo": "Esto explica por qué la evaporación de DCM en el protocolo es rápida incluso con vacío moderado — el DCM ya está muy cerca de su punto de ebullición normal a la temperatura de trabajo.",
+    "dato_extra": "Esta es la razón práctica por la que el DCM es uno de los solventes favoritos para rotaevaporación en química orgánica: su bajo punto de ebullición normal significa que se puede remover con condiciones de vacío suaves, minimizando el riesgo de degradación térmica de compuestos sensibles como la diosgenina.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_014"
+    ],
+    "desbloquea": [
+      "dio_fq_057"
+    ]
+  },
+  {
+    "id": "dio_fq_027",
+    "deck": "fisicoquimica",
+    "nivel": 3,
+    "tipo": "abierta",
+    "area": "interferentes",
+    "pregunta": "La diosgenina co-extrae con fitoesteroles (como β-sitosterol y estigmasterol) en la fase DCM, porque ambos tienen δ de Hildebrand similares. Explica por qué esto es un problema específicamente para el índice colorimétrico IC del protocolo, y no un problema menor.",
+    "respuesta_modelo": "Los fitoesteroles comparten con la diosgenina un núcleo esteroidal tetracíclico y un grupo -OH en C3, lo que les da una polaridad (δ de Hildebrand) muy similar — motivo por el cual ambos se disuelven eficientemente en DCM durante la extracción y terminan en el mismo extracto final. El problema surge en la derivatización: el reactivo de Baccou (p-anisaldehído + H₂SO₄) no es específico para diosgenina — reacciona con cualquier compuesto que tenga la estructura adecuada para deshidratarse en C3 y condensar con el anisaldehído bajo catálisis ácida, lo cual incluye a varios fitoesteroles comunes. Esto significa que la señal A430 medida no proviene exclusivamente de la diosgenina, sino de la suma de todos los compuestos con esta reactividad estructural presentes en el extracto. Como consecuencia, el IC sistemáticamente sobreestima el contenido real de diosgenina en una cantidad que depende de cuántos fitoesteroles co-extrajo cada muestra particular — y esa cantidad puede variar entre especies o entre tubérculos, introduciendo un sesgo no constante que no se puede corregir simplemente con un factor de calibración único. Es exactamente la razón por la que el IC debe interpretarse como perfilaje comparativo relativo, nunca como cuantificación absoluta de diosgenina específicamente.",
+    "hint": "Piensa en si el reactivo de Baccou puede distinguir químicamente entre diosgenina y otros esteroides con estructura similar.",
+    "conexion_protocolo": "Esta es la razón fisicoquímica central detrás de la limitación reconocida del protocolo: el IC = A430/g DW es un índice relativo y comparativo, no una cuantificación absoluta de diosgenina.",
+    "dato_extra": "Le Bot et al. 2022 documentaron que la sobreestimación por interferentes en métodos similares al Baccou puede superar el 30% en matrices complejas — un margen de error demasiado grande para reportar el IC como si fuera una medida directa de diosgenina.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_009",
+      "dio_fq_022"
+    ],
+    "desbloquea": [
+      "dio_fq_040"
+    ]
+  },
+  {
+    "id": "dio_fq_028",
+    "deck": "fisicoquimica",
+    "nivel": 3,
+    "tipo": "abierta",
+    "area": "cinetica_analitica",
+    "pregunta": "El protocolo especifica leer la absorbancia entre 5 y 15 minutos después de enfriar los tubos derivatizados. ¿Qué reacción química sigue ocurriendo si lees fuera de esa ventana, y por qué el color del cromóforo cambia con el tiempo?",
+    "respuesta_modelo": "El cromóforo del reactivo Baccou se forma por una secuencia de reacciones: deshidratación de la diosgenina catalizada por H₂SO₄, seguida de condensación electrofílica con el p-anisaldehído para dar un producto conjugado coloreado. Esta reacción no se completa instantáneamente al sacar los tubos del baño de 60°C — continúa evolucionando durante varios minutos mientras el sistema se enfría, y el cromóforo inicial puede además sufrir reacciones secundarias de oxidación o polimerización adicional bajo la influencia continuada del ácido concentrado, cambiando gradualmente su color de un tono más claro hacia tonalidades más oscuras (de naranja hacia marrón, por ejemplo) con el paso del tiempo. Leer antes de los 5 minutos captura la reacción todavía incompleta, subestimando la absorbancia real de equilibrio. Leer después de los 15 minutos captura productos secundarios de degradación del propio cromóforo, que pueden tener un coeficiente de extinción molar distinto al del cromóforo original — típicamente inflando o distorsionando artificialmente la lectura de forma impredecible entre muestras, dependiendo de cuánto tiempo exacto transcurrió desde el enfriamiento hasta la lectura de cada tubo particular. Por esto la ventana de 5-15 minutos no es arbitraria: es el rango donde la reacción ya se estabilizó lo suficiente como para dar lecturas reproducibles, pero antes de que la degradación secundaria del cromóforo introduzca variabilidad adicional no relacionada con la concentración real de diosgenina.",
+    "hint": "Piensa en el cromóforo como el producto de una reacción que sigue evolucionando después de que sacas los tubos del baño caliente, no como algo que se 'congela' instantáneamente.",
+    "conexion_protocolo": "Esta es la justificación cinética exacta de por qué la ventana de lectura de 5-15 minutos post-enfriamiento es un paso crítico de control de calidad, no un detalle menor del protocolo.",
+    "dato_extra": "Este tipo de cinética de color que evoluciona con el tiempo es común en química analítica colorimétrica — el ensayo de Biuret para proteínas y varios ensayos de Folin-Ciocalteu tienen ventanas de lectura igualmente estrictas por la misma razón mecanística.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_015"
+    ],
+    "desbloquea": [
+      "dio_fq_034"
+    ]
+  },
+  {
+    "id": "dio_fq_029",
+    "deck": "fisicoquimica",
+    "nivel": 3,
+    "tipo": "opcion_multiple",
+    "area": "cinetica",
+    "pregunta": "Si a 100°C la hidrólisis alcanza su rendimiento óptimo en 2h (Taylor 2000, sistema idéntico al protocolo), ¿qué esperarías cualitativamente si el mismo experimento se realizara a 80°C en vez de 100°C?",
+    "opciones": {
+      "A": "El tiempo óptimo sería el mismo a cualquier temperatura, ya que la energía de activación de una reacción no cambia con la temperatura del sistema",
+      "B": "El tiempo óptimo sería considerablemente mayor a 80°C, porque una fracción menor de las moléculas tendría energía suficiente para reaccionar en cualquier instante dado",
+      "C": "El tiempo óptimo sería menor a 80°C, porque a menor temperatura hay menos riesgo de degradación y la reacción se completa más rápido",
+      "D": "No se puede predecir nada sin datos experimentales, porque la temperatura no tiene relación conocida con la velocidad de una hidrólisis ácida"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Según Arrhenius, a menor temperatura (B) una fracción menor de moléculas tiene energía suficiente para superar la barrera de activación en un instante dado, así que la reacción avanza más lento y el tiempo óptimo aumenta. A es falso: aunque la Ea en sí no cambia con T, la VELOCIDAD sí depende fuertemente de T. C invierte la lógica: menor temperatura ralentiza la formación del producto, no la acelera. D ignora que Arrhenius es de las relaciones más robustas y predecibles en cinética química.",
+    "hint": "Piensa en la fracción de moléculas con energía suficiente para reaccionar a cada temperatura, no en si 'menos calor es más seguro'.",
+    "conexion_protocolo": "Esto es relevante si el semillero alguna vez considera bajar la temperatura de reflujo por seguridad o disponibilidad de equipo — tendría que compensar con mucho más tiempo de reacción.",
+    "dato_extra": "Una regla empírica común (no universal) dice que muchas reacciones orgánicas duplican su velocidad cada 10°C — si aplicara aproximadamente aquí, bajar de 100°C a 80°C podría cuadruplicar o más el tiempo necesario para el mismo grado de hidrólisis.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_021"
+    ],
+    "desbloquea": [
+      "dio_fq_038"
+    ]
+  },
+  {
+    "id": "dio_fq_030",
+    "deck": "fisicoquimica",
+    "nivel": 3,
+    "tipo": "opcion_multiple",
+    "area": "neutralizacion",
+    "pregunta": "El protocolo neutraliza el hidrolizado ácido con NaHCO₃ SÓLIDO añadido en porciones, en vez de una solución de NaHCO₃ ya preparada. ¿Cuál es la razón práctica principal de esta elección?",
+    "opciones": {
+      "A": "El NaHCO₃ sólido reacciona más rápido químicamente con el H₂SO₄ que en solución, acelerando la neutralización de forma considerable",
+      "B": "El NaHCO₃ en solución acuosa es químicamente inestable y se descompone en pocas horas, por lo que debe usarse siempre en forma sólida",
+      "C": "Añadir sólido en porciones permite ver la efervescencia y detener la adición cerca del punto neutro, evitando sobrepasar hacia un exceso básico",
+      "D": "El NaHCO₃ sólido es más barato que preparar una solución previamente, y esa es la razón principal de esta elección del protocolo"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Añadir sólido en porciones, observando la efervescencia (C), permite detener la adición cuando la reacción visible cesa, sin medir pH constantemente ni arriesgar sobrepasar hacia un pH básico. A es falso: la velocidad química no es la razón principal, es el control del punto final. B es falso: el bicarbonato en solución es razonablemente estable en el corto plazo. D ignora la razón técnica real, aunque el costo pueda ser un beneficio secundario.",
+    "hint": "Piensa en cómo sabes, sin medir pH constantemente, cuándo detener la adición del bicarbonato.",
+    "conexion_protocolo": "Este es exactamente el procedimiento del protocolo: NaHCO₃ sólido en porciones de ~1g, esperando que cese la efervescencia antes de añadir más, hasta alcanzar pH 6.5-7.0.",
+    "dato_extra": "El mismo principio de 'añadir hasta que cese la reacción visible' se usa en la cocina cuando se neutraliza el exceso de ácido en una salsa con bicarbonato — la efervescencia es la señal universal de que la neutralización sigue en curso.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_007"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_031",
+    "deck": "fisicoquimica",
+    "nivel": 3,
+    "tipo": "calculo",
+    "area": "secado",
+    "pregunta": "Un tubérculo de D. rotundata pesó 8.3 g en fresco. Tras secado a peso constante, pesó 1.7 g. Calcula el factor de conversión fDW y el porcentaje de humedad. Si tomas 0.200 g de polvo seco de este mismo lote para el análisis, ¿cuántos gramos de masa fresca equivalente representa esa submuestra?",
+    "respuesta_modelo": "N/A",
+    "solucion_detallada": "1) fDW = masa_seca / masa_fresca = 1.7 g / 8.3 g = 0.2048 (aproximadamente 20.5% del peso fresco es materia seca). 2) %Humedad = (masa_fresca - masa_seca)/masa_fresca × 100 = (8.3-1.7)/8.3 × 100 = 79.5%. 3) Para convertir la submuestra de polvo seco a su equivalente en masa fresca original: masa_fresca_equivalente = masa_seca_submuestra / fDW = 0.200 g / 0.2048 = 0.977 g. Es decir, 0.200 g del polvo seco analizado representa aproximadamente 0.98 g del tubérculo fresco original de este lote específico.",
+    "hint": "El fDW es simplemente la proporción de masa que sobrevive al secado — úsalo como factor de conversión bidireccional entre masa seca y masa fresca.",
+    "conexion_protocolo": "Este cálculo es necesario cada vez que se quiere reportar resultados en base a masa fresca en vez de masa seca, o para verificar la trazabilidad de cuánto tubérculo original representa cada submuestra analizada.",
+    "dato_extra": "El 79.5% de humedad calculado aquí es consistente con el rango típico reportado para Dioscorea spp. (75-85%), lo cual es una buena señal de que el secado se realizó correctamente sin pérdidas anómalas de masa.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_032",
+    "deck": "fisicoquimica",
+    "nivel": 3,
+    "tipo": "opcion_multiple",
+    "area": "indice_espumante",
+    "pregunta": "Tienes estos resultados: D. rotundata da IS₇=450mm, IS₂=380mm (ratio IS₇/IS₂≈1.18). D. alata da IS₇=20mm, IS₂=18mm (ratio≈1.11). ¿Qué interpretación es la más consistente con estos cuatro números?",
+    "opciones": {
+      "A": "El resultado es inconcluso, porque D. alata muestra un ratio IS₇/IS₂ similar al de D. rotundata, lo que indicaría igual composición química en concentraciones distintas",
+      "B": "D. alata tiene más dioscorina que D. rotundata, ya que un ratio cercano a 1 siempre indica predominio de proteína sobre las saponinas",
+      "C": "Los datos son contradictorios y sugieren error experimental, porque D. rotundata debería tener un ratio mucho más alto si tiene más saponinas",
+      "D": "D. rotundata tiene mucha más espuma total que D. alata, y en ambas ese ratio cercano a 1 es consistente con que la espuma provenga de saponinas, no de proteínas"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "Un ratio IS₇/IS₂ cercano a 1 en ambas especies indica espuma pH-independiente en ambos casos, consistente con saponinas (D) —la dioscorina colapsaría a pH2, bajando el ratio. La diferencia real está en la magnitud absoluta (450mm vs 20mm). A ignora que la magnitud absoluta sí importa. B invierte la lógica: ratio cercano a 1 es consistente con saponinas, no con predominio proteico. C es un error de interpretación: no hay contradicción, los datos son internamente consistentes con espuma dominada por saponinas en cantidades muy distintas.",
+    "hint": "Distingue entre lo que te dice el RATIO (composición del tipo de espumante) y lo que te dice la MAGNITUD absoluta (cuánta espuma hay en total).",
+    "conexion_protocolo": "Esta doble lectura —ratio para composición, magnitud para cantidad— es exactamente cómo el protocolo interpreta el índice espumante diferenciado.",
+    "dato_extra": "Este tipo de razonamiento con dos ejes de información simultáneos (proporción vs magnitud) es una habilidad transferible a casi cualquier análisis de datos experimentales, no solo a saponinas.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_019"
+    ],
+    "desbloquea": [
+      "dio_fq_049"
+    ]
+  },
+  {
+    "id": "dio_fq_033",
+    "deck": "fisicoquimica",
+    "nivel": 3,
+    "tipo": "opcion_multiple",
+    "area": "secado",
+    "pregunta": "El protocolo especifica secar el tubérculo a 48°C, nunca por encima de 50°C. ¿Cuál es la relación fisicoquímica más plausible entre temperatura de secado y estabilidad de saponinas en tejido vegetal?",
+    "opciones": {
+      "A": "A mayor temperatura, la energía térmica favorece reacciones de degradación de las saponinas incluso sin ácido añadido; a 48°C ese riesgo es mínimo",
+      "B": "La temperatura de secado no tiene relación con la estabilidad química de las saponinas, solo afecta la velocidad de remoción de agua física",
+      "C": "Temperaturas superiores a 50°C detienen por completo la actividad enzimática, lo cual paradójicamente acelera la degradación de saponinas",
+      "D": "El límite de 50°C existe únicamente por seguridad del operador frente a quemaduras, sin relación con la química de las saponinas"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "El aumento de temperatura acelera velocidades de reacción según Arrhenius (A), incluyendo degradación lenta incluso sin catálisis ácida fuerte añadida. B ignora la relación Arrhenius entre temperatura y velocidad de reacción química. C es una fantasía sin base bioquímica: la inactivación enzimática por calor no acelera la degradación química. D ignora la razón química real, aunque la seguridad sea una consideración práctica adicional válida.",
+    "hint": "Piensa en la relación general entre temperatura y velocidad de cualquier reacción química, no solo en las reacciones catalizadas específicamente por ácido fuerte.",
+    "conexion_protocolo": "Esta es la justificación química de por qué el protocolo es estricto con el límite de 50°C en la etapa de secado, antes incluso de llegar a la hidrólisis ácida controlada.",
+    "dato_extra": "Este mismo principio —temperaturas moderadas para preservar metabolitos secundarios termolábiles— es la razón por la que muchas hierbas medicinales se secan a la sombra o a baja temperatura en vez de al sol directo o en hornos calientes.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_021"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_034",
+    "deck": "fisicoquimica",
+    "nivel": 3,
+    "tipo": "opcion_multiple",
+    "area": "batch_effect",
+    "pregunta": "En una sesión de derivatización, lees primero 3 tubos de D. rotundata y, 25 minutos después, lees 3 tubos de D. alata. Sabiendo que la ventana válida de lectura es 5-15 minutos post-enfriamiento, ¿qué problema metodológico introduce este orden de trabajo?",
+    "opciones": {
+      "A": "Ninguno, porque el orden de lectura de las muestras no afecta la absorbancia mientras se use el mismo lote de reactivo Baccou",
+      "B": "El problema es solo estético, ya que la absorbancia se estabiliza por completo tras los primeros 5 minutos y permanece constante después",
+      "C": "Si ambos grupos se derivataron juntos pero uno se leyó 25 min después, ese grupo queda fuera de la ventana válida y su A430 puede sesgarse por especie, no por composición real",
+      "D": "El orden de lectura solo importa si se usan celdas distintas para cada especie, no si se usa la misma celda para todas las lecturas"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Si ambos grupos se derivatizaron simultáneamente pero se leyeron en momentos distintos, los tubos leídos tarde (C) están fuera de la ventana válida de 5-15 min, y su absorbancia puede haber evolucionado, introduciendo un sesgo sistemático asociado a la especie — exactamente el batch effect que el protocolo busca evitar. A y B ignoran la cinética del cromóforo. D confunde un problema real (tiempo) con uno irrelevante (identidad de la celda).",
+    "hint": "El problema no es la especie en sí, sino cuánto tiempo pasó desde la derivatización hasta la lectura para cada grupo de tubos.",
+    "conexion_protocolo": "Este es exactamente el escenario que el protocolo busca prevenir exigiendo derivatización en bloque único con orden de lectura aleatorizado, no agrupado por especie.",
+    "dato_extra": "El batch effect es una de las causas más comunes de resultados falsamente 'significativos' en biología experimental — un patrón que sigue el orden de procesamiento, no el orden de las variables biológicas de interés.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_028"
+    ],
+    "desbloquea": [
+      "dio_fq_047"
+    ]
+  },
+  {
+    "id": "dio_fq_035",
+    "deck": "fisicoquimica",
+    "nivel": 3,
+    "tipo": "calculo",
+    "area": "linealidad",
+    "pregunta": "Una muestra da A430=1.45, fuera del rango lineal válido (0.05-1.20). Decides diluir 1:2 con EtOAc antes de re-derivatizar. Tras la dilución y nueva lectura, obtienes A430=0.71 con m_seca=0.095g. Calcula el IC corregido, considerando el factor de dilución.",
+    "respuesta_modelo": "N/A",
+    "solucion_detallada": "1) IC de la muestra diluida (sin corregir): IC_diluido = A430 / m_seca = 0.71 / 0.095g = 7.47 u.a./g DW. 2) Como la muestra se diluyó al doble (1:2), la concentración real del cromóforo en el extracto original es el doble de lo que se está midiendo tras la dilución. 3) IC corregido = IC_diluido × factor_dilución = 7.47 × 2 = 14.95 u.a./g DW. Este es el valor que debe reportarse como IC real de la muestra, no el 7.47 medido directamente tras diluir.",
+    "hint": "El factor de dilución debe multiplicarse de vuelta al resultado final — la dilución solo se hizo para caer dentro del rango lineal de lectura, no para cambiar la cantidad real de diosgenina presente.",
+    "conexion_protocolo": "Este es el ajuste exacto que el protocolo exige cuando una muestra excede A430>1.20 y necesita dilución para volver a la región lineal de Beer-Lambert.",
+    "dato_extra": "Olvidar multiplicar por el factor de dilución es uno de los errores más comunes y más costosos en análisis colorimétrico rutinario — subestima el resultado real exactamente en proporción al factor de dilución usado.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_012",
+      "dio_fq_025"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_036",
+    "deck": "fisicoquimica",
+    "nivel": 3,
+    "tipo": "opcion_multiple",
+    "area": "secado_fase_organica",
+    "pregunta": "El protocolo usa Na₂SO₄ anhidro para secar la fase orgánica de DCM antes de evaporar. ¿Por qué no usar CaCl₂ anhidro, que también es un desecante común y de hecho más higroscópico?",
+    "opciones": {
+      "A": "El CaCl₂ es considerablemente más costoso de adquirir que el Na₂SO₄, y esa es la única razón real detrás de la elección del protocolo",
+      "B": "El CaCl₂ reacciona de forma violenta con el DCM durante el secado, generando un riesgo real de explosión que el Na₂SO₄ no presenta en absoluto",
+      "C": "El Na₂SO₄ es más eficiente absorbiendo agua por unidad de masa que el CaCl₂, por lo que se necesita menos cantidad para el mismo efecto",
+      "D": "El CaCl₂ puede formar complejos con grupos -OH de la diosgenina, secuestrando parte del compuesto junto con el agua; el Na₂SO₄ es más inerte frente a estos grupos"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "El CaCl₂ es conocido en química orgánica por formar complejos de coordinación con alcoholes y otros grupos donadores de electrones —incluyendo los -OH de esteroides como la diosgenina (D)— causando pérdida parcial del analito. El Na₂SO₄ es prácticamente inerte frente a estos grupos. A no es la razón principal, aunque el costo sea consideración secundaria. B es una exageración sin base real. C es objetivamente falso: el CaCl₂ es MÁS higroscópico por unidad de masa que el Na₂SO₄, lo cual hace más notable que el protocolo elija Na₂SO₄ de todas formas.",
+    "hint": "Piensa en si el desecante podría 'atrapar' accidentalmente parte de la diosgenina junto con el agua que está removiendo.",
+    "conexion_protocolo": "Esta elección específica del protocolo (Na₂SO₄ y no CaCl₂ ni MgSO₄) protege la recuperación cuantitativa de diosgenina en la fase orgánica antes de la evaporación.",
+    "dato_extra": "Este mismo problema de secuestro de analito por desecantes de calcio es bien conocido en síntesis orgánica al purificar productos con grupos -OH libres — el Na₂SO₄ y el MgSO₄ son las opciones preferidas precisamente por su menor tendencia a formar complejos de coordinación.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_018"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_037",
+    "deck": "fisicoquimica",
+    "nivel": 3,
+    "tipo": "abierta",
+    "area": "solventes",
+    "pregunta": "Predice qué cambiaría en la extracción líquido-líquido con DCM si se sustituyera el isopropanol del medio de hidrólisis por etanol al 96%, manteniendo la misma proporción alcohol:agua.",
+    "respuesta_modelo": "El etanol y el isopropanol son ambos alcoholes de cadena corta con polaridad similar (δ de Hildebrand cercanos, aunque el etanol es ligeramente más polar por su cadena más corta), y ambos actúan como cosolventes puente entre agua y DCM de forma análoga. Con etanol al 96% en vez de isopropanol al 70-80%, es probable que se necesite una pre-dilución proporcionalmente similar o incluso mayor con agua antes de la extracción, ya que el etanol tiende a ser algo más miscible con agua que el isopropanol, lo que podría requerir diluir más para bajar su concentración relativa por debajo del umbral crítico que impide la separación de fases. Según los datos de Taylor 2000, la solubilidad de diosgenina en soluciones de sulfúrico con distintos alcoholes acuosos (etanol, metanol, isopropanol) dio recuperaciones de diosgenina 'muy similares' entre los tres alcoholes, con una tendencia hacia recuperaciones ligeramente menores en metanol y en tratamientos con 80% de agua en los alcoholes —sugiriendo que el cambio de isopropanol a etanol probablemente no alteraría dramáticamente el rendimiento de diosgenina en sí, siempre que se mantenga una proporción similar de alcohol:agua. La principal diferencia práctica sería de tipo operativo: el etanol es más volátil y más barato que el isopropanol, y algo menos tóxico, lo que podría hacerlo una alternativa razonable si el semillero necesitara sustituir el solvente por disponibilidad, sin comprometer significativamente el rendimiento de diosgenina.",
+    "hint": "Piensa en si el etanol y el isopropanol cumplen el mismo rol de 'cosolvente puente' con una polaridad razonablemente parecida.",
+    "conexion_protocolo": "Esto es relevante si el semillero considera sustituir el isopropanol por razones de costo o disponibilidad en el laboratorio.",
+    "dato_extra": "Taylor 2000 encontró experimentalmente que el rendimiento de diosgenina con metanol, etanol e isopropanol fue 'very similar' entre sí, con una ligera tendencia a menor recuperación con metanol — un dato empírico directo que respalda esta predicción teórica.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_017",
+      "dio_fq_011"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_038",
+    "deck": "fisicoquimica",
+    "nivel": 4,
+    "tipo": "caso_problema",
+    "area": "hidrolisis",
+    "pregunta": "El protocolo del semillero usa 4h de reflujo, asumiendo que el margen seguro se extiende hasta cerca de las 6h (basado en Peng et al. 2011, un sistema con H₂SO₄ 0.8M a 120°C). Pero Taylor et al. 2000, trabajando con el sistema de solvente IDÉNTICO al protocolo (H₂SO₄ en iPrOH 70%, 100°C), encontraron que el rendimiento óptimo se alcanza a las 2h, con dienos de degradación marcadamente altos ya a las 12h. ¿Qué le recomiendas al semillero hacer con esta información, y por qué?",
+    "respuesta_modelo": "Esta es una tensión real entre dos fuentes de literatura, no un error de ninguna de ellas — la diferencia probablemente se explica porque son sistemas distintos: Peng usa ácido más diluido pero temperatura más alta (120°C vs 100°C), lo cual cambia la cinética relativa de hidrólisis vs degradación de forma no trivial. La recomendación correcta no es simplemente 'cambiar a 2h' basándose en un solo paper, ni tampoco ignorar el hallazgo y seguir con 4h sin cuestionarlo. Lo apropiado es diseñar un experimento piloto propio: tomar una submuestra del material real del semillero (D. rotundata, ya que tiene la señal más fuerte) y correr hidrólisis en paralelo a 2h, 4h y 6h, con el resto de condiciones idénticas al protocolo, midiendo el IC resultante en cada punto temporal. Si el IC a las 2h es comparable o mayor al de 4h, eso confirmaría empíricamente, con el material real y las condiciones exactas del semillero, que 2h sería preferible —ahorrando tiempo de laboratorio y reduciendo el riesgo de degradación acumulada. Si el IC sigue subiendo hasta las 4h, eso indicaría que el sistema del semillero se comporta más como el de Peng que como el de Taylor, posiblemente por diferencias en la matriz vegetal (Dioscorea colombiana vs fenogreco) que afectan la cinética de liberación de saponinas desde el tejido antes de que ocurra la hidrólisis del enlace glucosídico en sí. En cualquier caso, este experimento piloto de 3 puntos temporales es barato, rápido de ejecutar, y resuelve la ambigüedad con evidencia directa del sistema real en vez de extrapolar de sistemas parecidos pero no idénticos.",
+    "hint": "No hay una respuesta correcta única en la literatura para este caso concreto — la mejor respuesta es diseñar el experimento que resuelva la ambigüedad con el material real del semillero.",
+    "conexion_protocolo": "Este es un ejemplo directo y accionable de cómo verificar empíricamente una decisión de protocolo antes de la Fase 2 cuantitativa, en vez de asumir que la literatura general aplica sin modificación al sistema específico.",
+    "dato_extra": "Este tipo de discrepancia entre estudios aparentemente similares mostrando 2h vs 6h como óptimo es exactamente el tipo de patrón que un científico experimentado aprende a reconocer: cuando dos papers 'contradicen' pero en realidad describen sistemas sutilmente distintos, la resolución casi siempre está en un experimento propio, no en elegir cuál paper 'tiene razón' en abstracto.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_029"
+    ],
+    "desbloquea": [
+      "dio_fq_050"
+    ]
+  },
+  {
+    "id": "dio_fq_039",
+    "deck": "fisicoquimica",
+    "nivel": 4,
+    "tipo": "caso_problema",
+    "area": "antipardeamiento",
+    "pregunta": "Egwim et al. 2013, trabajando específicamente con D. rotundata, encontraron que el ácido ascórbico SÍ inhibió parcialmente la actividad enzimática de la PPO, pero el pardeamiento visual del producto final AUMENTÓ de todos modos respecto al control sin tratar — porque el ascórbico se autooxida más rápido que los fenoles del tejido y sus propios productos de degradación son de color café. El semillero usa una solución cítrico-ascórbica como pretratamiento antipardeamiento en uno de sus dos polvos. ¿Cómo interpretarías si el polvo 'con antipardeamiento' resulta visualmente MÁS oscuro que el polvo 'sin antipardeamiento', y qué harías al respecto?",
+    "respuesta_modelo": "Este resultado, aunque contraintuitivo a primera vista, sería exactamente consistente con el mecanismo documentado por Egwim en la misma especie que trabaja el semillero: el componente ascórbico de la solución podría estar generando pardeamiento no-enzimático por autooxidación, superando cualquier beneficio de la inhibición parcial de la PPO. Esto no significa que el pretratamiento haya 'fallado' en su objetivo original de proteger contra pardeamiento enzimático —de hecho, según Egwim la actividad PPO sí estaría más controlada— sino que introduce una vía de pardeamiento alternativa que el diseño del pretratamiento no anticipó. La acción correcta no es abandonar inmediatamente el antipardeamiento, sino primero verificar la magnitud del efecto: comparar el IC (índice colorimétrico Baccou) de ambos polvos, no solo su apariencia visual, porque el pardeamiento visual y la señal a 430nm del cromóforo de diosgenina son fenómenos relacionados pero no idénticos —es posible que el oscurecimiento visual no afecte significativamente la lectura a 430nm si los pigmentos de la autooxidación del ascórbico absorben en una región distinta del espectro. Si el IC del polvo 'con antipardeamiento' resulta sistemáticamente más bajo o más variable que el del polvo sin tratar, eso sugeriría que el ascórbico está interfiriendo también en el ensayo colorimétrico, no solo en la apariencia del polvo —y en ese caso valdría la pena rediseñar el pretratamiento reemplazando el ascórbico por sulfito de sodio (metabisulfito), que Egwim encontró como inhibidor completo y sin este problema de autooxidación, aunque con la consideración adicional de que el uso de sulfitos tiene restricciones regulatorias en ciertos contextos alimentarios que no aplicarían necesariamente a un análisis de laboratorio.",
+    "hint": "Separa dos preguntas distintas: ¿el pretratamiento cumplió su función de inhibir la PPO?, y ¿el resultado visual/analítico es el deseado? Pueden tener respuestas diferentes.",
+    "conexion_protocolo": "Este es exactamente el tipo de resultado que justifica que el semillero mantenga los DOS polvos (con y sin antipardeamiento) como comparación experimental, en vez de asumir de antemano cuál será 'mejor'.",
+    "dato_extra": "Este es un ejemplo real de por qué en ciencia experimental un tratamiento diseñado para resolver un problema puede introducir un problema distinto y no anticipado — la solución no es evitar intervenir nunca, sino medir cuidadosamente el resultado neto en vez de asumir que la intención del tratamiento garantiza el efecto deseado.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_015"
+    ],
+    "desbloquea": [
+      "dio_fq_054"
+    ]
+  },
+  {
+    "id": "dio_fq_040",
+    "deck": "fisicoquimica",
+    "nivel": 4,
+    "tipo": "abierta",
+    "area": "controversia_literatura",
+    "pregunta": "Lebot et al. 2019 (1151 accesiones internacionales) reportan ausencia TOTAL de saponinas esteroidales en D. alata. Pero una fuente colombiana (Hata 2003, citada en Ramos/Duarte 2015) reporta sapogeninas presentes tanto en D. alata como en D. rotundata en material de Córdoba. El semillero trabaja con D. alata comercial de Bucaramanga. Evalúa esta contradicción y propón cómo interpretar el resultado de IC de tu propia D. alata a la luz de ambas fuentes.",
+    "respuesta_modelo": "La contradicción entre Lebot (ausencia total, 208 accesiones internacionales genotipadas y analizadas por HPTLC con estándares auténticos) y Hata (presencia, material colombiano, metodología menos detallada en el resumen disponible) probablemente no significa que una fuente esté simplemente 'equivocada'. Las explicaciones más plausibles, en orden de probabilidad, son: primero, variabilidad cultivar-específica real —es posible que existan cultivares de D. alata colombianos genéticamente distintos a los analizados por Lebot (mayormente de Nigeria y Vanuatu) que retuvieron parcialmente la capacidad biosintética que la mayoría de D. alata perdió durante la domesticación; segundo, diferencias metodológicas de sensibilidad y especificidad —el método de Hata podría no ser tan específico como el HPTLC con estándares auténticos de Lebot, y podría estar detectando falsos positivos por interferentes con estructura similar (el mismo problema de especificidad que ya vimos con fitoesteroles en el ensayo Baccou); tercero, contaminación de identidad taxonómica —confusión entre D. alata y otra especie morfológicamente similar en alguna de las dos colecciones. Para el semillero, la implicación práctica es: si el IC de la D. alata comercial de Bucaramanga resulta cercano al blanco (≈0), eso es consistente con Lebot y no requiere explicación adicional. Pero si el IC muestra una señal claramente por encima del blanco —aunque menor que D. rotundata— eso NO debe descartarse automáticamente como 'error experimental' solo porque contradice a Lebot; podría ser una observación genuina y valiosa, consistente con Hata, que amerita seguimiento con un método más específico (HPTLC con estándares, si el semillero llega a tener acceso) antes de concluir en cualquier dirección. La estrategia correcta es diseñar el experimento para poder distinguir entre las dos hipótesis, no asumir de antemano cuál de las dos fuentes tiene razón para el material colombiano específico.",
+    "hint": "No hay que 'elegir' entre Lebot y Hata — hay que diseñar el experimento del semillero de forma que el resultado real, sea cual sea, informe cuál interpretación es más plausible para su material específico.",
+    "conexion_protocolo": "Esto es directamente relevante para la interpretación de la hipótesis central del semillero (IC(DRO) > IC(DAL)) — un IC(DAL) inesperadamente alto no debe descartarse automáticamente como error.",
+    "dato_extra": "La ciencia de campo real rara vez resuelve estas contradicciones con un solo experimento adicional — más bien las va acotando gradualmente, campaña tras campaña, hasta que el patrón se vuelve claro a través de múltiples líneas de evidencia independientes.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": false,
+    "prerequisito": [
+      "dio_fq_027"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_041",
+    "deck": "fisicoquimica",
+    "nivel": 4,
+    "tipo": "abierta",
+    "area": "controversia_literatura",
+    "pregunta": "La solubilidad acuosa de la diosgenina reportada en la literatura varía en tres órdenes de magnitud entre fuentes: 0.7 ng/mL (Pawar 2020, Sun 2021) frente a 950 ng/mL (Mohammed 2023). Evalúa si esta discrepancia tiene alguna consecuencia práctica real para el protocolo del semillero, o si es un dato irrelevante para el trabajo de laboratorio actual.",
+    "respuesta_modelo": "Esta discrepancia, aunque llamativa en apariencia (tres órdenes de magnitud es una diferencia enorme para cualquier propiedad fisicoquímica), tiene relevancia práctica limitada para el protocolo actual del semillero, por una razón concreta: en ninguna etapa del protocolo se depende de que la diosgenina permanezca disuelta en agua de forma significativa —todo lo contrario, la extracción líquido-líquido con DCM está diseñada precisamente para EXPLOTAR la baja solubilidad acuosa de la diosgenina, transfiriéndola preferentemente a la fase orgánica. Que la solubilidad real sea 0.7 ng/mL o 950 ng/mL, ambos valores son extremadamente bajos en términos absolutos (microgramos por litro o menos), y ambos son consistentes con la clasificación cualitativa de 'diosgenina prácticamente insoluble en agua' que sostiene el diseño del protocolo. Donde esta discrepancia SÍ importaría es en un contexto muy distinto: si el semillero en el futuro intentara diseñar una formulación farmacéutica o cosmética con diosgenina en medio acuoso (por ejemplo, para mejorar su biodisponibilidad oral), ahí la diferencia entre 0.7 y 950 ng/mL sería decisiva para decidir si se necesitan estrategias de solubilización avanzadas (nanopartículas, ciclodextrinas, derivados hidrosolubles) o no. Para la Fase 1 actual, esta es una nota de calidad de literatura que vale la pena documentar como ejemplo de que no toda discrepancia numérica en papers tiene consecuencias prácticas inmediatas —parte del pensamiento científico maduro es reconocer cuándo una controversia importa para tu pregunta específica y cuándo no.",
+    "hint": "Pregúntate: ¿en qué paso del protocolo actual depende críticamente del valor exacto de la solubilidad acuosa de la diosgenina?",
+    "conexion_protocolo": "Ningún paso del protocolo actual (hidrólisis, extracción L-L, evaporación, derivatización) depende del valor exacto de esta solubilidad acuosa — es relevante solo si el proyecto avanza hacia aplicaciones farmacéuticas futuras.",
+    "dato_extra": "Distinguir entre 'discrepancia interesante en la literatura' y 'discrepancia que cambia una decisión práctica' es una habilidad que separa la lectura crítica superficial de la lectura crítica útil.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_022"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_042",
+    "deck": "fisicoquimica",
+    "nivel": 4,
+    "tipo": "abierta",
+    "area": "calidad_evidencia",
+    "pregunta": "Mishra & Gaikar 2004 documentan que partículas más finas (22-85 mesh) dan mayor extracción pero menor pureza de diosgenina, en un sistema de hidrotropos (sulfonato de cumeno de sodio en agua). Evalúa si es científicamente justificado usar este hallazgo para justificar decisiones sobre el tamaño de partícula (0.5mm) en el protocolo del semillero, que usa H₂SO₄/iPrOH, un sistema químicamente distinto.",
+    "respuesta_modelo": "No es plenamente justificado transferir este hallazgo de forma directa, aunque tampoco es completamente irrelevante — hay que ser precisos sobre qué tipo de evidencia es. El mecanismo general que reportan Mishra & Gaikar —partículas más finas exponen más área superficial y facilitan la extracción de compuestos internos, pero también facilitan la coextracción de impurezas de otras regiones celulares— es un principio de transferencia de masa razonablemente universal en extracción sólido-líquido, independiente del solvente específico usado. En ese sentido, es razonable esperar CUALITATIVAMENTE un compromiso similar (más rendimiento, menos pureza) con partícula fina en el sistema H₂SO₄/iPrOH del protocolo. Sin embargo, los VALORES CUANTITATIVOS específicos (62%→76% de extracción, la pureza exacta obtenida) no son transferibles, porque dependen de las propiedades específicas del solvente extractor: el sulfonato de cumeno de sodio en agua tiene una química de solubilización completamente distinta a la del H₂SO₄ en isopropanol —diferente polaridad, diferente capacidad de romper la pared celular, diferente perfil de qué impurezas específicas se solubilizan preferentemente. Usar este paper como evidencia de que 'el óptimo del semillero es también un compromiso entre rendimiento y pureza' es una inferencia razonable de principio general. Usar los números exactos de Mishra & Gaikar como si aplicaran directamente al protocolo sería un error de rigor: sería necesario un estudio equivalente con el sistema H₂SO₄/iPrOH específico —como el que sí hizo Nazir 2021 con Box-Behnken, aunque en D. deltoidea, no en D. rotundata/alata colombianas— para tener valores cuantitativos confiables aplicables al protocolo real del semillero.",
+    "hint": "Distingue entre 'el principio general es transferible' y 'los números exactos son transferibles' — no son la misma afirmación.",
+    "conexion_protocolo": "Esta distinción es relevante cada vez que el semillero cite literatura de sistemas de extracción distintos como apoyo de decisiones del protocolo propio.",
+    "dato_extra": "Este tipo de evaluación crítica de la transferibilidad de evidencia entre sistemas químicos distintos es una de las habilidades más subestimadas en la formación científica temprana —es fácil citar un paper 'relacionado' sin verificar si realmente aplica al sistema específico que se está estudiando.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_043",
+    "deck": "fisicoquimica",
+    "nivel": 4,
+    "tipo": "opcion_multiple",
+    "area": "error_deteccion",
+    "pregunta": "Un estudiante nuevo del semillero, apurado, usa celdas de plástico (poliestireno) para leer la absorbancia a 430nm de muestras derivatizadas con el reactivo Baccou (que contiene EtOAc). Días después, nota que sus celdas están opacas y agrietadas, y sus lecturas de A430 son erráticas e inconsistentes entre réplicas. ¿Cuál es el diagnóstico correcto?",
+    "opciones": {
+      "A": "El acetato de etilo del reactivo Baccou disuelve parcialmente el poliestireno de las celdas, deteriorando la celda y dando lecturas erráticas; se necesitan celdas de vidrio",
+      "B": "El poliestireno reacciona químicamente con la diosgenina formando un complejo que absorbe a otra longitud de onda, invalidando la calibración",
+      "C": "Las celdas de plástico son ópticamente inferiores a las de vidrio en general, sin relación específica con el reactivo Baccou usado en este ensayo",
+      "D": "El problema no tiene relación con el material de la celda; probablemente el espectrofotómetro necesita recalibración con un estándar certificado"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "El EtOAc disuelve o hincha muchos plásticos comunes incluido el poliestireno (A), deteriorando físicamente la celda y causando dispersión de luz no controlada. B es una fantasía sin base química real. C ignora la causa específica y la trata como problema genérico de calidad óptica. D descarta sin justificación la causa física evidente en favor de una explicación instrumental no respaldada.",
+    "hint": "Piensa en qué componente específico del reactivo Baccou podría ser incompatible químicamente con el plástico de las celdas.",
+    "conexion_protocolo": "Esta es exactamente la razón por la que el protocolo exige celdas de vidrio borosilicato, nunca plástico, para la lectura del ensayo Baccou.",
+    "dato_extra": "Este es uno de los errores de novato más comunes en química analítica: usar material desechable barato sin verificar su compatibilidad química con los solventes del ensayo específico — un error que se detecta rápido pero que puede invalidar semanas de datos si no se identifica a tiempo.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_020"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_044",
+    "deck": "fisicoquimica",
+    "nivel": 4,
+    "tipo": "opcion_multiple",
+    "area": "error_deteccion",
+    "pregunta": "El hidrolizado de una muestra sale del reflujo con color negro intenso y un ligero olor a quemado, en vez del pardo-amarillento esperado. Al derivatizar y leer, el A430 de esta muestra es prácticamente idéntico al del blanco. ¿Cuál es el diagnóstico más probable?",
+    "opciones": {
+      "A": "El color negro es normal en hidrólisis prolongada, y el A430 bajo indica que esta muestra tenía naturalmente poca diosgenina",
+      "B": "El color negro y el olor a quemado indican carbonización por sobrecalentamiento o pérdida de solvente, que probablemente destruyó también la diosgenina",
+      "C": "El olor a quemado indica que el reactivo de Baccou estaba mal preparado, sin relación con lo ocurrido durante la hidrólisis previa",
+      "D": "El color negro proviene de la formación normal del cromóforo de Baccou, y no debe interpretarse como un problema del protocolo"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Color negro intenso con olor a quemado DURANTE el reflujo es señal inequívoca de carbonización (B) por sobrecalentamiento localizado o pérdida de solvente que concentra el ácido. Esa degradación destruye compuestos orgánicos indiscriminadamente, incluida la diosgenina. A ignora que el pardo-amarillento esperado es cualitativamente distinto del negro carbonizado. C confunde dos etapas independientes del protocolo. D confunde el color esperado del cromóforo (en la derivatización) con el color del hidrolizado durante el reflujo — observaciones de pasos distintos.",
+    "hint": "Distingue el color observado DURANTE el reflujo (antes de derivatizar) del color del cromóforo que se forma DESPUÉS, en la derivatización — son dos observaciones de pasos distintos.",
+    "conexion_protocolo": "Este es el escenario exacto que el protocolo busca prevenir con la verificación cada 30 minutos del flujo de refrigerante y la temperatura del baño durante el reflujo.",
+    "dato_extra": "Este es uno de los checkpoints del piloto de metodología del protocolo: fotografiar el hidrolizado a t=0, 2h y 4h precisamente para poder diagnosticar retrospectivamente si ocurrió un problema de este tipo.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_033"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_045",
+    "deck": "fisicoquimica",
+    "nivel": 4,
+    "tipo": "abierta",
+    "area": "metodos_comparados",
+    "pregunta": "El método Le Bot 2022 (p-anisaldehído 2.3%, H₂SO₄ 45.5%, agua como solvente, lectura a 600nm) detecta saponinas esteroidales y triterpenoidales con el mismo coeficiente molar. El Baccou clásico del protocolo (p-anisaldehído 0.13%, H₂SO₄ 12.5%, EtOAc, 430nm) es más selectivo para esteroidales. ¿Cuándo el semillero debería preferir uno sobre el otro?",
+    "respuesta_modelo": "La elección depende de qué pregunta específica se está intentando responder en cada fase del proyecto. Para la Fase 1 actual —perfilaje diferencial comparativo entre D. alata y D. rotundata, donde el interés principal es detectar diferencias relativas de saponinas esteroidales entre especies— el Baccou clásico sigue siendo razonable precisamente por su mayor selectividad hacia esteroidales, que es el tipo de saponina de interés farmacológico (precursoras de diosgenina). Cambiar a Le Bot en esta fase mezclaría la señal de esteroidales con triterpenoidales, complicando la interpretación de si una diferencia observada entre especies refleja diferencias en diosgenina o en algún otro tipo de saponina no relacionado. Sin embargo, el método Le Bot sería preferible en dos escenarios concretos: primero, si el semillero quiere estimar el contenido TOTAL de saponinas de cualquier tipo (por ejemplo, para evaluar el potencial defensivo general de la planta, no específicamente el potencial de diosgenina), ya que su coeficiente molar uniforme entre familias de saponinas permite cuantificar con cualquier estándar disponible, sin necesidad de tener específicamente diosgenina pura; segundo, si en algún momento el semillero logra correr AMBOS métodos sobre el mismo extracto y compara los resultados —un ratio Le Bot/Baccou notablemente distinto de 1 indicaría presencia significativa de saponinas triterpenoidales además de las esteroidales, lo cual sería un hallazgo composicional interesante por sí mismo, no solo un problema metodológico a resolver. En síntesis: Baccou para especificidad hacia el analito de interés en la fase actual, Le Bot como complemento si se busca una imagen composicional más completa o si se quiere evitar depender de un estándar específico de diosgenina que el semillero no posee.",
+    "hint": "Piensa en si la pregunta de investigación necesita selectividad (Baccou) o cobertura total sin necesidad de estándar específico (Le Bot).",
+    "conexion_protocolo": "Esta comparación es relevante para decidir si vale la pena que el semillero implemente ambos métodos en paralelo en una fase futura del proyecto.",
+    "dato_extra": "El hecho de que Le Bot 2022 use el MISMO coeficiente molar para ambas familias de saponinas (2707±109 L·mol⁻¹·cm⁻¹) es lo que permite cuantificar con cualquier estándar de saponina disponible comercialmente, sin necesitar específicamente diosgenina pura — una ventaja práctica importante para laboratorios sin acceso a estándares certificados.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_046",
+    "deck": "fisicoquimica",
+    "nivel": 4,
+    "tipo": "caso_problema",
+    "area": "protocolo_practica",
+    "pregunta": "El filtro de café se rompe a la mitad de una filtración del hidrolizado ácido caliente, dejando el líquido parcialmente filtrado mezclado con fragmentos de papel en el erlenmeyer receptor. Han pasado ya 15 minutos desde que se sacó el matraz del reflujo. ¿Cuál es el protocolo de rescate más razonable?",
+    "respuesta_modelo": "Primero, evaluar si la muestra sigue siendo utilizable: los fragmentos de papel de filtro no son necesariamente un problema fatal —el filtro es de celulosa, un material orgánico que no debería interferir químicamente con la extracción posterior si se remueve adecuadamente antes de continuar. La acción inmediata correcta es re-filtrar el líquido, ahora usando un filtro nuevo e íntegro (preferiblemente Whatman si está disponible, o un segundo filtro de café si es la única opción, doblado o reforzado para evitar romperse de nuevo), pasando el contenido completo del erlenmeyer receptor —incluidos los fragmentos de papel que quedaron mezclados— a través del nuevo filtro. No es necesario descartar la muestra completa por este incidente, siempre que se logre una filtración completa y limpia en el segundo intento. Sin embargo, hay dos consideraciones adicionales importantes: primero, registrar el incidente y el tiempo transcurrido en el cuaderno de trazabilidad —15 minutos adicionales de exposición del hidrolizado a temperatura ambiente antes de completar la filtración y neutralización no debería causar degradación significativa (el hidrolizado ya se enfrió y el ácido diluido a temperatura ambiente reacciona mucho más lento), pero es buena práctica documentarlo por si esta muestra particular muestra un resultado atípico más adelante; segundo, verificar que el filtro de café roto no fuera de tipo blanqueado con cloro, ya que fragmentos de un filtro blanqueado en contacto prolongado con el hidrolizado ácido caliente podrían introducir trazas de compuestos clorados que interfieran en la lectura colorimétrica posterior —si había duda sobre el tipo de filtro usado, sería prudente correr un blanco adicional con el mismo lote de filtros para verificar que no hay interferencia detectable antes de confiar en el resultado de esta muestra específica.",
+    "hint": "Distingue entre 'la muestra está perdida' y 'la muestra necesita un paso de recuperación antes de continuar' — la mayoría de incidentes de filtración caen en la segunda categoría.",
+    "conexion_protocolo": "Este tipo de protocolo de rescate ante incidentes menores de laboratorio es tan importante como el protocolo principal, porque determina si datos parcialmente comprometidos se descartan innecesariamente o se rescatan con criterio.",
+    "dato_extra": "En investigación real, los incidentes menores de laboratorio (filtros rotos, derrames pequeños, interrupciones) son la norma, no la excepción — la habilidad de evaluar caso por caso si una muestra sigue siendo válida, en vez de descartar automáticamente por precaución excesiva o continuar ciegamente sin evaluar el riesgo, es una habilidad experimental tan importante como ejecutar el protocolo sin errores.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_047",
+    "deck": "fisicoquimica",
+    "nivel": 4,
+    "tipo": "abierta",
+    "area": "estadistica",
+    "pregunta": "Fay & Proschan 2010 demuestran que el test exacto o de permutación de Wilcoxon-Mann-Whitney necesita al menos 4 observaciones por grupo para tener ALGUNA posibilidad de rechazar la hipótesis nula al nivel convencional. El diseño del semillero usa n=3 réplicas biológicas por especie. Evalúa qué implica esto para el script de análisis estadístico planeado, y qué deberías hacer al respecto.",
+    "respuesta_modelo": "Esto implica que, tal como está diseñado, el test de Wilcoxon-Mann-Whitney usado en el script de R del semillero está estructuralmente incapacitado para producir un resultado 'estadísticamente significativo' con n=3 por grupo, sin importar qué tan grande sea la diferencia real entre D. rotundata y D. alata en los datos observados —no es una cuestión de si los datos son lo bastante convincentes, es una limitación matemática del test mismo con ese tamaño de muestra específico. Continuar usando WMW como test primario sería, en la práctica, garantizar de antemano que el resultado nunca podrá reportarse como 'significativo' bajo ese test, independientemente de la calidad de los datos. La corrección apropiada es cambiar el test primario a un t-test (de dos muestras, o Welch si se sospecha varianza desigual entre especies), que sí puede alcanzar significancia con n tan bajo como 2 por grupo según la misma fuente. Sin embargo, esto no es una solución mágica: de Winter 2013 muestra que aunque el t-test es válido con n=3, el poder estadístico aceptable (80%) solo se alcanza con un tamaño de efecto extremadamente grande (D≥6) en diseño no pareado —así que el cambio de test resuelve el problema de que el test sea matemáticamente incapaz de rechazar la nula, pero no garantiza que vaya a detectar la diferencia real si esta no es enorme. La recomendación completa es: usar t-test como prueba primaria, reportar siempre el tamaño de efecto (diferencia de medias con su intervalo de confianza) además del p-valor, y ser honesto en la discusión sobre las limitaciones de potencia estadística con n=3 —en vez de presentar cualquier resultado significativo o no significativo como si fuera una conclusión definitiva sobre la ausencia o presencia real de diferencias entre especies.",
+    "hint": "El problema no es solo 'qué test usar' sino entender que ningún test mágicamente resuelve las limitaciones inherentes de trabajar con muestras muy pequeñas.",
+    "conexion_protocolo": "Esta corrección debe aplicarse directamente al script de R del protocolo, reemplazando wilcox_test() por un t-test apropiado y añadiendo el reporte de tamaño de efecto.",
+    "dato_extra": "Janušonis (2009), citado en De Winter 2013, da una regla tajante: el test de Wilcoxon nunca debe usarse si un grupo tiene 3 casos y el otro 3 o 4 — una recomendación que aplica exactamente al diseño de dos grupos de n=3 del semillero.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_034"
+    ],
+    "desbloquea": [
+      "dio_fq_053"
+    ]
+  },
+  {
+    "id": "dio_fq_048",
+    "deck": "fisicoquimica",
+    "nivel": 4,
+    "tipo": "abierta",
+    "area": "metodos_comparados",
+    "pregunta": "Niño et al. 2007 usaron hidrólisis enzimática con naringinasa (97% de recuperación) en vez de hidrólisis ácida para cuantificar diosgenina en D. polygonoides colombiana. Evalúa si el semillero debería considerar cambiar a este método enzimático en vez de la hidrólisis ácida actual.",
+    "respuesta_modelo": "La hidrólisis enzimática con naringinasa tiene una ventaja mecanística real y bien fundamentada: al ser un proceso catalizado por una enzima específica para enlaces glucosídicos, evita por completo la vía de degradación por deshidratación ácida que forma el 25-spirosta-3,5-dieno —el subproducto que tanto preocupa en la hidrólisis con H₂SO₄. Esto explica la alta recuperación reportada (97%) sin necesidad de optimizar cuidadosamente un tiempo de reacción que balancee hidrólisis completa contra degradación, como sí es necesario con ácido. Sin embargo, hay razones prácticas de peso para que el semillero mantenga la hidrólisis ácida en esta fase: primero, costo y disponibilidad —la naringinasa es un reactivo enzimático especializado, considerablemente más caro y con requisitos de almacenamiento más estrictos (refrigeración, actividad que decae con el tiempo) que el H₂SO₄, un reactivo de laboratorio básico y económico; segundo, tiempo de reacción —la hidrólisis enzimática típicamente requiere tiempos de incubación más largos a condiciones más suaves, lo cual podría no ser una ventaja neta en términos de tiempo total de laboratorio; tercero, el semillero ya tiene un protocolo funcionando con hidrólisis ácida, y cambiar de método introduciría una nueva fuente de variabilidad metodológica justo cuando se está estableciendo la línea base de la Fase 1. La recomendación es mantener la hidrólisis ácida para la Fase 1 actual, pero considerar seriamente la hidrólisis enzimática como upgrade metodológico para la Fase 2 cuantitativa, especialmente si el semillero logra conseguir un estándar certificado de diosgenina y quiere minimizar cualquier fuente de pérdida de analito por degradación —ahí la inversión en naringinasa se justificaría por la mejora en exactitud de la cuantificación final.",
+    "hint": "Compara no solo la ventaja científica del método enzimático, sino también el costo, la logística y el momento del proyecto en que tendría más sentido adoptarlo.",
+    "conexion_protocolo": "Esta es una decisión de roadmap del proyecto: mantener hidrólisis ácida en Fase 1, evaluar hidrólisis enzimática como mejora en Fase 2.",
+    "dato_extra": "La naringinasa es la misma enzima usada industrialmente para reducir el amargor de jugos cítricos al hidrolizar la naringina —un ejemplo de cómo una herramienta enzimática desarrollada para un propósito completamente distinto (la industria de alimentos) termina siendo útil en fitoquímica de un cultivo no relacionado.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_049",
+    "deck": "fisicoquimica",
+    "nivel": 4,
+    "tipo": "opcion_multiple",
+    "area": "interpretacion_datos",
+    "pregunta": "Una muestra de D. rotundata da IS₇ (índice espumante a pH natural) muy alto, pero su IC (índice colorimétrico Baccou) es bajo, cercano al blanco. ¿Cuál de las siguientes es la hipótesis MENOS plausible para explicar esta combinación de resultados?",
+    "opciones": {
+      "A": "La espuma proviene mayoritariamente de dioscorina u otras proteínas solubles, no de saponinas esteroidales, explicando alta actividad espumante sin señal correspondiente en el ensayo esteroidal-específico",
+      "B": "El tubérculo tiene saponinas triterpenoidales (que también forman espuma) pero pocas o ninguna esteroidal, ya que el Baccou clásico es selectivo hacia esteroidales",
+      "C": "La diosgenina de esta muestra tiene una estructura química fundamentalmente distinta a la de otras muestras de la misma especie, lo que altera su capacidad de formar espuma sin afectar su reactividad con Baccou",
+      "D": "Hubo un error de dilución o pérdida de muestra en la hidrólisis o extracción de esta muestra particular, que redujo la señal colorimétrica sin afectar el extracto acuoso usado para el índice espumante"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "C es la hipótesis menos plausible: la diosgenina es una molécula específica con estructura definida —no varía 'fundamentalmente' entre muestras de la misma especie de forma que altere su química de espuma sin afectar su reactividad con Baccou, ya que ambas propiedades dependen de la misma estructura molecular. A, B y D son hipótesis razonables: A reconoce que el IS mide actividad tensioactiva total, no solo saponinas; B reconoce la limitación de selectividad del Baccou; D es un error operacional plausible y común en cualquier flujo experimental con múltiples etapas.",
+    "hint": "Pregúntate cuál de las cuatro opciones requeriría que la MISMA molécula (diosgenina) se comportara de forma fundamentalmente distinta entre muestras de la misma especie, sin ninguna razón química para ello.",
+    "conexion_protocolo": "Esta pregunta entrena exactamente el tipo de razonamiento diagnóstico que el protocolo requiere al interpretar discrepancias entre el índice espumante y el índice colorimétrico.",
+    "dato_extra": "En el diagnóstico de resultados discrepantes en ciencia experimental, las explicaciones que involucran errores operacionales o limitaciones conocidas del método suelen ser más plausibles a priori que las que requieren fenómenos químicos nuevos o inusuales sin evidencia independiente que los respalde — un principio cercano a la navaja de Occam aplicado a la interpretación de datos.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_032"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_050",
+    "deck": "fisicoquimica",
+    "nivel": 5,
+    "tipo": "diseno_experimental",
+    "area": "hidrolisis",
+    "pregunta": "Diseña el experimento piloto de tres puntos temporales (2h, 4h, 6h) para resolver empíricamente, con el material real del semillero, la tensión identificada entre Taylor 2000 (óptimo a 2h en sistema idéntico) y el protocolo actual (4h, asumiendo margen hasta 6h según Peng 2011).",
+    "respuesta_modelo": "Diseño experimental: usar D. rotundata como material de prueba, por tener la señal más fuerte esperada y por tanto la mayor sensibilidad para detectar diferencias entre tiempos. Tomar una única submuestra homogénea de polvo seco de un solo lote (para eliminar variabilidad biológica entre tubérculos como factor de confusión) y dividirla en al menos 9 alícuotas de masa idéntica (0.200g cada una, tres réplicas analíticas por punto temporal, para poder estimar variabilidad dentro de cada tiempo). Correr hidrólisis en paralelo, en las mismas condiciones exactas del protocolo (H₂SO₄ 2N en iPrOH 70:30, reflujo a 100°C) excepto por el tiempo: tres matraces se detienen a las 2h, tres a las 4h, tres a las 6h, todos iniciados simultáneamente o con inicio escalonado que permita que las paradas ocurran dentro de la misma sesión de trabajo. El resto del protocolo (extracción L-L, evaporación, derivatización Baccou) debe ser idéntico y, crucialmente, todas las muestras de los tres tiempos deben derivatizarse y leerse en el MISMO bloque de derivatización, con orden aleatorizado entre los nueve tubos, para eliminar batch effect como variable de confusión al comparar entre tiempos. Variable de respuesta: IC (A430neta/g DW) de cada réplica. Análisis: dado que solo hay 3 réplicas por grupo, usar t-test pareado por bloque de reflujo si el diseño lo permite, o ANOVA de un factor con post-hoc si se asume homogeneidad de varianzas entre los tres tiempos, reportando siempre el IC promedio con su desviación estándar por punto temporal y una gráfica de IC vs tiempo. Criterio de decisión: si el IC a las 2h es igual o mayor que a las 4h (dentro del margen de la desviación estándar), se adopta 2h para ahorrar tiempo de laboratorio y minimizar exposición a degradación. Si el IC sigue aumentando claramente entre 2h y 4h, se mantiene 4h y se documenta que el sistema del semillero se comporta de forma distinta al de Taylor 2000, posiblemente por diferencias en la matriz vegetal.",
+    "hint": "El diseño debe eliminar dos fuentes de confusión simultáneamente: variabilidad biológica entre tubérculos (usando un solo lote) y batch effect en la lectura (derivatizando todo junto).",
+    "conexion_protocolo": "Este experimento piloto debería ejecutarse antes de comprometerse con 4h como tiempo definitivo para la Fase 2 cuantitativa del proyecto.",
+    "dato_extra": "Este tipo de experimento de optimización de un solo parámetro, manteniendo todo lo demás constante, es la forma más simple y rápida de generar evidencia directa cuando la literatura da resultados ambiguos o contradictorios para el sistema específico de interés.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_038"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_051",
+    "deck": "fisicoquimica",
+    "nivel": 5,
+    "tipo": "diseno_experimental",
+    "area": "quimica_verde",
+    "pregunta": "Diseña, desde primeros principios fisicoquímicos, un método alternativo de extracción de diosgenina que evite tanto el H₂SO₄ concentrado como el DCM, priorizando reactivos de menor riesgo ambiental y toxicológico, y justifica cada decisión.",
+    "respuesta_modelo": "Para reemplazar el H₂SO₄ como catalizador de hidrólisis: el ácido cítrico o el ácido acético diluido son candidatos más verdes, pero su acidez es considerablemente más débil (pKa mayor), lo que probablemente requeriría tiempos de reacción mucho más largos o temperaturas más altas para lograr el mismo grado de hidrólisis del enlace glucosídico —un trade-off real entre 'verde' y 'práctico' que debe evaluarse experimentalmente. Alternativamente, la hidrólisis enzimática con naringinasa (como usa Niño 2007) evita completamente el uso de ácido fuerte, operando en condiciones suaves de pH y temperatura, con la ventaja adicional de evitar la formación del dieno de degradación por vía de deshidratación ácida —el trade-off aquí es el costo del reactivo enzimático y la necesidad de condiciones de almacenamiento más cuidadosas. Para reemplazar el DCM (clasificado como posible cancerígeno) como solvente extractor: se necesita un solvente con δ de Hildebrand similar (~20-21 MPa^0.5) pero de perfil toxicológico más favorable. El acetato de etilo (δ≈18.2) es un candidato razonable —de hecho ya se usa en el reactivo Baccou del protocolo— con menor toxicidad crónica que el DCM, aunque es más inflamable y tiene mayor miscibilidad parcial con agua, lo que podría requerir ajustar las proporciones de pre-dilución antes de la extracción L-L. El 2-metiltetrahidrofurano (2-MeTHF), derivado de biomasa, es otra alternativa emergente en química verde con polaridad compatible y menor toxicidad, aunque su disponibilidad y costo en un contexto de laboratorio universitario colombiano podrían ser limitantes prácticas reales. Un diseño experimental completo de este método alternativo debería comparar sistemáticamente: (a) hidrólisis enzimática vs ácido diluido en cuanto a rendimiento y tiempo, y (b) EtOAc o 2-MeTHF vs DCM en cuanto a eficiencia de extracción y facilidad de separación de fases, antes de adoptar cualquier combinación como reemplazo definitivo del protocolo actual.",
+    "hint": "Para cada reactivo a reemplazar, identifica primero QUÉ PROPIEDAD fisicoquímica específica cumple (acidez catalítica, o polaridad extractora) y luego busca alternativas que cumplan esa misma función con menor riesgo.",
+    "conexion_protocolo": "Esto es relevante para la Fase 3 del proyecto del semillero, que explícitamente contempla mejorar la extracción con métodos modernos.",
+    "dato_extra": "La química verde no siempre significa 'más simple' — a menudo significa un trade-off deliberado entre riesgo ambiental/toxicológico y otras variables como costo, tiempo de reacción, o complejidad operativa, que debe evaluarse caso por caso.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_009"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_052",
+    "deck": "fisicoquimica",
+    "nivel": 5,
+    "tipo": "diseno_experimental",
+    "area": "validacion_analitica",
+    "pregunta": "El semillero no tiene estándar de diosgenina y por tanto no puede validar formalmente que el IC mide específicamente diosgenina y no otro compuesto con reactividad similar. Diseña una estrategia de validación aproximada usando solo los recursos que razonablemente podría tener un semillero universitario de pregrado en Colombia.",
+    "respuesta_modelo": "Sin estándar certificado de diosgenina, la validación completa (curva de calibración con el analito puro, límites de detección y cuantificación reales) no es posible, pero sí se puede construir evidencia indirecta razonable de que el IC está midiendo predominantemente el compuesto de interés. Primera línea de evidencia: usar fenogreco (Trigonella foenum-graecum, semillas) como control positivo de clase —es una fuente bien documentada y económica de diosgenina, disponible en tiendas de especias o herbolarias, que debería dar una señal fuerte y consistente en el ensayo Baccou; su presencia como control positivo en cada sesión confirma que el reactivo funciona y que el método detecta sapogeninas esteroidales en general, aunque no confirma especificidad exclusiva hacia diosgenina. Segunda línea: correr el mismo extracto por dos métodos con selectividad distinta —Baccou (selectivo hacia esteroidales) y Liebermann-Burchard (más general para esteroides y triterpenos)— si ambos dan resultados proporcionalmente consistentes entre las muestras del semillero, eso aumenta la confianza en que la señal proviene de una familia química coherente, aunque no aísla específicamente diosgenina de otros esteroides estructuralmente similares. Tercera línea, la más rigurosa dentro de lo accesible: si la universidad tiene acceso a un espectrofotómetro UV capaz de escanear el espectro completo (no solo leer a 430nm), comparar la forma del espectro de absorción del cromóforo formado en las muestras del semillero contra el espectro reportado en la literatura para el cromóforo de Baccou específico de diosgenina pura —si el máximo de absorción y la forma general del espectro coinciden razonablemente, es evidencia indirecta de identidad química, aunque no una prueba definitiva. Cuarta línea, si existe colaboración posible con otro laboratorio o universidad con HPLC disponible: enviar 2-3 muestras representativas (las de IC más alto y más bajo) para una validación cruzada puntual por HPLC, que sí puede confirmar o refutar la interpretación del IC con una pequeña submuestra, sin necesidad de correr HPLC en todas las muestras del estudio completo. La combinación de estas líneas de evidencia —control positivo, comparación entre métodos, forma espectral, y validación cruzada puntual si es posible— no reemplaza una validación analítica formal, pero construye un caso razonablemente sólido para reportar el IC como perfilaje diferencial confiable, con las limitaciones explícitamente reconocidas.",
+    "hint": "Piensa en fuentes de evidencia INDIRECTA que no requieran comprar un estándar certificado costoso, pero que sí aumenten la confianza en la interpretación del IC.",
+    "conexion_protocolo": "Esta estrategia de validación aproximada es exactamente lo que separa un perfilaje diferencial defendible académicamente de uno que un revisor de tesis o artículo rechazaría por falta de rigor mínimo.",
+    "dato_extra": "La combinación de múltiples líneas de evidencia independientes e imperfectas, cada una insuficiente por sí sola pero convergentes en conjunto, es un principio epistemológico central en ciencia —a veces llamado 'consiliencia'— particularmente relevante cuando los recursos no permiten una validación única y definitiva.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_027",
+      "dio_fq_045"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_053",
+    "deck": "fisicoquimica",
+    "nivel": 5,
+    "tipo": "diseno_experimental",
+    "area": "estadistica",
+    "pregunta": "Rediseña completamente la estrategia de análisis estadístico del script de R del semillero, incorporando las correcciones de Fay & Proschan 2010 y De Winter 2013, y siendo honesto sobre las limitaciones que persisten incluso después de la corrección.",
+    "respuesta_modelo": "Cambios concretos al script: primero, reemplazar wilcox_test() por t.test() (con la opción var.equal=FALSE por defecto, equivalente a Welch, salvo que haya razón específica para asumir varianzas iguales) como prueba primaria para comparar IC entre D. rotundata y D. alata, usando las medias biológicas (n=3 por especie) como unidad de análisis, no las réplicas analíticas individuales, para evitar pseudoreplicación. Segundo, calcular y reportar SIEMPRE el tamaño de efecto (Cohen's D = diferencia de medias / desviación estándar combinada) junto al p-valor, no en su lugar sino además de él —esto es no negociable dado que un p-valor aislado con n=3 es poco informativo por sí mismo. Tercero, calcular el intervalo de confianza al 95% para la diferencia de medias entre especies, que comunica tanto la dirección como la incertidumbre del efecto de forma más honesta que un solo número de p-valor. Cuarto, considerar seriamente rediseñar el experimento como PAREADO si es logísticamente posible en fases futuras —por ejemplo, si se pudiera comparar D. alata y D. rotundata cultivadas en el mismo lote de suelo o condiciones ambientales apareadas, un diseño pareado con correlación intra-par alta alcanza 80% de poder con n=3, mientras que el diseño no pareado actual necesitaría un D≥6 casi inalcanzable salvo que la diferencia real sea verdaderamente enorme. Quinto, en la sección de discusión de cualquier reporte o artículo derivado de estos datos, incluir explícitamente un párrafo de limitaciones estadísticas reconociendo el tamaño de muestra pequeño, citando a Fay & Proschan y De Winter como respaldo metodológico de la elección del t-test sobre WMW, y evitando lenguaje que sobre-interprete cualquier resultado significativo como si fuera una conclusión definitiva y generalizable más allá de esta muestra específica. Lo que NO cambia con esta corrección: el problema fundamental de poder estadístico limitado con n=3 no desaparece por cambiar de test —solo se corrige el problema más grave de usar un test que era matemáticamente incapaz de detectar cualquier diferencia. Si es posible aumentar el número de réplicas biológicas en fases futuras del proyecto, eso seguirá siendo la mejora más importante disponible.",
+    "hint": "Distingue entre 'corregir el test' (necesario) y 'resolver el problema de poder estadístico' (mucho más difícil, posiblemente requiere más réplicas biológicas, no solo un test distinto).",
+    "conexion_protocolo": "Esta es la actualización directa y aplicable al script de R que se generó en una sesión anterior del proyecto del semillero.",
+    "dato_extra": "Es común en ciencia joven confundir 'usar el test estadístico correcto' con 'tener suficiente evidencia' — son dos problemas relacionados pero distintos, y corregir el primero sin reconocer las limitaciones del segundo puede llevar a conclusiones sobre-confiadas incluso con metodología técnicamente correcta.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_047"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_054",
+    "deck": "fisicoquimica",
+    "nivel": 5,
+    "tipo": "diseno_experimental",
+    "area": "antipardeamiento",
+    "pregunta": "Diseña un experimento para el semillero que determine, con su material real (D. rotundata y D. alata de Bucaramanga), si el mecanismo de autooxidación del ácido ascórbico documentado por Egwim 2013 en D. rotundata está ocurriendo en la solución antipardeamiento actual, y si está interfiriendo con la lectura del ensayo Baccou.",
+    "respuesta_modelo": "El experimento necesita separar dos preguntas: (1) ¿el pardeamiento visual del polvo cambia con el tratamiento antipardeamiento?, y (2) ¿esa diferencia visual afecta la lectura analítica del IC? Diseño: tomar tubérculos de un mismo lote de D. rotundata (para controlar variabilidad biológica) y dividir el material en al menos tres grupos de tratamiento en el pretratamiento: sin ningún tratamiento (control), con la solución cítrico-ascórbica completa del protocolo actual, y con una solución de metabisulfito de sodio (el inhibidor que Egwim encontró más efectivo sin el problema de autooxidación) como comparación positiva. Procesar los tres grupos en paralelo con el resto del protocolo idéntico (secado, molienda, hidrólisis, extracción, derivatización), y para cada grupo registrar dos variables de respuesta independientes: primero, una medida cuantitativa del color del polvo seco antes de la hidrólisis (usando un colorímetro si está disponible, o al menos fotografía estandarizada con escala de grises para comparación visual objetiva); segundo, el IC final tras el ensayo Baccou completo. Si el grupo con ascórbico muestra polvo visualmente más oscuro que el control (replicando a Egwim) PERO su IC no difiere significativamente del control, eso confirmaría que el pardeamiento visual y la señal a 430nm son fenómenos independientes, y que el pretratamiento actual —aunque estéticamente subóptimo— no está comprometiendo la validez del dato analítico principal. Si en cambio el IC del grupo con ascórbico es sistemáticamente distinto (mayor o menor) al del control, eso indicaría que la autooxidación del ascórbico SÍ interfiere con el ensayo colorimétrico, y ameritaría cambiar la solución antipardeamiento del protocolo hacia metabisulfito de sodio para las fases siguientes. Repetir el mismo diseño en D. alata permitiría verificar si el mecanismo de Egwim (documentado específicamente en D. rotundata) también aplica a la otra especie del semillero, o si hay variación específica entre especies en este aspecto también.",
+    "hint": "El experimento necesita un grupo de comparación adicional (metabisulfito) más allá de simplemente 'con o sin' el tratamiento actual, para poder distinguir si el problema es del ascórbico específicamente o del pretratamiento en general.",
+    "conexion_protocolo": "Este experimento resolvería con evidencia directa una duda metodológica real sobre uno de los dos polvos que el semillero ya está comparando en su diseño de Fase 1.",
+    "dato_extra": "Este es un ejemplo de cómo una lectura crítica de un solo paper (Egwim 2013) puede generar directamente un experimento de verificación concreto y ejecutable, en vez de quedarse solo como una nota de precaución en la discusión de un futuro reporte.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": false,
+    "prerequisito": [
+      "dio_fq_039"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_055",
+    "deck": "fisicoquimica",
+    "nivel": 5,
+    "tipo": "diseno_experimental",
+    "area": "balance_de_masa",
+    "pregunta": "Diseña un experimento de balance de masa que permita cuantificar en qué etapa específica del protocolo (hidrólisis, extracción L-L, evaporación, o derivatización) se pierde más diosgenina, usando solo los recursos que el semillero razonablemente tiene disponibles.",
+    "respuesta_modelo": "Sin estándar puro de diosgenina para hacer un experimento de recuperación (spike-recovery) ideal, el semillero puede aproximar el balance de masa combinando mediciones gravimétricas simples con el IC como proxy relativo, en varios puntos de control del protocolo. Primero, pesar el residuo sólido obtenido tras el reflujo y filtración (el material no disuelto que queda en el filtro), y compararlo contra la masa inicial de polvo seco —una fracción inesperadamente alta de residuo sólido indicaría hidrólisis incompleta, sugiriendo que parte de la diosgenina permanece atrapada como saponina no hidrolizada en vez de perderse en pasos posteriores. Segundo, en la etapa de extracción L-L, en vez de descartar la fase acuosa después de las tres extracciones con DCM, guardarla y correr el ensayo Baccou también sobre una alícuota de esa fase acuosa residual —si da una señal a 430nm significativamente por encima del blanco, eso indicaría que la extracción no fue completa y una fracción de diosgenina (o compuestos que reaccionan con Baccou) quedó sin extraer en la fase acuosa, cuantificable directamente por diferencia con el IC de la fase orgánica. Tercero, en la etapa de evaporación, pesar el matraz antes y después de evaporar el DCM para verificar cuantitativamente cuánto residuo seco se obtuvo, y si hay pérdida visible de residuo oleoso adherido a las paredes del matraz que no se logra transferir completamente al vial de reconstitución. Cuarto, en la derivatización, correr un blanco de proceso completo con una cantidad conocida de un esteroide sustituto barato y accesible (colesterol, por ejemplo, aunque no reaccione idénticamente con Baccou, sirve como trazador aproximado del comportamiento físico de un esteroide similar a través de todo el protocolo) para estimar pérdidas físicas generales del flujo de trabajo, independientemente de la reactividad específica con el reactivo. La combinación de estos cuatro puntos de control no da un balance de masa exacto y trazable en unidades absolutas de diosgenina (eso requeriría el estándar puro), pero sí identifica cualitativamente en qué etapa se concentran las mayores pérdidas relativas, permitiendo priorizar esfuerzos de optimización del protocolo hacia el paso más problemático en vez de optimizar uniformemente todo el flujo de trabajo.",
+    "hint": "Sin estándar puro no puedes medir pérdidas en unidades absolutas de diosgenina, pero sí puedes usar el IC y mediciones gravimétricas como proxies relativos en cada punto de control del protocolo.",
+    "conexion_protocolo": "Este balance de masa aproximado ayudaría a priorizar en qué paso específico del protocolo vale la pena invertir esfuerzo de optimización adicional en fases futuras.",
+    "dato_extra": "El uso de un trazador sustituto barato (como colesterol en vez de diosgenina) para estimar pérdidas físicas de un flujo de trabajo completo es una técnica común en química analítica cuando el compuesto real de interés es costoso o no está disponible en cantidad suficiente para experimentos de recuperación.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_024"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_056",
+    "deck": "fisicoquimica",
+    "nivel": 5,
+    "tipo": "diseno_experimental",
+    "area": "solubilidad",
+    "pregunta": "El δ de Hildebrand estimado de la diosgenina (~21.4 MPa^0.5) nunca se ha medido experimentalmente para este compuesto específico en la literatura revisada. Diseña un experimento simple, accesible para un laboratorio de pregrado, para estimarlo experimentalmente.",
+    "respuesta_modelo": "El método experimental más accesible para estimar el δ de Hildebrand de un sólido sin equipo especializado es el 'método de solubilidad máxima': preparar una serie de solventes puros o mezclas binarias con δ conocidos y espaciados a lo largo de un rango razonable (por ejemplo, hexano δ≈14.9, tolueno δ≈18.2, DCM δ≈20.2, acetato de etilo δ≈18.2, acetona δ≈19.9, etanol δ≈26.5, metanol δ≈29.7 — todos con valores tabulados en literatura de referencia), y medir la solubilidad de diosgenina purificada (si el semillero logra obtener una pequeña cantidad purificada de su propio extracto, por ejemplo por recristalización simple del extracto de DCM más concentrado) en cada uno de estos solventes, a temperatura controlada. El procedimiento sería: pesar cantidades conocidas de diosgenina purificada en exceso respecto a la solubilidad esperada, añadir un volumen fijo de cada solvente, agitar durante un tiempo suficiente para alcanzar equilibrio (varias horas, con agitación magnética), filtrar el sólido no disuelto, y determinar la cantidad disuelta por diferencia de masa del sólido remanente (gravimetría simple, sin necesidad de HPLC ni espectrofotometría especializada). Graficando la solubilidad medida (eje Y) contra el δ de cada solvente (eje X), se debería observar un máximo de solubilidad en la región donde el δ del solvente se aproxima al δ real de la diosgenina —el valor de δ correspondiente a ese máximo experimental es la estimación del δ real del compuesto. Limitaciones a reconocer: este método asume que la diosgenina purificada por el semillero está razonablemente libre de impurezas co-extraídas (fitoesteroles, etc.) que podrían sesgar la curva de solubilidad; y que el equilibrio de solubilidad se alcanzó completamente en el tiempo de agitación usado. Aun con estas limitaciones, el experimento daría una estimación experimental directa y específica para el material colombiano del semillero, en vez de depender de un valor teórico estimado (~21.4) nunca verificado experimentalmente en la literatura revisada.",
+    "hint": "Piensa en el método más simple posible: medir cuánto se disuelve en varios solventes de δ conocido y encontrar dónde está el máximo, sin necesitar equipo especializado.",
+    "conexion_protocolo": "Si el semillero logra determinar experimentalmente el δ real de su propia diosgenina, eso permitiría optimizar con evidencia directa la elección de solvente extractor en fases futuras del proyecto, en vez de depender de valores teóricos de la literatura.",
+    "dato_extra": "El método de solubilidad máxima para estimar δ de Hildebrand es una técnica clásica que precede por décadas a los métodos computacionales modernos de predicción de solubilidad, y sigue siendo válida y accesible para laboratorios sin instrumentación avanzada.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_009",
+      "dio_fq_011"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_057",
+    "deck": "fisicoquimica",
+    "nivel": 5,
+    "tipo": "calculo",
+    "area": "evaporacion",
+    "pregunta": "Usando Clausius-Clapeyron, calcula la temperatura a la que hervirá el DCM a 200 mbar (la presión típica de trabajo en un rotaevaporador), y evalúa si esta condición representa algún riesgo de degradación térmica para la diosgenina disuelta en el extracto.",
+    "respuesta_modelo": "N/A",
+    "solucion_detallada": "Datos: Tb normal del DCM = 312.75 K (39.6°C) a P1=760 mmHg (1013 mbar). ΔHvap≈28.7 kJ/mol. Presión objetivo: P2=200 mbar = 150 mmHg (aproximadamente). Aplicando Clausius-Clapeyron: ln(P2/P1) = -(ΔHvap/R)×(1/T2 - 1/T1). ln(150/760) = ln(0.1974) = -1.622. Despejando: -1.622 = -(28700/8.314)×(1/T2 - 1/312.75). -1.622 = -3451.4×(1/T2 - 1/312.75). (1/T2 - 1/312.75) = 1.622/3451.4 = 0.0004700. 1/T2 = 1/312.75 + 0.0004700 = 0.003198 + 0.000470 = 0.003668. T2 = 1/0.003668 ≈ 272.6 K ≈ -0.5°C. Esto significa que a 200 mbar, el DCM hierve a aproximadamente 0°C — muy por debajo de temperatura ambiente. Evaluación de riesgo: esto es EXCELENTE noticia para la preservación de diosgenina: significa que el rotaevaporador puede operar con un baño de agua a temperatura mucho más baja que 40°C (incluso cerca de temperatura ambiente) y el DCM seguirá evaporando eficientemente bajo este vacío, minimizando drásticamente cualquier exposición térmica del extracto a temperaturas elevadas durante la evaporación del solvente. El uso típico de baño a 40°C en el protocolo da un margen considerable de calor por encima del mínimo estrictamente necesario, lo cual acelera la evaporación sin representar per se un riesgo térmico serio para la diosgenina (que es termalmente estable hasta temperaturas mucho más altas que 40°C en ausencia de ácido fuerte).",
+    "hint": "Usa la misma ecuación de Clausius-Clapeyron de tarjetas anteriores, pero ahora resolviendo para T2 en vez de P2 — despeja cuidadosamente.",
+    "conexion_protocolo": "Este cálculo confirma que la etapa de evaporación del protocolo no representa un riesgo significativo de degradación térmica de diosgenina, a diferencia de la etapa de hidrólisis donde el riesgo es real y bien documentado.",
+    "dato_extra": "Este resultado —que el DCM puede evaporar a temperaturas cercanas o incluso por debajo de 0°C bajo vacío suficiente— es la razón por la que en algunos protocolos de laboratorio se usa rotaevaporación 'en frío' para compuestos extremadamente sensibles al calor, sin necesidad de ningún baño calefactor en absoluto.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_026"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_058",
+    "deck": "fisicoquimica",
+    "nivel": 5,
+    "tipo": "caso_problema",
+    "area": "revision_critica",
+    "pregunta": "Eres el revisor de un artículo enviado por el semillero que presenta el IC del ensayo Baccou como 'cuantificación de diosgenina en D. alata colombiana', reportando un valor absoluto en mg/g sin estándar certificado ni validación cruzada. Escribe los comentarios críticos que enviarías a los autores.",
+    "respuesta_modelo": "Comentario principal: el título y las conclusiones del manuscrito usan el término 'cuantificación', lo cual implica una medida absoluta y trazable del contenido real de diosgenina, pero la metodología descrita (ensayo colorimétrico Baccou sin estándar de diosgenina certificado) no respalda esa afirmación. El IC = A430neta/g DW es, en el mejor de los casos, un índice relativo comparativo entre muestras procesadas con el mismo protocolo, no una medida de concentración absoluta de un compuesto específico. Recomiendo que los autores reformulen el título y las conclusiones hacia 'perfilaje colorimétrico diferencial' o 'índice comparativo de sapogeninas esteroidales', que describe con precisión lo que el método realmente mide, sin la implicación de exactitud cuantitativa que 'cuantificación' conlleva. Comentario metodológico: el manuscrito no reporta ninguna evaluación de la especificidad del ensayo frente a interferentes conocidos —fitoesteroles co-extraídos con δ de Hildebrand similar a la diosgenina también reaccionan con el reactivo de Baccou (p-anisaldehído/H₂SO₄), lo cual puede inflar sistemáticamente la señal en una magnitud no cuantificada en este trabajo; los autores deberían al menos discutir esta limitación explícitamente, o idealmente correr una validación cruzada puntual con un método más selectivo (HPTLC o HPLC) en una submuestra representativa. Comentario estadístico: si el tamaño de muestra es n=3 por especie (no especificado claramente en el resumen), los autores deben justificar el test estadístico usado a la luz de la literatura sobre pruebas con muestras extremadamente pequeñas, y reportar tamaño de efecto e intervalos de confianza, no solo el p-valor. Comentario positivo: el diseño experimental de comparar dos especies con y sin pretratamiento antipardeamiento es sólido y la pregunta de investigación es relevante y bien conectada con la literatura existente sobre Dioscorea colombiana; con las correcciones de encuadre metodológico señaladas arriba, el trabajo sería una contribución válida como estudio de perfilaje diferencial preliminar, aunque no como cuantificación definitiva de diosgenina.",
+    "hint": "Un buen revisor no solo dice 'esto está mal' — identifica exactamente qué afirmación específica no está respaldada por la metodología, y sugiere una reformulación concreta que sí sería defendible.",
+    "conexion_protocolo": "Este ejercicio prepara directamente al semillero para la eventual sustentación o publicación de sus resultados, anticipando el tipo de objeción que un evaluador externo formularía.",
+    "dato_extra": "La distinción entre 'cuantificación' y 'perfilaje/índice comparativo' no es solo semántica en ciencia — tiene consecuencias reales sobre qué tipo de conclusiones se pueden defender legítimamente con los datos disponibles, y los revisores de journals serios son consistentemente estrictos en este punto.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_027",
+      "dio_fq_047"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_fq_059",
+    "deck": "fisicoquimica",
+    "nivel": 5,
+    "tipo": "abierta",
+    "area": "sintesis",
+    "pregunta": "Con base en todas las correcciones identificadas hoy (tensión 2h vs 4h de hidrólisis, mecanismo de autooxidación del ascórbico, controversia de tres órdenes de magnitud en solubilidad acuosa, limitación estadística de WMW con n=3), escribe el párrafo de 'Limitaciones metodológicas reconocidas' que debería incluirse en el reporte de Fase 1 del semillero.",
+    "respuesta_modelo": "Este estudio presenta varias limitaciones metodológicas que se reconocen explícitamente. Primero, el tiempo de hidrólisis (4h) se seleccionó asumiendo un margen de seguridad frente a la formación del subproducto de degradación 25-spirosta-3,5-dieno basado en literatura con condiciones de reacción distintas (Peng et al. 2011: H₂SO₄ 0.8M, 120°C); estudios con el sistema de solvente idéntico al presente protocolo (Taylor et al. 2000: H₂SO₄ en isopropanol 70%, 100°C) sugieren que el rendimiento óptimo podría alcanzarse ya a las 2h, con formación creciente de dienos hasta las 12h. No se realizó en este estudio una verificación empírica directa de esta variable con el material colombiano, lo cual se recomienda como paso prioritario antes de la Fase 2 cuantitativa. Segundo, el pretratamiento antipardeamiento con solución cítrico-ascórbica pudo haber introducido una vía de pardeamiento no-enzimático por autooxidación del componente ascórbico, un mecanismo documentado específicamente en D. rotundata por Egwim et al. (2013); no se descarta que esto haya afectado diferencialmente la comparación entre los dos polvos procesados con y sin este pretratamiento, aunque su efecto sobre la lectura analítica específica (A430) no fue evaluado de forma independiente en este estudio. Tercero, el índice colorimétrico (IC) reportado debe interpretarse como un índice relativo y comparativo entre las muestras procesadas bajo el mismo protocolo, no como una cuantificación absoluta de diosgenina, dada la ausencia de estándar certificado y la conocida falta de especificidad completa del ensayo de Baccou frente a fitoesteroles co-extraídos estructuralmente similares. Cuarto, el análisis estadístico comparativo entre especies se realizó con un tamaño de muestra de n=3 réplicas biológicas por grupo; se optó por un t-test en lugar de pruebas no paramétricas de rango (como Wilcoxon-Mann-Whitney), siguiendo la recomendación metodológica de Fay & Proschan (2010) y De Winter (2013), quienes documentan que las pruebas de rango exactas requieren un mínimo de 4 observaciones por grupo para tener alguna posibilidad de rechazar la hipótesis nula; no obstante, se reconoce que el poder estadístico con n=3 permanece limitado incluso con la prueba corregida, y los resultados deben interpretarse como preliminares hasta ampliar el número de réplicas biológicas en fases futuras del proyecto.",
+    "hint": "Un buen párrafo de limitaciones no es una lista de disculpas — es una demostración de que el equipo entiende exactamente qué puede y qué no puede concluirse de sus propios datos.",
+    "conexion_protocolo": "Este párrafo, bien escrito, es lo que distingue un reporte de Fase 1 defendible académicamente de uno que un evaluador señalaría como ingenuo sobre sus propias limitaciones.",
+    "dato_extra": "Los mejores trabajos científicos, incluso los de pregrado, no se distinguen por no tener limitaciones —todos las tienen— sino por reconocerlas con precisión específica en vez de con frases genéricas vagas como 'se necesitan más estudios'.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_fq_050",
+      "dio_fq_053",
+      "dio_fq_054"
+    ],
+    "desbloquea": []
+  }
+]

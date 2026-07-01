@@ -1,0 +1,1181 @@
+[
+  {
+    "id": "dio_bq_001",
+    "deck": "bioquimica",
+    "nivel": 1,
+    "tipo": "opcion_multiple",
+    "area": "metabolismo_secundario",
+    "pregunta": "Las plantas producen azúcares, proteínas y grasas para crecer y sobrevivir básicamente — eso es su metabolismo primario. Pero también fabrican miles de compuestos adicionales que no son esenciales para el día a día de la célula, sino para defenderse de insectos, atraer polinizadores o resistir estrés ambiental. Esa categoría de compuestos se llama:",
+    "opciones": {
+      "A": "Metabolitos secundarios: compuestos que la planta no necesita para su crecimiento básico, pero usa para defensa o señalización",
+      "B": "Enzimas digestivas: proteínas catalíticas que participan directamente en el metabolismo primario de nutrientes",
+      "C": "Hormonas de crecimiento: reguladores que controlan procesos básicos de desarrollo y división celular",
+      "D": "Proteínas estructurales: componentes que forman parte de la arquitectura física de la célula vegetal"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Los metabolitos secundarios (A) no participan directamente en el crecimiento, desarrollo o reproducción básica de la planta, pero cumplen funciones ecológicas especializadas como defensa química o señalización. Las enzimas digestivas (B), hormonas de crecimiento (C) y proteínas estructurales (D) son todas parte del metabolismo primario, esencial para el funcionamiento celular básico.",
+    "hint": "Piensa en compuestos que la planta no necesita para vivir día a día, sino para tareas especializadas como defenderse.",
+    "conexion_protocolo": "La diosgenina es, en última instancia, el producto final de una ruta de metabolismo secundario — no un compuesto que el ñame necesite para su funcionamiento celular básico.",
+    "dato_extra": "Se estima que las plantas producen colectivamente más de 200,000 metabolitos secundarios distintos identificados hasta ahora — muchos más que el número de genes que tiene cualquier planta individual, gracias a la diversificación evolutiva de rutas biosintéticas compartidas.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": [
+      "dio_bq_002",
+      "dio_bq_005"
+    ]
+  },
+  {
+    "id": "dio_bq_002",
+    "deck": "bioquimica",
+    "nivel": 1,
+    "tipo": "opcion_multiple",
+    "area": "saponinas",
+    "pregunta": "Muchas plantas producen compuestos amargos o tóxicos en concentraciones bajas específicamente para desalentar a insectos y hongos que intentan comérselas. Las saponinas cumplen exactamente este papel en Dioscorea, además de ser tensioactivas. ¿Cuál es el mecanismo principal por el que las saponinas dañan a hongos y ciertos herbívoros?",
+    "opciones": {
+      "A": "Bloquean físicamente el sistema digestivo del atacante formando una capa impermeable en su interior",
+      "B": "Se unen a esteroles de membranas celulares del atacante, como el ergosterol en hongos, desestabilizando la membrana y causando fuga celular",
+      "C": "Generan un olor tan fuerte que repele a distancia a cualquier herbívoro potencial antes del contacto",
+      "D": "Compiten con las enzimas digestivas del atacante por el mismo sitio activo, inhibiéndolas de forma competitiva"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Las saponinas, por su naturaleza anfifílica, interactúan con esteroles de membrana como el ergosterol fúngico (B), desestabilizando la membrana celular y causando pérdida de integridad. A es una fantasía mecánica sin base bioquímica. C describe un mecanismo de defensa distinto (compuestos volátiles). D describe inhibición enzimática competitiva, mecanismo diferente al de interacción con membranas.",
+    "hint": "Piensa en la naturaleza anfifílica de las saponinas y qué componente de las células de hongos e insectos podría atacar directamente.",
+    "conexion_protocolo": "Este mecanismo defensivo es la razón evolutiva última por la que Dioscorea invierte recursos metabólicos en producir saponinas — no es un accidente bioquímico, es una estrategia de supervivencia.",
+    "dato_extra": "El mismo principio de interacción saponina-esterol de membrana es la base de por qué las saponinas son tóxicas para peces en altas concentraciones (usadas tradicionalmente por comunidades indígenas como método de pesca) pero relativamente seguras por vía oral para mamíferos, cuya digestión y absorción intestinal manejan estos compuestos de forma distinta.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_001"
+    ],
+    "desbloquea": [
+      "dio_bq_020"
+    ]
+  },
+  {
+    "id": "dio_bq_003",
+    "deck": "bioquimica",
+    "nivel": 1,
+    "tipo": "opcion_multiple",
+    "area": "diosgenina",
+    "pregunta": "Desde la perspectiva de la bioquímica de la planta, la diosgenina no es lo que Dioscorea 'fabrica' directamente para almacenar — es el producto final de una larga cadena de reacciones enzimáticas que comienza con un precursor muy simple y común a casi todos los seres vivos. ¿Cuál es ese precursor inicial?",
+    "opciones": {
+      "A": "Glucosa libre, la fuente de energía más simple y directa usada por la célula vegetal en general",
+      "B": "Colesterol, el esterol que ya se encuentra formado en la membrana celular de la planta",
+      "C": "Acetil-Coenzima A (Acetil-CoA), la molécula de dos carbonos que inicia la ruta del mevalonato",
+      "D": "Aminoácidos esenciales, que la planta obtiene mayormente de la fijación de nitrógeno atmosférico"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "El Acetil-CoA (C) es el punto de partida universal de la ruta del mevalonato (MVA), que conduce eventualmente a la diosgenina. La glucosa (A) es un precursor más upstream, usado para generar Acetil-CoA vía glucólisis, no el punto de entrada directo. El colesterol (B) es de hecho un intermediario MÁS TARDÍO en esta misma ruta. Los aminoácidos (D) alimentan otras rutas de metabolismo secundario, no la ruta de esteroides.",
+    "hint": "Piensa en la molécula de dos carbonos que es el punto de entrada universal a casi todas las rutas de síntesis de lípidos y esteroides en biología.",
+    "conexion_protocolo": "Entender que la diosgenina viene de una ruta larga con muchos pasos intermedios explica por qué su concentración en el tubérculo depende de tantos factores genéticos y ambientales distintos — cada paso de la ruta es un punto potencial de regulación.",
+    "dato_extra": "El Acetil-CoA es tan central en biología que participa simultáneamente en la respiración celular, la síntesis de ácidos grasos, y la síntesis de esteroides — una especie de 'moneda metabólica universal' que las células reparten entre múltiples destinos según sus necesidades.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_001"
+    ],
+    "desbloquea": [
+      "dio_bq_009"
+    ]
+  },
+  {
+    "id": "dio_bq_004",
+    "deck": "bioquimica",
+    "nivel": 1,
+    "tipo": "opcion_multiple",
+    "area": "glucosidos",
+    "pregunta": "En la planta viva, las enzimas específicas llamadas glucosidasas pueden romper el enlace que une un azúcar a otra molécula — el mismo tipo de enlace que el protocolo de laboratorio rompe con ácido fuerte. ¿Cómo se llama genéricamente una molécula formada por un azúcar unido covalentemente a otra molécula no-azucarada?",
+    "opciones": {
+      "A": "Un polisacárido: una cadena larga de múltiples unidades de azúcar unidas entre sí sin aglicona",
+      "B": "Un lípido complejo: una biomolécula de naturaleza grasa sin relación con azúcares ni aglicona",
+      "C": "Un aminoácido modificado: una unidad estructural de proteínas con un grupo funcional adicional",
+      "D": "Un glucósido: una molécula formada por un azúcar unido covalentemente a una aglicona no-azucarada"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "Un glucósido (D) es cualquier molécula formada por un azúcar unido mediante enlace glucosídico a una aglicona no-azucarada. Un polisacárido (A) es una cadena de azúcares unidos entre sí, sin necesariamente una aglicona no-azucarada. Un lípido complejo (B) es una categoría distinta de biomoléculas. Un aminoácido modificado (C) no tiene relación estructural con esta definición.",
+    "hint": "La palabra combina 'glico-' (azúcar) con el sufijo que indica 'derivado de' — piensa en qué otras moléculas conoces con nombres parecidos, como los glucósidos cardiacos.",
+    "conexion_protocolo": "Las saponinas del ñame son glucósidos esteroidales — exactamente esta categoría de molécula, con diosgenina como aglicona.",
+    "dato_extra": "Los glucósidos cardiacos (como la digoxina, derivada de la planta Digitalis) son otro ejemplo médicamente célebre de esta misma categoría estructural — un azúcar unido a un núcleo esteroidal, aunque con efectos farmacológicos completamente distintos a los de la diosgenina.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": [
+      "dio_bq_011"
+    ]
+  },
+  {
+    "id": "dio_bq_005",
+    "deck": "bioquimica",
+    "nivel": 1,
+    "tipo": "opcion_multiple",
+    "area": "rutas_metabolicas",
+    "pregunta": "Igual que una línea de ensamblaje en una fábrica convierte materia prima en un producto terminado a través de varias estaciones de trabajo sucesivas, las células convierten moléculas simples en compuestos complejos a través de una secuencia ordenada de reacciones enzimáticas, cada una catalizada por una enzima distinta. Esa secuencia completa se llama:",
+    "opciones": {
+      "A": "Una ruta o vía metabólica: la secuencia ordenada de reacciones enzimáticas que convierte un sustrato en un producto final",
+      "B": "Un ciclo de Krebs: la ruta metabólica específica de respiración celular que genera ATP",
+      "C": "Un gradiente de concentración: la diferencia de concentración de una sustancia entre dos regiones",
+      "D": "Una cadena de transporte de electrones: el sistema de proteínas que genera un gradiente de protones"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Una ruta metabólica (A) es una secuencia ordenada de reacciones bioquímicas que convierte un sustrato inicial en un producto final a través de intermediarios sucesivos. El ciclo de Krebs (B) es una ruta metabólica particular, no el término genérico. Un gradiente de concentración (C) es un concepto de transporte, no de transformación química secuencial. La cadena de transporte de electrones (D) es otro proceso específico de respiración celular.",
+    "hint": "Piensa en el término general que describe cualquier secuencia de reacciones enzimáticas encadenadas, del cual el ciclo de Krebs es solo un ejemplo particular.",
+    "conexion_protocolo": "La ruta biosintética de diosgenina, desde Acetil-CoA hasta el producto final, tiene múltiples enzimas intermedias — entender que es una ruta con muchos pasos ayuda a comprender por qué el contenido final varía tanto entre plantas.",
+    "dato_extra": "Las rutas metabólicas rara vez son líneas rectas simples — con frecuencia se ramifican, comparten intermediarios con otras rutas, y están sujetas a múltiples puntos de regulación, lo cual hace que predecir el resultado final desde el genotipo solo sea mucho más complicado de lo que parece a primera vista.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_001"
+    ],
+    "desbloquea": [
+      "dio_bq_009"
+    ]
+  },
+  {
+    "id": "dio_bq_006",
+    "deck": "bioquimica",
+    "nivel": 1,
+    "tipo": "opcion_multiple",
+    "area": "ppo",
+    "pregunta": "Cuando cortas una manzana o pelas una papa y la dejas al aire, la superficie se oscurece en minutos. Este fenómeno está catalizado por una enzima específica presente en el tejido vegetal que se activa al exponerse al oxígeno del aire tras el corte. Esa enzima se llama:",
+    "opciones": {
+      "A": "Amilasa: la enzima que degrada el almidón en unidades más pequeñas de glucosa",
+      "B": "Polifenoloxidasa (PPO): la enzima que cataliza la oxidación de fenoles del tejido en presencia de oxígeno",
+      "C": "Celulasa: la enzima que degrada la celulosa de la pared celular vegetal",
+      "D": "Peroxidasa: una enzima que participa en reacciones distintas, usando peróxido de hidrógeno como sustrato"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "La PPO (B) es la enzima responsable principal del pardeamiento enzimático, catalizando la oxidación de fenoles en presencia de oxígeno. La amilasa (A) degrada almidón, sin relación con el pardeamiento. La celulasa (C) degrada celulosa de la pared celular. La peroxidasa (D) puede contribuir en algunos tejidos, pero la PPO es la enzima dominante en el pardeamiento clásico por corte.",
+    "hint": "Piensa en la enzima específicamente asociada al oscurecimiento de frutas y tubérculos cortados al aire, no en enzimas que degradan carbohidratos.",
+    "conexion_protocolo": "La PPO del ñame es exactamente la enzima que el pretratamiento antipardeamiento del protocolo (solución cítrico-ascórbica) busca inhibir antes del secado.",
+    "dato_extra": "La PPO requiere cobre (Cu²⁺) como cofactor en su sitio activo para catalizar la reacción — esta es la razón química precisa por la que el ácido cítrico, un buen agente quelante de metales, es efectivo inhibiendo esta enzima en muchas especies.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": [
+      "dio_bq_012",
+      "dio_bq_017"
+    ]
+  },
+  {
+    "id": "dio_bq_007",
+    "deck": "bioquimica",
+    "nivel": 1,
+    "tipo": "opcion_multiple",
+    "area": "ppo",
+    "pregunta": "El fenómeno visible de oscurecimiento que ocurre cuando el tejido vegetal cortado se expone al aire, catalizado por la PPO, se conoce con el nombre técnico de:",
+    "opciones": {
+      "A": "Fotosíntesis oxidativa: un término no estándar sin relación con el oscurecimiento por corte",
+      "B": "Respiración anaeróbica: un proceso metabólico celular sin relación directa con el oscurecimiento",
+      "C": "Pardeamiento enzimático: el oscurecimiento de tejido vegetal cortado, mediado por enzimas como la PPO",
+      "D": "Fermentación láctica: un proceso metabólico asociado a bacterias o músculo en bajo oxígeno"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "El pardeamiento enzimático (C) es el nombre técnico específico para el oscurecimiento de tejido vegetal cortado mediado por enzimas como la PPO. La fotosíntesis oxidativa (A) no es un término estándar en este contexto. La respiración anaeróbica (B) es un proceso metabólico celular sin relación directa. La fermentación láctica (D) es un proceso completamente distinto.",
+    "hint": "El nombre técnico contiene la misma raíz que 'pardo', el color café que resulta del fenómeno.",
+    "conexion_protocolo": "Prevenir el pardeamiento enzimático durante el pretratamiento del ñame es importante porque los pigmentos oscuros resultantes (melaninas) pueden interferir con la lectura colorimétrica del ensayo Baccou a 430nm.",
+    "dato_extra": "El pardeamiento enzimático es distinto del pardeamiento de Maillard (el que ocurre al tostar pan o dorar carne), que es una reacción química entre azúcares y proteínas activada por calor, no por una enzima — ambos producen colores similares por vías bioquímicas completamente diferentes.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_006"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_008",
+    "deck": "bioquimica",
+    "nivel": 1,
+    "tipo": "opcion_multiple",
+    "area": "aglicona",
+    "pregunta": "Desde la perspectiva bioquímica de la planta (no del laboratorio), ¿qué nombre recibe la parte no-azucarada de un glucósido, la que queda cuando una enzima glucosidasa remueve las cadenas de azúcar?",
+    "opciones": {
+      "A": "Glicósido residual: un término que no corresponde a terminología bioquímica estándar en este contexto",
+      "B": "Coenzima libre: un concepto distinto, relacionado con cofactores que asisten a las enzimas",
+      "C": "Polímero secundario: un término que no describe correctamente este concepto bioquímico específico",
+      "D": "Aglicona: la parte no-azucarada que queda de un glucósido tras remover las cadenas de azúcar"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "La aglicona (D) es, por definición, la parte no-azucarada de un glucósido — el mismo término se usa sin importar si la remoción del azúcar ocurre enzimáticamente en la planta o químicamente con ácido en el laboratorio. 'Glicósido residual' (A) no es terminología estándar. Una coenzima (B) es un concepto completamente distinto. Un polímero secundario (C) tampoco es el término correcto.",
+    "hint": "Es el mismo término que ya usaste para describir el producto de la hidrólisis ácida en el laboratorio — la definición no cambia según el mecanismo de ruptura del enlace.",
+    "conexion_protocolo": "La diosgenina es la aglicona de las saponinas de Dioscorea, sin importar si se libera por hidrólisis enzimática (como en la planta o con naringinasa en el método de Niño 2007) o por hidrólisis ácida (como en el protocolo del semillero).",
+    "dato_extra": "En la planta viva, las glucosidasas endógenas normalmente NO rompen las saponinas propias mientras el tejido está intacto —la separación física entre la enzima y su sustrato dentro de distintos compartimentos celulares previene la autodigestión, y solo se activa cuando el tejido se daña (por ejemplo, al ser mordido por un insecto), liberando rápidamente la aglicona tóxica como mecanismo de defensa activado por daño.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_004"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_009",
+    "deck": "bioquimica",
+    "nivel": 2,
+    "tipo": "abierta",
+    "area": "ruta_mva",
+    "pregunta": "Describe, en sus grandes etapas (sin necesidad de nombrar cada enzima), la secuencia general que lleva de Acetil-CoA a diosgenina en Dioscorea, incluyendo el papel de las enzimas del citocromo P450.",
+    "respuesta_modelo": "La ruta comienza con Acetil-CoA, que a través de la vía del mevalonato (MVA) se convierte progresivamente en isopentenil pirofosfato (IPP) y dimetilalil pirofosfato (DMAPP), las unidades básicas de cinco carbonos que se ensamblan repetidamente para formar farnesil pirofosfato y luego escualeno, una molécula lineal de 30 carbonos. El escualeno se cicla enzimáticamente en 2,3-oxidoescualeno y luego en cicloartenol (la ciclación característica de plantas, distinta de la ciclación a lanosterol que ocurre en animales), que tras varias modificaciones adicionales se convierte en colesterol o en fitoesteroles relacionados. A partir de este punto, la ruta se especializa hacia diosgenina mediante una serie de oxidaciones catalizadas por enzimas de la familia citocromo P450 —según literatura reciente sobre Dioscorea zingiberensis, enzimas de las subfamilias CYP90B y CYP90G catalizan hidroxilaciones sucesivas en posiciones específicas del anillo esteroidal (C22 y C16 respectivamente) que eventualmente permiten la formación espontánea del sistema de anillos espiro característico de la diosgenina (los anillos E y F), completando así la transformación desde el esterol de membrana común hasta la sapogenina especializada. Nota importante: la identidad exacta y numeración de estas enzimas P450 específicas de Dioscorea proviene de estudios genómicos recientes que no se han verificado en texto completo en esta revisión — se presenta aquí como el consenso general de la literatura disponible, sujeto a verificación adicional si el semillero decide profundizar en esta parte de la ruta.",
+    "hint": "Divide la ruta en tres bloques grandes: de Acetil-CoA a escualeno, de escualeno a colesterol/fitoesteroles, y de ahí a diosgenina vía oxidaciones P450 — no necesitas memorizar cada intermediario individual.",
+    "conexion_protocolo": "Entender que la diosgenina viene al final de una ruta larga con múltiples enzimas específicas ayuda a explicar por qué algunas especies de Dioscorea (como D. alata según varios estudios) parecen carecer de esta capacidad biosintética — probablemente por pérdida o inactivación de alguna enzima específica de esta rama final de la ruta.",
+    "dato_extra": "La ciclación de 2,3-oxidoescualeno hacia cicloartenol (en plantas) en vez de lanosterol (en animales y hongos) es una de las bifurcaciones evolutivas más antiguas y fundamentales entre reinos biológicos — un solo paso enzimático distinto que determina toda la química de esteroides subsiguiente de cada linaje.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_003",
+      "dio_bq_005"
+    ],
+    "desbloquea": [
+      "dio_bq_025",
+      "dio_bq_040"
+    ]
+  },
+  {
+    "id": "dio_bq_010",
+    "deck": "bioquimica",
+    "nivel": 2,
+    "tipo": "opcion_multiple",
+    "area": "variacion_interespecifica",
+    "pregunta": "Lebot et al. 2019, en un estudio de 208 accesiones internacionales de D. alata, no detectaron saponinas esteroidales en ninguna de ellas, mientras que D. rotundata sí las tuvo consistentemente (media 17.44 mg/g). La hipótesis biosintética que proponen para explicar la ausencia en D. alata es:",
+    "opciones": {
+      "A": "D. alata nunca tuvo capacidad genética para sintetizar saponinas esteroidales, siendo una diferencia ancestral desde su origen evolutivo",
+      "B": "D. alata produce saponinas normalmente, pero estas se degradan por completo durante el crecimiento del tubérculo antes de la cosecha",
+      "C": "La domesticación de D. alata pudo favorecer la pérdida de enzimas clave de la ruta, porque las saponinas dan un sabor amargo indeseable en un alimento",
+      "D": "El suelo donde se cultiva D. alata carece sistemáticamente de los micronutrientes necesarios para la síntesis de saponinas"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "La hipótesis de domesticación (C) es consistente con un patrón documentado en muchos cultivos: la selección humana tiende a favorecer variedades menos amargas, seleccionando inadvertidamente en contra de rutas de compuestos defensivos amargos. A es una afirmación más fuerte de lo que los datos permiten concluir sin evidencia filogenética adicional. B no es consistente con el diseño experimental de Lebot, que analizó tubérculos maduros ya cosechados. D ignora que la ausencia fue consistente en accesiones de orígenes geográficos distintos, apuntando a causa genética compartida, no ambiental variable.",
+    "hint": "Piensa en qué presión de selección aplicaría un agricultor humano, a lo largo de generaciones, sobre un cultivo destinado al consumo directo como alimento.",
+    "conexion_protocolo": "Esta hipótesis es directamente relevante para interpretar por qué la D. alata comercial de Bucaramanga, destinada también a consumo alimenticio, podría mostrar el mismo patrón de ausencia — aunque el semillero debe permanecer abierto a la posibilidad de excepciones, dado el hallazgo contradictorio de Hata 2003 en material colombiano.",
+    "dato_extra": "Este mismo patrón de 'domesticación reduce compuestos defensivos amargos' se ha documentado en almendras (domesticación redujo la amigdalina tóxica), lechuga silvestre (mucho más amarga que la cultivada) y berenjena, entre muchos otros cultivos — un patrón evolutivo recurrente en la agricultura humana.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_009"
+    ],
+    "desbloquea": [
+      "dio_bq_034"
+    ]
+  },
+  {
+    "id": "dio_bq_011",
+    "deck": "bioquimica",
+    "nivel": 2,
+    "tipo": "opcion_multiple",
+    "area": "estructura_saponinas",
+    "pregunta": "La dioscina es la saponina más común y estudiada de Dioscorea rotundata. Estructuralmente, es diosgenina con una cadena de azúcares (ramnosa + glucosa) unida en la posición C3. La gracillin es una saponina relacionada pero con una diferencia estructural específica. ¿Cuál es esa diferencia?",
+    "opciones": {
+      "A": "La gracillin tiene galactosa en vez de glucosa en su cadena de azúcares, con el resto de la estructura igual a dioscina",
+      "B": "La gracillin no tiene ningún azúcar unido — es diosgenina pura sin glicosilar en absoluto",
+      "C": "La gracillin usa yamogenina como aglicona en vez de diosgenina, con la misma cadena de azúcares",
+      "D": "La gracillin tiene tres cadenas de azúcares distintas unidas a la vez, mientras dioscina tiene solo una"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "La gracillin (A) comparte la misma aglicona (diosgenina) que la dioscina, pero sustituye la glucosa terminal por galactosa. B describe una molécula sin glicosilar, que sería diosgenina libre, no una saponina. C confunde la diferencia de aglicona (que distingue diosgenina de yamogenina) con la diferencia real entre dioscina y gracillin, que es de azúcar. D exagera el número de cadenas de azúcar de ambas moléculas.",
+    "hint": "La diferencia entre dioscina y gracillin está en uno de los azúcares de la cadena, no en la aglicona ni en el número de cadenas.",
+    "conexion_protocolo": "Ambas moléculas (dioscina y gracillin) se hidrolizan hacia la misma aglicona final —diosgenina— bajo el protocolo de hidrólisis ácida del semillero, así que esta distinción no afecta el resultado final del ensayo Baccou.",
+    "dato_extra": "Lebot et al. 2019 usaron exactamente cuatro estándares de referencia en su método HPTLC —dioscina, gracillin, protodioscina y protogracillin— para poder distinguir estas variantes estructurales sutiles por cromatografía, algo que el método colorimétrico Baccou no puede hacer porque todas terminan dando la misma señal tras la hidrólisis.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_004"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_012",
+    "deck": "bioquimica",
+    "nivel": 2,
+    "tipo": "opcion_multiple",
+    "area": "ppo",
+    "pregunta": "La PPO cataliza la oxidación de compuestos fenólicos incoloros del tejido vegetal hacia productos coloreados. ¿Cuál es el nombre del producto directo de esa oxidación, antes de que polimerice hacia el pigmento oscuro final (melanina)?",
+    "opciones": {
+      "A": "Ácidos grasos oxidados: productos de una vía bioquímica de peroxidación lipídica, no de fenoles",
+      "B": "Radicales libres de oxígeno puro: especies reactivas no correspondientes al producto directo de esta reacción",
+      "C": "Compuestos furánicos: productos de una vía distinta, la deshidratación de azúcares en medio ácido",
+      "D": "Ortoquinonas (o-quinonas): productos directos de la oxidación de fenoles por la PPO, antes de polimerizar en melanina"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "La PPO oxida fenoles hacia sus correspondientes o-quinonas (D), moléculas reactivas que luego polimerizan espontáneamente hacia melanina. Los ácidos grasos oxidados (A) son de una vía bioquímica completamente distinta. Los radicales libres de oxígeno (B) no son el producto directo de esta reacción. Los compuestos furánicos (C) se forman por deshidratación de azúcares en medio ácido, no por oxidación enzimática de fenoles.",
+    "hint": "El prefijo 'orto-' indica la posición de los dos grupos hidroxilo en el anillo aromático que reaccionan — busca el producto directo de esa oxidación específica.",
+    "conexion_protocolo": "Estas o-quinonas y sus productos de polimerización son exactamente lo que el pretratamiento antipardeamiento del protocolo busca prevenir, porque pueden interferir con la lectura colorimétrica del ensayo Baccou.",
+    "dato_extra": "Las o-quinonas son moléculas altamente reactivas que no solo polimerizan entre sí, sino que también pueden reaccionar con proteínas y aminoácidos cercanos, formando complejos adicionales — una de las razones por las que el pardeamiento enzimático puede afectar también el valor nutricional del tejido vegetal, no solo su apariencia.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_006"
+    ],
+    "desbloquea": [
+      "dio_bq_017",
+      "dio_bq_026"
+    ]
+  },
+  {
+    "id": "dio_bq_013",
+    "deck": "bioquimica",
+    "nivel": 2,
+    "tipo": "abierta",
+    "area": "dioscorina",
+    "pregunta": "Describe qué es la dioscorina, cuál es su punto isoeléctrico real según la literatura revisada (no un valor único), y qué le pasa a su capacidad de formar espuma cuando el pH del medio baja considerablemente.",
+    "respuesta_modelo": "La dioscorina es la proteína de almacenamiento mayoritaria del tubérculo de Dioscorea, representando entre el 80 y 90% de la proteína soluble total según varios estudios — cumple función principal de reserva de nitrógeno, pero también posee actividades enzimáticas secundarias documentadas, incluyendo actividad de anhidrasa carbónica, actividad inhibidora de tripsina, y actividad antioxidante por reducción de dehidroascorbato. A diferencia de lo que sugeriría un solo estudio aislado, el punto isoeléctrico (pI) de la dioscorina NO es un valor único: la literatura revisada muestra un rango amplio, de 3.2 a 7.1, dependiendo de la isoforma específica (existen más de treinta isoformas de dioscorina identificadas por electroforesis) y de la especie de Dioscorea analizada — estudios específicos reportan rangos de 4.33 a 5.94 (Kao et al. 2012, seis especies distintas), 5.68 a 6.38 (Conlan et al. 1998), y valores cercanos a 3.5 para la fracción de proteína soluble total en otros estudios. Respecto a la espuma: como proteína, la dioscorina pierde carga neta cerca de su punto isoeléctrico específico, momento en el cual su solubilidad es mínima y tiende a agregarse en vez de permanecer dispersa y disponible para estabilizar una interfase aire-agua —esto significa que a pH cercano a su pI (variable según la isoforma, pero generalmente en el rango ácido-neutro identificado), la capacidad de la dioscorina de contribuir a la formación de espuma disminuye considerablemente, mientras que las saponinas, al no depender de carga neta proteica para su actividad tensioactiva, mantienen su capacidad espumante independientemente del pH en el rango típico de trabajo del ensayo (pH 2 a pH 7).",
+    "hint": "No des un solo número para el pI — la literatura real muestra un rango amplio según la isoforma y la especie, y esa variabilidad es parte importante de la respuesta correcta.",
+    "conexion_protocolo": "Esta es la base bioquímica exacta del índice espumante diferenciado (IS₇ vs IS₂) del protocolo: a pH2, cerca del extremo ácido del rango de pI reportado, se espera que la contribución de dioscorina a la espuma disminuya considerablemente frente a pH7, mientras que las saponinas mantienen su actividad en ambos.",
+    "dato_extra": "El hecho de que existan más de treinta isoformas distintas de dioscorina, cada una con su propio pI específico, es un ejemplo de cómo una sola 'proteína' identificada por nombre común en realidad puede representar una familia completa de variantes genéticamente relacionadas pero bioquímicamente distintas — un patrón común en proteínas de almacenamiento vegetal.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": [
+      "dio_bq_029",
+      "dio_bq_037"
+    ]
+  },
+  {
+    "id": "dio_bq_014",
+    "deck": "bioquimica",
+    "nivel": 2,
+    "tipo": "opcion_multiple",
+    "area": "contenido_especies",
+    "pregunta": "Lebot et al. 2019 reportan una media de 17.44 mg/g de saponinas totales en D. rotundata (con accesiones individuales hasta 69.65 mg/g), mientras que D. alata mostró ausencia total en las 208 accesiones analizadas. ¿Cómo debe interpretarse correctamente este contraste al comunicar resultados del semillero?",
+    "opciones": {
+      "A": "Como un hecho biológico absoluto y universal, válido para cualquier accesión de D. alata sin excepción posible",
+      "B": "Como un patrón fuerte y bien fundamentado por un estudio amplio, pero no necesariamente inmune a excepciones en poblaciones no muestreadas",
+      "C": "Como un dato irrelevante, ya que ningún estudio internacional puede aplicarse a material de otro continente",
+      "D": "Como evidencia de que Lebot cometió un error metodológico, dado que otras fuentes reportan resultados distintos"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "B representa la interpretación científicamente madura: un estudio grande y riguroso establece un patrón sólido, pero especialmente cuando existe literatura independiente (Hata 2003) que sugiere una posible excepción, esta merece investigación, no descarte automático. A sobre-extiende las conclusiones. C es una postura anti-científica extrema. D es una acusación injustificada sin evidencia de error metodológico específico.",
+    "hint": "Busca la opción que reconoce la solidez del estudio de Lebot SIN convertirlo en una ley biológica absoluta e infalible.",
+    "conexion_protocolo": "Esta forma de pensar —tomar en serio la literatura de referencia sin tratarla como dogma absoluto— es exactamente la actitud que el semillero necesita al interpretar sus propios resultados de IC en D. alata colombiana.",
+    "dato_extra": "En ciencia, la diferencia entre 'un patrón fuertemente respaldado' y 'una ley universal sin excepciones' es una de las distinciones epistemológicas más importantes y más frecuentemente ignoradas en la comunicación científica popular.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_010"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_015",
+    "deck": "bioquimica",
+    "nivel": 2,
+    "tipo": "opcion_multiple",
+    "area": "distribucion_tuberculo",
+    "pregunta": "Lebot et al. 2019, en su análisis de cv. Wailu de D. rotundata, encontraron que la cáscara (piel + corteza) contenía 94.87 mg/g de saponinas totales, frente a 37.61 mg/g en la pulpa interna. El protocolo del semillero pela los tubérculos y descarta la cáscara. ¿Qué implicación directa tiene este dato para la interpretación del IC del semillero?",
+    "opciones": {
+      "A": "Ninguna, porque el protocolo ya compensa automáticamente esta diferencia mediante el factor fDW en el cálculo del IC",
+      "B": "Esto invalida por completo la metodología del semillero, ya que la cáscara debería usarse siempre en cualquier análisis",
+      "C": "El semillero trabaja con la fracción menos rica del tubérculo, correcto para comparar especies, pero el IC subestima el potencial total del tubérculo",
+      "D": "El dato de Lebot no es aplicable en absoluto, porque describe solo una variedad distinta a la que usa el semillero"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "C es la interpretación correcta y balanceada: trabajar solo con pulpa es una decisión metodológica razonable y defendible para comparar especies de forma consistente, pero implica que el IC representa el potencial de la pulpa, no del tubérculo completo. A es falso: el fDW corrige por humedad, no por qué fracción anatómica se analiza. B es una sobre-reacción: pelar el tubérculo es metodológicamente válido. D descarta sin justificación un dato de la misma especie solo por ser de un cultivar distinto.",
+    "hint": "Distingue entre 'esto invalida el estudio' y 'esto es una limitación real que debe reconocerse explícitamente en las conclusiones'.",
+    "conexion_protocolo": "Este es exactamente el tipo de limitación metodológica que debería aparecer en la sección de limitaciones del reporte de Fase 1 del semillero.",
+    "dato_extra": "Este patrón de mayor concentración de metabolitos secundarios defensivos en tejidos periféricos (cáscara, corteza) que en tejidos internos es común en muchas plantas, consistente con la lógica evolutiva de que las capas externas, más expuestas a ataque, se benefician de mayor inversión en defensa química.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": [
+      "dio_bq_024",
+      "dio_bq_048"
+    ]
+  },
+  {
+    "id": "dio_bq_016",
+    "deck": "bioquimica",
+    "nivel": 2,
+    "tipo": "opcion_multiple",
+    "area": "clasificacion_saponinas",
+    "pregunta": "Las saponinas se clasifican en dos grandes familias según el esqueleto de su aglicona: esteroidales y triterpenoidales. ¿Cuál es la diferencia estructural fundamental entre ambas?",
+    "opciones": {
+      "A": "Las esteroidales siempre son dulces y las triterpenoidales siempre amargas — esa es la única diferencia relevante",
+      "B": "Las esteroidales solo existen en Dioscorea, y las triterpenoidales solo en leguminosas como la soya",
+      "C": "Las esteroidales no tienen azúcares unidos, mientras las triterpenoidales siempre están glicosiladas",
+      "D": "Las esteroidales tienen un núcleo de 27 carbonos tipo colestano, mientras las triterpenoidales tienen 30 carbonos tipo oleanano u otros"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "La diferencia fundamental (D) es el número de carbonos y el tipo de esqueleto de la aglicona. A es una simplificación falsa sin base química sistemática. B es objetivamente falso: ambas familias están ampliamente distribuidas en el reino vegetal. C es falso: ambas familias típicamente se encuentran glicosiladas en la planta viva.",
+    "hint": "La diferencia clave está en el número de átomos de carbono del esqueleto base de la aglicona, no en el sabor ni en qué plantas las producen.",
+    "conexion_protocolo": "Esta distinción es exactamente la razón por la que el ensayo Baccou clásico (selectivo hacia esteroidales) y el método Le Bot 2022 (que detecta ambas familias con el mismo coeficiente molar) dan resultados potencialmente distintos sobre el mismo extracto.",
+    "dato_extra": "La soya, mencionada frecuentemente en literatura de saponinas, produce principalmente saponinas triterpenoidales, mientras que el fenogreco y la mayoría de especies de Dioscorea producen predominantemente saponinas esteroidales — una diferencia taxonómica real aunque no absoluta entre familias de plantas.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_002"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_017",
+    "deck": "bioquimica",
+    "nivel": 2,
+    "tipo": "abierta",
+    "area": "antipardeamiento",
+    "pregunta": "Explica el mecanismo bioquímico por el cual el ácido cítrico inhibe la PPO, y por qué el ácido ascórbico, aunque también actúa sobre el sistema, no siempre logra un resultado visual favorable — incluso cuando reduce parcialmente la actividad enzimática medida directamente.",
+    "respuesta_modelo": "El ácido cítrico inhibe la PPO principalmente por dos mecanismos complementarios: primero, actúa como agente quelante, secuestrando el cobre (Cu²⁺) del sitio activo de la enzima, cofactor indispensable para su actividad catalítica; segundo, reduce el pH del medio por debajo del óptimo de actividad de la enzima. El ácido ascórbico actúa por un mecanismo bioquímico distinto y más indirecto: no inhibe directamente la enzima con la misma eficacia que el cítrico, sino que reduce químicamente las o-quinonas YA FORMADAS de vuelta a sus difenoles precursores incoloros, retrasando temporalmente la acumulación visible de pigmento —actúa 'corriente abajo' de la enzima, no sobre la enzima misma. El problema documentado específicamente en Dioscorea rotundata (Egwim et al. 2013) es que el propio ácido ascórbico es más fácilmente oxidado que los fenoles del tejido vegetal, y sus productos de autooxidación son en sí mismos de color oscuro —de modo que incluso cuando la actividad enzimática de la PPO está parcialmente reducida, puede aparecer un pardeamiento visual comparable o incluso mayor al del control sin tratar, porque una vía de oscurecimiento no-enzimática está corriendo en paralelo a la vía enzimática parcialmente controlada. Esto ilustra que 'inhibir la enzima' y 'prevenir el oscurecimiento visual' no son garantizadamente equivalentes cuando el propio agente inhibidor introduce una vía de color alternativa.",
+    "hint": "Distingue el mecanismo del cítrico (actúa SOBRE la enzima, quelando su cofactor) del mecanismo del ascórbico (actúa DESPUÉS de la enzima, reduciendo el producto ya formado) — y piensa en qué pasa si el propio ascórbico se degrada generando color.",
+    "conexion_protocolo": "Esta distinción mecanística explica por qué la solución cítrico-ascórbica combinada del protocolo del semillero podría no comportarse de forma simplemente aditiva o siempre favorable —cada componente actúa por una vía bioquímica distinta, con distintas fortalezas y riesgos.",
+    "dato_extra": "Este patrón —donde un antioxidante destinado a proteger contra un tipo de daño termina generando su propio subproducto problemático— no es exclusivo de la PPO en ñame; es un tema recurrente en bioquímica de alimentos, donde 'antioxidante' no siempre significa 'sin ningún efecto secundario propio'.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_012"
+    ],
+    "desbloquea": [
+      "dio_bq_043"
+    ]
+  },
+  {
+    "id": "dio_bq_018",
+    "deck": "bioquimica",
+    "nivel": 2,
+    "tipo": "opcion_multiple",
+    "area": "variabilidad",
+    "pregunta": "Niño et al. 2007 analizaron 74 tubérculos de D. polygonoides colombiana de 10 localidades del Eje Cafetero, y encontraron un rango de 0.02% a 2.64% de diosgenina en peso seco —una variación de más de 100 veces entre individuos de la misma especie. Esta variación se describe correctamente como:",
+    "opciones": {
+      "A": "Variabilidad interespecífica, ya que refleja diferencias genéticas fundamentales entre especies distintas",
+      "B": "Variabilidad intraespecífica, atribuible a diferencias de genotipo individual, estado fisiológico y ambiente local entre las localidades muestreadas",
+      "C": "Error experimental sistemático, ya que un rango de 100 veces dentro de la misma especie es biológicamente implausible",
+      "D": "Un artefacto exclusivo de la especificidad limitada del método HPLC usado, que no ocurriría con métodos más modernos"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Esta es variabilidad intraespecífica (B) por definición, ya que ocurre dentro de una sola especie —consistente con variación genotípica individual, estado fisiológico y factores ambientales de cada localidad. A confunde el nivel taxonómico. C rechaza sin justificación un hallazgo metodológicamente sólido. D es una acusación infundada contra un método confiable.",
+    "hint": "Pregúntate si la variación ocurre DENTRO de una especie o ENTRE especies distintas — esa distinción define el término correcto.",
+    "conexion_protocolo": "Esta magnitud de variabilidad intraespecífica sugiere que el semillero debería esperar variación considerable incluso entre tubérculos individuales de la misma especie comercial de Bucaramanga, no solo entre especies distintas.",
+    "dato_extra": "Esta variabilidad de más de 100 veces dentro de una sola especie es exactamente el tipo de hallazgo que hace que un solo tubérculo analizado nunca sea representativo de 'la especie' en su conjunto —de ahí la importancia de trabajar con réplicas biológicas múltiples.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": [
+      "dio_bq_030"
+    ]
+  },
+  {
+    "id": "dio_bq_019",
+    "deck": "bioquimica",
+    "nivel": 2,
+    "tipo": "opcion_multiple",
+    "area": "indice_espumante",
+    "pregunta": "Goral et al. 2021 estudiaron la actividad de superficie (formación de espuma) de extractos de avena, castaña de indias, jabonera, soya y quinoa, y no encontraron una correlación fuerte entre el contenido total de saponinas medido por UPLC-MS y la actividad espumante observada en varios de estos extractos. ¿Qué implica correctamente este hallazgo para el índice espumante (IS) del protocolo del semillero?",
+    "opciones": {
+      "A": "El IS sigue siendo útil como indicador complementario, pero no como medida cuantitativa aislada, dado que otros componentes también contribuyen a la espuma",
+      "B": "El IS debe descartarse por completo, ya que Goral demostró que no tiene ninguna relación con saponinas en ningún caso",
+      "C": "El hallazgo de Goral solo aplica a las especies que ellos estudiaron y no tiene relevancia conceptual para Dioscorea",
+      "D": "El IS es más confiable que el ensayo Baccou, precisamente porque mide algo distinto y más completo que las saponinas"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "A es la interpretación balanceada correcta: el IS sigue teniendo valor complementario dentro de una estrategia de convergencia de índices, pero no debe tratarse como medida cuantitativa aislada. B sobre-reacciona descartando una herramienta con valor cualitativo. C ignora que el mecanismo fisicoquímico general es transferible entre especies. D invierte la lógica: medir 'algo más' que saponinas es una limitación, no una ventaja.",
+    "hint": "Busca la opción que reconoce el valor limitado y complementario del IS, sin ni descartarlo completamente ni sobre-confiar en él.",
+    "conexion_protocolo": "Esta es la razón exacta por la que el protocolo del semillero usa el IS como UNO de tres índices convergentes (junto con IC y FGL), nunca como evidencia única y suficiente.",
+    "dato_extra": "La estrategia de usar múltiples líneas de evidencia independientes, cada una imperfecta por separado pero convergentes en conjunto, es un principio metodológico transferible a prácticamente cualquier campo de investigación experimental con recursos limitados para validación exhaustiva de un solo método.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": [
+      "dio_bq_036"
+    ]
+  },
+  {
+    "id": "dio_bq_020",
+    "deck": "bioquimica",
+    "nivel": 2,
+    "tipo": "abierta",
+    "area": "funcion_biologica",
+    "pregunta": "Más allá del interés farmacéutico humano en la diosgenina, ¿por qué invertiría Dioscorea recursos metabólicos considerables en sintetizar saponinas en su tubérculo subterráneo específicamente, en vez de solo en hojas o tallos expuestos al aire?",
+    "respuesta_modelo": "El tubérculo es el órgano de reserva y propagación vegetativa de la planta —representa una inversión energética enorme acumulada durante toda una temporada de crecimiento, y su pérdida (por consumo de herbívoros subterráneos como roedores, insectos del suelo, o ataque de hongos y nematodos del suelo, un ambiente particularmente rico en patógenos) representaría un costo reproductivo mucho más grave que la pérdida de tejido foliar, que la planta puede regenerar relativamente rápido durante la temporada de crecimiento activo. Invertir en defensa química concentrada específicamente en el tubérculo —mediante saponinas tóxicas para membranas fúngicas y desagradables o tóxicas para muchos herbívoros del suelo— protege este órgano de alto valor reproductivo y de supervivencia interanual de la planta. Además, el ambiente subterráneo del suelo está particularmente expuesto a organismos patógenos durante todo el año, no solo estacionalmente como ocurre con muchos herbívoros foliares, lo cual justifica una defensa química constitutiva concentrada en este órgano específico. Este patrón de mayor inversión defensiva en órganos de reserva de alto valor es consistente con la teoría general de asignación óptima de defensa (optimal defense theory) en ecología vegetal, que predice que las plantas invierten más recursos defensivos en los tejidos cuya pérdida representaría el mayor costo relativo para su aptitud reproductiva global.",
+    "hint": "Piensa en qué representa el tubérculo para la supervivencia interanual y reproductiva de la planta, comparado con hojas que se pueden regenerar durante la misma temporada.",
+    "conexion_protocolo": "Esta lógica evolutiva es consistente con por qué el protocolo del semillero, al enfocarse en el tubérculo, está trabajando precisamente con el órgano donde se espera la mayor concentración de saponinas defensivas.",
+    "dato_extra": "La teoría de asignación óptima de defensa también predice patrones dentro del mismo órgano —consistente con el hallazgo de Lebot de que la cáscara externa del tubérculo tiene mayor concentración de saponinas que la pulpa interna protegida.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_002"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_021",
+    "deck": "bioquimica",
+    "nivel": 3,
+    "tipo": "calculo",
+    "area": "conversion_masa",
+    "pregunta": "Lebot et al. 2019 reportan una media de 17.44 mg/g de saponinas totales en D. rotundata. Si asumes que la dioscina representa aproximadamente 60% de esas saponinas totales, y sabiendo que el PM de dioscina es 869 g/mol y el de diosgenina es 414.6 g/mol, estima cuántos mg de diosgenina equivalente hay por gramo de tubérculo seco, considerando la conversión estequiométrica de dioscina a diosgenina tras hidrólisis completa.",
+    "respuesta_modelo": "N/A",
+    "solucion_detallada": "1) Saponinas totales por g de tubérculo seco: 17.44 mg/g. 2) Fracción de dioscina: 17.44 × 0.60 = 10.46 mg/g de dioscina. 3) Conversión estequiométrica: cada mol de dioscina hidrolizada produce exactamente 1 mol de diosgenina (la aglicona se libera intacta, solo se pierden los azúcares). Factor de conversión de masa = PM_diosgenina / PM_dioscina = 414.6 / 869 = 0.4771. 4) Masa de diosgenina equivalente = 10.46 mg/g × 0.4771 = 4.99 mg/g de tubérculo seco. Interpretación: aunque el contenido de dioscina (saponina intacta) es 10.46 mg/g, tras la hidrólisis solo se recupera aproximadamente 5 mg/g de diosgenina libre, porque más de la mitad de la masa molecular de la dioscina corresponde a los azúcares que se pierden durante la hidrólisis.",
+    "hint": "La conversión no es 1:1 en masa porque la dioscina pesa considerablemente más que la diosgenina sola — los azúcares que se pierden representan más de la mitad del peso molecular original.",
+    "conexion_protocolo": "Este tipo de cálculo es lo que permitiría al semillero, si en algún momento consigue datos de HPLC o HPTLC más específicos, convertir entre 'saponinas totales' y 'diosgenina equivalente esperada' para contextualizar sus propios resultados de IC.",
+    "dato_extra": "Este mismo principio de pérdida de masa molecular por remoción de azúcares aplica a cualquier glucósido — es la razón por la que el rendimiento en masa de una hidrólisis siempre es menor al 100% respecto al peso de partida del glucósido intacto, incluso cuando la conversión química es completa.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_011"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_022",
+    "deck": "bioquimica",
+    "nivel": 3,
+    "tipo": "abierta",
+    "area": "antipardeamiento",
+    "pregunta": "Si el polvo sin antipardeamiento del semillero da un IC más alto que el polvo con antipardeamiento, propón dos hipótesis mecanísticas distintas y con fundamento bioquímico —una que sea favorable al pretratamiento, otra que lo cuestione— consistentes con este resultado.",
+    "respuesta_modelo": "Hipótesis favorable al pretratamiento: el polvo sin antipardeamiento sufrió pardeamiento enzimático extenso durante el procesamiento previo al secado, y las melaninas resultantes (productos de polimerización de o-quinonas) podrían tener absorción residual en la región de 430nm, inflando artificialmente el IC de ese polvo sin que refleje realmente más contenido de diosgenina —en este caso, el IC más alto del polvo sin tratar sería un artefacto de interferencia por pigmentos, no una señal real más fuerte. Hipótesis que cuestiona el pretratamiento: consistente con el mecanismo documentado por Egwim et al. 2013 en D. rotundata, es posible que el componente ascórbico de la solución antipardeamiento haya generado su propia vía de oscurecimiento no-enzimático por autooxidación, y que además —de forma independiente al color— el ambiente ácido prolongado del pretratamiento (pH≈2.5, tiempo de inmersión) haya causado hidrólisis parcial prematura o degradación de una fracción de las saponinas termolábiles antes incluso de llegar a la etapa de hidrólisis controlada del protocolo, reduciendo el contenido real de saponinas disponibles para la extracción posterior. Ambas hipótesis son mecanísticamente plausibles y no mutuamente excluyentes; distinguirlas requeriría un experimento adicional —por ejemplo, comparar el espectro de absorción completo (no solo a 430nm) de ambos extractos para ver si el polvo sin tratar muestra un pico de absorción ancho característico de melaninas polimerizadas, superpuesto a la señal específica del cromóforo de Baccou.",
+    "hint": "Una hipótesis debe explicar el resultado como un artefacto de interferencia (el pretratamiento SÍ funciona, pero introduce una limitación analítica). La otra debe explicar el resultado como una pérdida real de saponinas causada por el propio pretratamiento.",
+    "conexion_protocolo": "Distinguir entre estas dos hipótesis es exactamente el tipo de ambigüedad que el diseño de dos polvos del semillero (con y sin antipardeamiento) está destinado a explorar, aunque requiere análisis adicional más allá de solo comparar los valores de IC.",
+    "dato_extra": "En bioquímica experimental, un mismo resultado numérico casi siempre admite más de una explicación mecanística plausible — la habilidad de generar varias hipótesis competidoras, en vez de aferrarse a la primera explicación que se te ocurre, es lo que distingue el pensamiento científico maduro del pensamiento confirmatorio.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": false,
+    "prerequisito": [
+      "dio_bq_017"
+    ],
+    "desbloquea": [
+      "dio_bq_042"
+    ]
+  },
+  {
+    "id": "dio_bq_023",
+    "deck": "bioquimica",
+    "nivel": 3,
+    "tipo": "abierta",
+    "area": "hidrolisis_enzimatica",
+    "pregunta": "Niño et al. 2007 reportan 97% de recuperación de diosgenina usando hidrólisis enzimática con naringinasa, en vez de hidrólisis ácida. Explica el mecanismo enzimático específico por el cual este método evita el problema de degradación a 25-spirosta-3,5-dieno que sí afecta a la hidrólisis ácida.",
+    "respuesta_modelo": "La naringinasa es una enzima glucosidasa (en realidad una mezcla de actividades ramnosidasa y glucosidasa) que reconoce específicamente el enlace glucosídico entre la aglicona esteroidal y su cadena de azúcares, catalizando la hidrólisis de ese enlace específico mediante un mecanismo enzimático de alta especificidad de sustrato —muy distinto del mecanismo de catálisis ácida general del H₂SO₄, que protona indiscriminadamente cualquier oxígeno susceptible en el sistema, incluyendo no solo el enlace glucosídico de interés sino también el propio grupo hidroxilo en C3 de la aglicona ya liberada. Es precisamente esta protonación adicional del C3-OH de la diosgenina libre, bajo el ambiente ácido fuerte sostenido, lo que inicia el mecanismo de deshidratación (pérdida de agua) que conduce a la formación del 25-spirosta-3,5-dieno como subproducto de degradación. La naringinasa, al operar en condiciones de pH mucho más suaves (cercanas a neutro o ligeramente ácido, típico de las condiciones óptimas de esta clase de enzimas) y al ser específica exclusivamente para el enlace glucosídico —sin capacidad catalítica sobre el grupo hidroxilo libre de la aglicona ya liberada—, simplemente no genera las condiciones químicas necesarias para que ocurra la deshidratación secundaria. El resultado es una liberación limpia y específica de diosgenina, sin la vía de degradación paralela que compite por el mismo sustrato en el método ácido.",
+    "hint": "Compara la especificidad de una enzima (que reconoce solo un tipo de enlace) con la falta de especificidad de un catalizador ácido general (que puede protonar cualquier oxígeno disponible, incluyendo el de la aglicona ya liberada).",
+    "conexion_protocolo": "Esta es la razón mecanística completa detrás de por qué Niño 2007 reporta recuperación mucho más alta (97%) que la hidrólisis ácida convencional — es una ventaja de especificidad enzimática, no solo de condiciones más suaves.",
+    "dato_extra": "La naringinasa se produce industrialmente a partir de hongos del género Aspergillus, y su nombre original viene de su uso comercial más conocido: reducir el amargor de la naringina en jugos cítricos, un ejemplo de cómo una enzima desarrollada para la industria de alimentos termina siendo útil en fitoquímica de un cultivo completamente distinto.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_004"
+    ],
+    "desbloquea": [
+      "dio_bq_048"
+    ]
+  },
+  {
+    "id": "dio_bq_024",
+    "deck": "bioquimica",
+    "nivel": 3,
+    "tipo": "abierta",
+    "area": "distribucion_tuberculo",
+    "pregunta": "Usando los datos de Lebot 2019 (cáscara 94.87 mg/g, pulpa 37.61 mg/g en cv. Wailu), predice cualitativamente qué pasaría con el IC del semillero si, en vez de pelar completamente los tubérculos, se procesaran con la cáscara incluida.",
+    "respuesta_modelo": "Si el semillero procesara los tubérculos con cáscara incluida en vez de pulpa pelada exclusivamente, se esperaría un aumento sustancial en el IC medido, proporcional a la fracción de masa que representa la cáscara respecto al tubérculo total y a la diferencia de concentración entre ambas fracciones (aproximadamente 2.5 veces más rica en saponinas la cáscara que la pulpa, según los datos específicos de Lebot para este cultivar). El aumento exacto dependería de qué porcentaje del peso seco total del tubérculo corresponde a cáscara versus pulpa —típicamente la cáscara representa una fracción menor del peso total (posiblemente 10-20% dependiendo del tamaño y forma del tubérculo), así que aunque su concentración sea mucho mayor, su contribución absoluta al IC del polvo combinado estaría ponderada por esa fracción de masa relativamente pequeña. Más allá del cambio en magnitud absoluta del IC, hay una consideración metodológica importante: si el semillero decidiera incluir cáscara, tendría que hacerlo de forma CONSISTENTE entre ambas especies comparadas (D. alata y D. rotundata) para que la comparación siga siendo válida —no sería apropiado pelar una especie y no la otra. Además, incluir cáscara introduce una fuente adicional de variabilidad entre tubérculos individuales, ya que el grosor relativo de la cáscara puede variar más entre tubérculos de distinto tamaño o edad que la composición de la pulpa interna, lo cual podría aumentar la varianza de las réplicas biológicas sin necesariamente mejorar la validez comparativa del estudio.",
+    "hint": "Piensa tanto en la magnitud del cambio esperado (proporcional a la fracción de masa de cáscara y su mayor concentración) como en las implicaciones metodológicas de cambiar el protocolo de muestreo a mitad de un estudio comparativo.",
+    "conexion_protocolo": "Esta predicción es relevante si el semillero considera en fases futuras aprovechar la cáscara descartada, que según Lebot podría ser una fracción más rica en saponinas que la pulpa actualmente analizada.",
+    "dato_extra": "El hallazgo de que la cáscara es más rica que la pulpa sugiere una pregunta de investigación adicional interesante para el semillero: la cáscara que actualmente se descarta durante el pretratamiento podría tener valor por sí misma como subproducto de mayor concentración, en vez de ser simplemente residuo.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": false,
+    "prerequisito": [
+      "dio_bq_015"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_025",
+    "deck": "bioquimica",
+    "nivel": 3,
+    "tipo": "opcion_multiple",
+    "area": "ruta_mva",
+    "pregunta": "En la ruta biosintética general, el 2,3-oxidoescualeno es un intermediario clave que se cicla hacia cicloartenol en plantas (precursor de fitoesteroles y, en Dioscorea, eventualmente de diosgenina). ¿Qué determina que esta ciclación ocurra hacia cicloartenol en plantas y no hacia lanosterol, como ocurre en animales y hongos?",
+    "opciones": {
+      "A": "Las plantas usan una ciclasa distinta (cicloartenol sintasa) que estabiliza el carbocatión de forma diferente a la lanosterol sintasa animal, dejando un grupo ciclopropano característico",
+      "B": "La temperatura corporal más baja de las plantas comparada con animales de sangre caliente favorece termodinámicamente la formación de cicloartenol",
+      "C": "Las plantas no tienen capacidad enzimática de sintetizar lanosterol en absoluto, siendo cicloartenol la única opción química posible",
+      "D": "La diferencia depende exclusivamente de la disponibilidad de oxígeno molecular, mayor en tejido fotosintético que en tejido animal"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "La diferencia (A) radica en la enzima ciclasa específica de cada linaje: la cicloartenol sintasa de plantas estabiliza el carbocatión de forma distinta a la lanosterol sintasa animal, dejando un grupo ciclopropano característico ausente en el lanosterol. B es una explicación termodinámica sin base mecanística real. C es parcialmente cierto en la práctica pero la razón real es la ausencia de la enzima específica, no una imposibilidad química fundamental. D introduce una variable sin relación mecanística real con esta bifurcación.",
+    "hint": "Piensa en qué determina el resultado específico de una reacción de ciclación catalizada enzimáticamente: la enzima específica presente, no factores externos generales como temperatura u oxígeno.",
+    "conexion_protocolo": "Esta bifurcación evolutiva temprana en la ruta es la razón última por la que la diosgenina —y los esteroides vegetales en general— tiene una relación estructural pero no idéntica con el colesterol animal, a pesar de compartir gran parte de la ruta biosintética inicial.",
+    "dato_extra": "Esta especificidad de ciclasas es un ejemplo célebre de cómo una sola enzima puede determinar toda una rama evolutiva de química de productos naturales — un cambio en una sola proteína catalítica hace hace cientos de millones de años sigue determinando hoy la diferencia fundamental entre la química de esteroides de plantas y de animales.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_009"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_026",
+    "deck": "bioquimica",
+    "nivel": 3,
+    "tipo": "abierta",
+    "area": "interferencia_analitica",
+    "pregunta": "Conecta el mecanismo de la PPO con el ensayo colorimétrico Baccou: ¿por qué el pardeamiento enzimático residual, si no se controla bien en el pretratamiento, podría afectar directamente la lectura del IC?",
+    "respuesta_modelo": "El pardeamiento enzimático produce, a través de la actividad de la PPO, primero o-quinonas y luego, tras su polimerización espontánea, melaninas — pigmentos de estructura compleja y parcialmente indefinida, pero que en general presentan absorción de luz visible amplia y no específica a lo largo de un rango extenso del espectro (incluyendo, potencialmente, la región de 430nm donde se lee el cromóforo del ensayo Baccou). Si una muestra de ñame sufrió pardeamiento significativo antes o durante el procesamiento —por ejemplo, si el pretratamiento antipardeamiento no fue completamente efectivo, o si transcurrió demasiado tiempo entre el corte y la inmersión en la solución protectora—, los pigmentos de melanina resultantes co-extraerían y co-procesarían junto con la diosgenina a lo largo de todo el protocolo, y contribuirían con una señal de absorbancia adicional a los 430nm, superpuesta a la señal real del cromóforo específico de Baccou formado con la diosgenina. Esto introduciría una fuente de sobreestimación sistemática del IC, cuya magnitud dependería de cuánto pardeamiento ocurrió en cada muestra particular —lo cual la convierte en una fuente de variabilidad adicional entre muestras que no refleja diferencias reales en contenido de saponinas, sino diferencias en qué tan bien funcionó el pretratamiento antipardeamiento en cada caso individual. El blanco de matriz del protocolo (que incluye el mismo pretratamiento aplicado a un control negativo como el arroz) está diseñado precisamente para intentar corregir esta interferencia de fondo, aunque de forma imperfecta si el grado de pardeamiento varía sustancialmente entre muestras individuales del mismo lote.",
+    "hint": "Piensa en si las melaninas (el producto final del pardeamiento) tienen o no absorción de luz en la misma región del espectro donde se lee el cromóforo de Baccou.",
+    "conexion_protocolo": "Esta es la conexión mecanística directa entre por qué el protocolo necesita un pretratamiento antipardeamiento efectivo Y un blanco de matriz —ambos abordan la misma fuente potencial de interferencia desde ángulos complementarios.",
+    "dato_extra": "Las melaninas son notoriamente difíciles de caracterizar espectroscópicamente de forma precisa porque no tienen una estructura molecular única y definida, sino que son polímeros heterogéneos con absorción de luz de banda ancha —una de las razones por las que 'restar el pardeamiento' analíticamente es más complicado que restar la señal de un compuesto puro conocido.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_012"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_027",
+    "deck": "bioquimica",
+    "nivel": 3,
+    "tipo": "opcion_multiple",
+    "area": "interpretacion_indices",
+    "pregunta": "Un tubérculo de D. rotundata comprado en el mercado local da IS₇=250mm (espuma alta) pero IC Baccou=0.08 (cercano al blanco). ¿Cuál de las siguientes es la explicación MÁS plausible, dado lo que sabes sobre la especificidad relativa de cada índice?",
+    "opciones": {
+      "A": "El tubérculo definitivamente no pertenece a D. rotundata, sino que fue mal identificado en el mercado y en realidad es D. alata",
+      "B": "El resultado es imposible biológicamente y debe descartarse sin más análisis, ya que siempre debe haber convergencia entre IS e IC",
+      "C": "La espuma proviene predominantemente de otros tensioactivos de la matriz, como dioscorina, mientras el contenido de saponinas esteroidales detectable por Baccou es bajo",
+      "D": "El ensayo Baccou falló completamente en esta sesión, ya que ningún tubérculo de D. rotundata puede dar IC tan bajo"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "C es la explicación más plausible: el IS mide actividad tensioactiva TOTAL (Goral 2021 documenta que otros componentes no-saponina contribuyen a la espuma), mientras Baccou es selectivo hacia saponinas esteroidales — una discrepancia como esta es el patrón esperado cuando la espuma proviene mayoritariamente de proteínas u otros tensioactivos. A es una conclusión extrema no justificada solo por esta discrepancia. B ignora la variabilidad intraespecífica bien documentada (Niño 2007, rango de 100 veces dentro de una especie). D es una acusación sin evidencia de falla instrumental específica.",
+    "hint": "Recuerda que el IS mide actividad tensioactiva total (cualquier compuesto que forme espuma), mientras que Baccou es específico hacia saponinas esteroidales — la discrepancia puede reflejar simplemente que están midiendo cosas distintas.",
+    "conexion_protocolo": "Este es exactamente el tipo de discrepancia entre índices que justifica la estrategia de convergencia de múltiples líneas de evidencia del protocolo, en vez de depender de un solo índice como si fuera suficiente por sí solo.",
+    "dato_extra": "Este patrón de 'alta espuma, bajo IC' sería especialmente interesante de investigar más a fondo si se repite consistentemente en varios tubérculos de la misma procedencia —podría indicar una fuente local con perfil bioquímico distinto al típico, digno de estudio adicional en vez de descartarse como anomalía.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_019"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_028",
+    "deck": "bioquimica",
+    "nivel": 3,
+    "tipo": "abierta",
+    "area": "variacion_interespecifica",
+    "pregunta": "Lebot 2019 reporta que D. cayenensis tuvo la media más alta de saponinas totales (42.15 mg/g) entre las especies estudiadas, superando incluso a D. rotundata (17.44 mg/g). Propón una explicación evolutiva Y una explicación agronómica para este contraste.",
+    "respuesta_modelo": "Explicación evolutiva: D. cayenensis y D. rotundata, aunque ambas cultivadas extensamente en África Occidental, pueden tener historias de domesticación distintas en cuanto a intensidad y objetivos de selección —si D. cayenensis fue sometida a una presión de selección humana menos intensa hacia la reducción de amargor (por ejemplo, si tradicionalmente se procesa siempre con métodos que eliminan compuestos amargos antes del consumo, reduciendo la presión selectiva directa sobre el sabor del tubérculo crudo), podría haber retenido una capacidad biosintética de saponinas más cercana a la de sus ancestros silvestres que D. rotundata, que pudo haber sido seleccionada más directamente hacia menor amargor para consumo más directo. Explicación agronómica: es posible que D. cayenensis se cultive tradicionalmente bajo condiciones de mayor estrés biótico (presión de plagas o patógenos del suelo) en las regiones donde se ha estudiado, lo cual —consistente con la función defensiva de las saponinas documentada en biología vegetal— induciría mayor inversión metabólica en compuestos de defensa como respuesta adaptativa a ese ambiente de cultivo específico, independientemente de diferencias genéticas de base entre las dos especies. Ambas explicaciones no son mutuamente excluyentes, y de hecho es plausible que ambos factores —diferencia genética de base por historia de domesticación distinta, y modulación ambiental por presión de estrés biótico local— contribuyan simultáneamente al contraste observado. Distinguir la contribución relativa de cada factor requeriría estudios de jardín común (cultivar ambas especies en condiciones idénticas y controladas) para aislar el componente genético del componente ambiental.",
+    "hint": "Una explicación debe apelar a diferencias genéticas heredadas (historia evolutiva/domesticación), la otra a diferencias en las condiciones de cultivo actuales (ambiente, estrés biótico) — y ambas pueden ser ciertas simultáneamente.",
+    "conexion_protocolo": "Este tipo de razonamiento dual (genético vs. ambiental) es relevante si el semillero en algún momento considera por qué su propio material comercial de Bucaramanga podría diferir de los valores reportados en estudios internacionales para las mismas especies.",
+    "dato_extra": "El diseño experimental de 'jardín común' (common garden experiment), donde se cultivan múltiples genotipos o especies bajo condiciones idénticas para aislar el componente genético del ambiental, es una de las herramientas metodológicas más elegantes y poderosas de la biología evolutiva y agronómica, aunque requiere tiempo y recursos considerables para ejecutarse correctamente.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_010"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_029",
+    "deck": "bioquimica",
+    "nivel": 3,
+    "tipo": "opcion_multiple",
+    "area": "dioscorina_desnaturalizacion",
+    "pregunta": "Durante la hidrólisis del protocolo (H₂SO₄ 2N, pH<0, 100°C, 4h), ¿qué le ocurre bioquímicamente a la dioscorina presente en el polvo de ñame, considerando su naturaleza proteica?",
+    "opciones": {
+      "A": "La dioscorina permanece completamente intacta y funcional, ya que las proteínas son generalmente resistentes a ácido extremo y alta temperatura",
+      "B": "La dioscorina se convierte químicamente en una nueva saponina esteroidal bajo estas condiciones, contribuyendo a la señal de Baccou",
+      "C": "La dioscorina es insensible al pH del medio, y solo se desnaturaliza por exposición a luz ultravioleta, no por temperatura o acidez",
+      "D": "La dioscorina se desnaturaliza irreversiblemente por la combinación de pH extremo y alta temperatura sostenida, perdiendo su estructura terciaria y toda actividad funcional"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "La combinación de pH extremadamente bajo y temperatura elevada sostenida es una condición clásica de desnaturalización proteica irreversible (D), que rompe la estructura terciaria nativa. A ignora que estas son condiciones muy por fuera del rango de estabilidad de la mayoría de proteínas globulares. B es una fantasía química: las proteínas no se convierten en esteroides, son categorías químicas distintas. C ignora los efectos bien establecidos de pH y temperatura sobre estructura proteica.",
+    "hint": "Piensa en qué le pasa en general a cualquier proteína globular bajo condiciones de pH extremo y calor sostenido — un fenómeno muy bien establecido en bioquímica de proteínas.",
+    "conexion_protocolo": "Esta es la razón bioquímica por la cual el índice espumante (IS) del protocolo NUNCA se mide sobre el hidrolizado ácido, sino sobre un extracto acuoso preparado por separado con el polvo sin hidrolizar — la dioscorina necesita permanecer en su estado nativo para que el IS refleje su contribución real.",
+    "dato_extra": "Este mismo principio de desnaturalización ácida-térmica es la base del ceviche (donde el ácido cítrico del limón desnaturaliza las proteínas del pescado sin necesidad de calor) y de la cuajada de leche con limón — fenómenos cotidianos que ilustran el mismo mecanismo bioquímico que ocurre, de forma mucho más extrema, en el reflujo ácido del protocolo.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_013"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_030",
+    "deck": "bioquimica",
+    "nivel": 3,
+    "tipo": "opcion_multiple",
+    "area": "variabilidad",
+    "pregunta": "La variabilidad de 0.02% a 2.64% de diosgenina reportada por Niño 2007 dentro de una sola especie (D. polygonoides) dificulta específicamente qué aspecto de un eventual escalado industrial de la extracción de diosgenina desde esta fuente?",
+    "opciones": {
+      "A": "Dificulta principalmente la extracción química en sí, ya que un rango tan amplio requeriría cambiar completamente el solvente extractor según cada tubérculo individual",
+      "B": "Dificulta principalmente la predicción de rendimiento y planificación de producción, ya que un lote de materia prima homogénea en apariencia podría rendir cantidades de producto final muy dispares e impredecibles sin selección o caracterización previa del material",
+      "C": "Dificulta exclusivamente el almacenamiento del tubérculo, ya que tubérculos con más diosgenina requieren condiciones de almacenamiento completamente distintas a los de menos contenido",
+      "D": "No representa ninguna dificultad práctica real, ya que el promedio poblacional siempre sería suficiente para cualquier planificación industrial sin importar la varianza individual"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "La variabilidad intraespecífica de esta magnitud dificulta principalmente la predicción confiable de rendimiento (B): un lote de tubérculos visualmente similares podría contener una mezcla impredecible de individuos ricos y pobres en diosgenina, haciendo que el rendimiento final de un proceso de extracción a escala sea difícil de proyectar sin selección previa (por ejemplo, mediante screening rápido con un método más simple como el índice espumante) o sin homogeneización mediante mezcla de múltiples fuentes. A exagera la implicación hacia el solvente, que no necesita cambiar según el contenido de diosgenina de cada tubérculo. C es una afirmación sin fundamento sobre almacenamiento diferencial. D minimiza incorrectamente el problema: la varianza alta, no solo la media, es crítica para planificación industrial confiable, especialmente si se necesita garantizar un rendimiento mínimo por lote de producción.",
+    "hint": "Piensa en la diferencia entre 'saber el promedio de una población' y 'poder predecir con confianza el rendimiento de un lote específico de materia prima' cuando la varianza es muy alta.",
+    "conexion_protocolo": "Esta consideración es relevante si el semillero, en fases futuras, considera escalar la extracción más allá de un estudio de perfilaje —la variabilidad individual sería un factor de riesgo de producción a gestionar, no solo un dato académico interesante.",
+    "dato_extra": "En la industria farmacéutica de productos naturales, este tipo de variabilidad de materia prima es precisamente la razón por la que muchos procesos incluyen un paso de screening rápido y económico de cada lote antes de comprometer recursos a la extracción a gran escala del lote completo.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_018"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_031",
+    "deck": "bioquimica",
+    "nivel": 3,
+    "tipo": "abierta",
+    "area": "colombia_contexto",
+    "pregunta": "Hata et al. 2003 reportan que D. rotundata fue la especie más promisoria de su colección colombiana, con contenido promedio de sapogeninas de 28.4 mg/100g de tubérculo seco. La cifra exacta de '34% de especímenes con diosgenina detectable' citada en revisiones posteriores no está claramente atribuida a D. rotundata específicamente en el resumen disponible. ¿Cómo debería el semillero manejar esta ambigüedad al citar a Hata en su propio reporte?",
+    "respuesta_modelo": "La forma correcta y honesta de manejar esta ambigüedad es NO reproducir la cifra del '34%' en el reporte del semillero hasta verificar su atribución exacta en el texto completo del artículo de Hata 2003 —incluyendo confirmar si se refiere específicamente a D. rotundata, a la colección completa de 50 variedades analizadas, o a algún subconjunto específico no completamente claro desde el resumen disponible. Citar una cifra con atribución incierta, incluso si proviene de una fuente por lo demás confiable, propaga un error potencial de una fuente secundaria a otra, un problema bien documentado en la literatura científica cuando las citas se van heredando de artículo en artículo sin verificación independiente contra la fuente original. La estrategia correcta para el semillero es: (1) intentar conseguir el texto completo de Hata 2003 y verificar directamente la atribución exacta de esa cifra; (2) si no es posible conseguir el texto completo, citar únicamente el dato que SÍ está claramente verificado y atribuido —el contenido promedio de 28.4 mg/100g en D. rotundata, identificada como la especie más promisoria de la colección—; (3) si se necesita mencionar la cifra del 34% por algún motivo (por ejemplo, porque aparece citada en trabajos posteriores como Ramos/Duarte 2015), hacerlo explícitamente como 'citado en' la fuente secundaria, no como si fuera un hecho directamente verificado por el semillero desde la fuente primaria. Esta práctica de rigor en el manejo de citas de segunda mano es exactamente el tipo de disciplina metodológica que distingue un reporte académico cuidadoso de uno que simplemente reproduce cifras sin verificación.",
+    "hint": "La respuesta correcta no es 'usar la cifra de todas formas porque suena bien' ni 'ignorar completamente a Hata' — es ser explícito sobre qué está verificado y qué no.",
+    "conexion_protocolo": "Esta disciplina de verificación de citas es exactamente la misma que se aplicó al corregir otros datos durante la reconstrucción de estos decks —como el error de traducción de 'acetic ether' o el desplazamiento FTIR mal citado inicialmente en el proyecto de la tesis del composito.",
+    "dato_extra": "La propagación de citas mal atribuidas de artículo en artículo sin verificación contra la fuente original es un problema documentado y estudiado en meta-ciencia, a veces llamado 'citation distortion' — un recordatorio de que incluso citas aparentemente bien establecidas en la literatura merecen verificación cuando son centrales para una conclusión.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": [
+      "dio_bq_058"
+    ]
+  },
+  {
+    "id": "dio_bq_032",
+    "deck": "bioquimica",
+    "nivel": 3,
+    "tipo": "opcion_multiple",
+    "area": "estructura_saponinas",
+    "pregunta": "Las saponinas pueden clasificarse según el número de cadenas de azúcar unidas a la aglicona: monodesmosídicas (una cadena), bidesmosídicas (dos cadenas, en posiciones distintas del esqueleto). ¿Cómo esperarías que esta diferencia estructural se relacione con el comportamiento en el índice espumante IS₇ vs IS₂?",
+    "opciones": {
+      "A": "Las bidesmosídicas, con dos cadenas de azúcar en posiciones distintas, cambian el balance hidrofílico-hidrofóbico frente a las monodesmosídicas, aunque ambas mantienen espuma pH-independiente",
+      "B": "No hay relación esperable entre el número de cadenas de azúcar y el comportamiento espumante, ya que la actividad tensioactiva depende solo de la aglicona",
+      "C": "Las monodesmosídicas siempre pierden completamente su capacidad espumante a pH ácido, mientras las bidesmosídicas la mantienen sin excepción",
+      "D": "El número de cadenas de azúcar determina exclusivamente el color de la espuma formada, sin relación con su estabilidad o cantidad"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "A es razonable desde primeros principios de anfifilia: tener dos cadenas de azúcar en posiciones distintas cambia el balance hidrofílico-hidrofóbico respecto a una sola cadena, aunque ambos tipos, al no depender de carga proteica ionizable, deberían mantener actividad tensioactiva relativamente estable frente al pH. B es falso: los azúcares sí contribuyen al comportamiento anfifílico general. C hace una afirmación absoluta sin respaldo. D no tiene base química sobre color.",
+    "hint": "Piensa en el balance hidrofílico-hidrofóbico general de la molécula anfifílica completa, no solo en la aglicona aislada.",
+    "conexion_protocolo": "Esta consideración estructural es relevante para interpretar por qué distintas saponinas dentro del mismo extracto podrían contribuir de forma ligeramente distinta a la magnitud del IS observado, más allá de simplemente 'cuántas hay'.",
+    "dato_extra": "La relación entre estructura molecular anfifílica y eficiencia tensioactiva es un área de estudio activa en fisicoquímica de surfactantes, con aplicaciones que van desde formulación de detergentes hasta diseño de sistemas de liberación de fármacos — el mismo principio básico aplicado en contextos muy distintos.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_011"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_033",
+    "deck": "bioquimica",
+    "nivel": 3,
+    "tipo": "calculo",
+    "area": "estimacion_diosgenina",
+    "pregunta": "Si el IC de una muestra de D. rotundata del semillero es 3.2 u.a./g DW, y asumes (con toda la incertidumbre que esto implica) que la relación entre IC y diosgenina real es aproximadamente proporcional a la escala observada por Lebot en D. rotundata (media 17.44 mg/g de saponinas totales, de las cuales aproximadamente 60% es dioscina, factor de conversión a diosgenina de 0.477 calculado antes), estima un rango PLAUSIBLE (no un valor único preciso) de diosgenina real que podría corresponder a este IC.",
+    "respuesta_modelo": "N/A",
+    "solucion_detallada": "Este cálculo requiere ser explícito sobre su naturaleza especulativa: NO existe una curva de calibración real entre el IC del semillero y mg/g de diosgenina, porque no hay estándar certificado — cualquier número aquí es una estimación de orden de magnitud, no una cuantificación válida. Aun así, como ejercicio de estimación: si asumimos (fuerte supuesto) que el IC del semillero escala aproximadamente de forma similar al contenido de saponinas reportado por Lebot para D. rotundata (17.44 mg/g de saponinas totales → 4.99 mg/g de diosgenina equivalente, según el cálculo previo), y sin conocer el IC que correspondería a esa concentración de referencia en el sistema específico del semillero, NO es posible convertir 3.2 u.a./g DW a un valor en mg/g sin una curva de calibración real. Lo único que se puede decir con algo de confianza es un rango de plausibilidad amplio: dado que Lebot reporta un rango completo de 0 (D. alata) a 69.65 mg/g (accesión más rica de D. rotundata) para saponinas totales, y que el IC de 3.2 del semillero es un valor intermedio-alto dentro de lo típicamente observado para D. rotundata en el propio protocolo, es razonable estimar cualitativamente que corresponde a un contenido de saponinas 'moderado a alto dentro del rango típico de D. rotundata' — pero CUALQUIER cifra numérica específica en mg/g sería una fabricación no respaldada por los datos disponibles. La respuesta correcta y honesta a este ejercicio es reconocer que la conversión cuantitativa simplemente no es posible sin calibración real, y que reportar un número específico sería científicamente irresponsable.",
+    "hint": "Este ejercicio está diseñado para que reconozcas cuándo NO se puede hacer un cálculo cuantitativo válido, no para forzar un número — la respuesta correcta incluye explicar por qué no se puede calcular con precisión.",
+    "conexion_protocolo": "Este es exactamente el tipo de tentación —convertir un IC relativo en una cifra absoluta de mg/g sin justificación— que el semillero debe resistir activamente al reportar sus resultados de Fase 1.",
+    "dato_extra": "Reconocer los límites de lo que tus propios datos permiten concluir, incluso cuando sería tentador dar un número más impresionante o específico, es una de las disciplinas más difíciles de mantener en la comunicación científica de resultados preliminares.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_021"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_034",
+    "deck": "bioquimica",
+    "nivel": 4,
+    "tipo": "caso_problema",
+    "area": "controversia_dalata",
+    "pregunta": "Lebot et al. 2019 (208 accesiones internacionales, HPTLC con estándares auténticos) reportan ausencia TOTAL de saponinas esteroidales en D. alata, y proponen que la domesticación seleccionó en contra de la ruta biosintética por el sabor amargo. Sin embargo, Hata et al. 2003, trabajando con material colombiano de la costa Atlántica, reportan presencia de sapogeninas en D. alata (según cita de Ramos/Duarte 2015). Evalúa esta contradicción específicamente desde la bioquímica de la ruta biosintética: ¿qué tendría que ser cierto, a nivel molecular, para que ambos resultados sean compatibles simultáneamente?",
+    "respuesta_modelo": "Para que ambos resultados sean bioquímicamente compatibles sin que ninguna fuente esté necesariamente 'equivocada', la explicación más parsimoniosa es que la pérdida de capacidad biosintética en D. alata durante la domesticación no fue un evento único, completo y uniforme en toda la especie, sino un proceso de pérdida gradual o parcial que podría haber ocurrido de forma independiente en distintas poblaciones o líneas de cultivo geográficamente separadas —un fenómeno conocido en genética de poblaciones como pérdida de función convergente pero no universal. Si la mutación o silenciamiento que inactivó la expresión de CYP90B (o alguna otra enzima clave de la rama final de la ruta) ocurrió y se fijó en las poblaciones de D. alata muestreadas por Lebot (predominantemente de Nigeria y Vanuatu), pero NO se fijó de la misma manera en las poblaciones ancestrales que dieron origen al material colombiano estudiado por Hata (posiblemente introducido por una ruta de dispersión histórica distinta, o representando una población fundadora genéticamente diferente), entonces sería completamente plausible que existan hoy en día linajes de D. alata con la ruta biosintética funcional (retenida) coexistiendo con la mayoría de linajes donde la ruta está inactivada —exactamente el patrón que se observaría si Lebot analizó predominantemente el segundo grupo y Hata, sin saberlo, incluyó representantes del primero. Esta hipótesis es verificable en principio: requeriría un análisis genómico o de expresión génica específicamente de las enzimas CYP90 en material colombiano de D. alata, comparado con material de las poblaciones de Lebot, para determinar si efectivamente existe esta heterogeneidad genética entre poblaciones geográficamente distintas de la misma especie.",
+    "hint": "Piensa en si la pérdida de una capacidad biosintética durante domesticación tiene que ser necesariamente un evento único y universal en toda la especie, o si podría haber ocurrido de forma independiente y parcial en distintas poblaciones geográficas.",
+    "conexion_protocolo": "Si el semillero obtiene un IC de D. alata que sugiere presencia de saponinas (no cercano a cero), esta hipótesis de heterogeneidad poblacional geográfica sería la explicación bioquímicamente más defendible antes de descartar el resultado como error.",
+    "dato_extra": "La pérdida de función independiente de la misma vía metabólica en distintas poblaciones o incluso distintas especies —llamada evolución convergente de pérdida de función— es un fenómeno bien documentado en biología evolutiva, no una rareza teórica inventada para resolver esta contradicción específica.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": false,
+    "prerequisito": [
+      "dio_bq_010"
+    ],
+    "desbloquea": [
+      "dio_bq_038"
+    ]
+  },
+  {
+    "id": "dio_bq_035",
+    "deck": "bioquimica",
+    "nivel": 4,
+    "tipo": "caso_problema",
+    "area": "error_metodologico",
+    "pregunta": "Un estudiante del semillero, al preparar el pretratamiento antipardeamiento, pela los tubérculos y descarta la cáscara sin registrar su peso ni guardar una muestra de referencia. Meses después, el semillero decide que sería interesante también analizar la cáscara por separado, dado el hallazgo de Lebot de que es más rica en saponinas. Evalúa el impacto de esta decisión temprana no documentada sobre la capacidad actual del semillero de responder esa nueva pregunta.",
+    "respuesta_modelo": "El impacto es significativo pero no necesariamente fatal para el proyecto en su conjunto, aunque sí compromete completamente la capacidad de responder la pregunta específica sobre cáscara con el material YA PROCESADO en la Fase 1 —la cáscara descartada sin registro ni muestra de reserva es simplemente irrecuperable, un dato perdido de forma permanente para ese lote específico de tubérculos. Esto ilustra un principio general de trazabilidad experimental: decisiones de descarte de material tomadas sin anticipar preguntas de investigación futuras pueden cerrar puertas analíticas de forma irreversible, incluso cuando esas preguntas parecían no ser relevantes en el momento del procesamiento inicial. La lección práctica para el semillero, hacia adelante, no es 'guardar todo indefinidamente' (poco práctico logísticamente y con problemas de almacenamiento y degradación con el tiempo), sino establecer un protocolo estándar de conservación de submuestras de reserva de cada fracción anatómica separada durante el procesamiento —incluyendo cáscara, aunque no se planee analizarla inmediatamente— con etiquetado y registro de masa completo, precisamente para preservar la opción de análisis futuro sin necesidad de adquirir y procesar nuevo material desde cero. Para la pregunta específica sobre cáscara, la única opción viable ahora es procesar tubérculos NUEVOS específicamente para ese análisis, lo cual introduce una limitación real: esos tubérculos nuevos no serán exactamente los mismos individuos biológicos que los ya analizados en la Fase 1, así que la comparación cáscara-vs-pulpa-vs-resultados-previos tendrá una fuente adicional de variabilidad biológica entre lotes que no se puede eliminar completamente.",
+    "hint": "Distingue entre 'este dato específico está perdido' (cierto) y 'el proyecto completo está comprometido' (generalmente no cierto) — y piensa en qué protocolo de conservación de muestra habría prevenido este problema.",
+    "conexion_protocolo": "Esto justifica añadir al protocolo del semillero un paso explícito de conservación de submuestras de cada fracción anatómica descartada, con registro completo de masa y procedencia, como práctica estándar hacia adelante.",
+    "dato_extra": "En bancos de tejido biológico profesionales, la práctica estándar es conservar sistemáticamente submuestras de cualquier fracción de material procesado, incluso sin un plan de análisis inmediato, precisamente porque el costo de conservación es generalmente mucho menor que el costo de tener que repetir la recolección de campo cuando surge una pregunta de investigación nueva.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_015"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_036",
+    "deck": "bioquimica",
+    "nivel": 4,
+    "tipo": "abierta",
+    "area": "limitaciones_is",
+    "pregunta": "Evalúa críticamente si el índice espumante (IS) del protocolo, incluso en su versión diferenciada por pH (IS₇ vs IS₂), es suficiente por sí solo para distinguir contribución de saponinas vs. contribución de dioscorina, considerando el rango real de pI de la dioscorina (3.2-7.1) y el hecho de que la medición a pH₇ está muy por encima de ese rango en algunas isoformas.",
+    "respuesta_modelo": "El IS diferenciado por pH tiene una limitación real que no se reconoce suficientemente en la lógica simple de 'pH2 colapsa proteína, pH7 no' que motiva su diseño: dado que el rango real de pI de las isoformas de dioscorina es amplio (3.2 a 7.1), algunas isoformas específicas podrían tener su punto isoeléctrico MUY CERCA de pH7 —la condición de medición del IS₇— lo cual significaría que incluso a ese pH 'neutro', ciertas isoformas de dioscorina podrían estar ya parcialmente cerca de su mínima solubilidad y contribuyendo menos actividad tensioactiva de la que el diseño del ensayo asume. En el otro extremo, isoformas con pI cercano a 3.2 estarían lejos de su punto isoeléctrico tanto a pH7 como incluso parcialmente a pH2, manteniendo actividad tensioactiva relevante en ambas condiciones y comportándose, en el ensayo, de forma indistinguible de una saponina genuina (que sí mantiene actividad en todo el rango de pH). Esto significa que el ratio IS₇/IS₂ no es una medida perfectamente limpia de 'saponina vs. proteína' como se presenta simplificadamente, sino más bien un indicador aproximado que funciona mejor cuando la mezcla real de isoformas de dioscorina presente en la muestra tiene un pI promedio razonablemente centrado entre pH2 y pH7 —lo cual es plausible pero no garantizado para cualquier accesión particular de Dioscorea. Una validación más rigurosa requeriría caracterizar específicamente qué isoformas de dioscorina están presentes en el material del semillero (por ejemplo, mediante electroforesis 2D o enfoque isoeléctrico, si se tuviera acceso al equipo), en vez de asumir un comportamiento genérico basado en literatura de otras especies o cultivares de Dioscorea.",
+    "hint": "El diseño del IS diferenciado asume implícitamente un pI único y bien definido para 'la dioscorina', pero la literatura real muestra un rango amplio de pI entre isoformas — piensa en qué pasa cuando esa suposición simplificada no se cumple exactamente.",
+    "conexion_protocolo": "Esta es una limitación metodológica del IS diferenciado que vale la pena reconocer explícitamente en el reporte del semillero, sin que esto invalide su uso como índice complementario dentro de la estrategia de convergencia de tres líneas de evidencia.",
+    "dato_extra": "Este tipo de análisis crítico —cuestionar una suposición simplificadora incluso en un método bien establecido y ampliamente usado— es exactamente el tipo de pensamiento que distingue a un investigador que solo aplica protocolos de uno que entiende por qué funcionan y cuándo podrían fallar.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_013",
+      "dio_bq_019"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_037",
+    "deck": "bioquimica",
+    "nivel": 4,
+    "tipo": "diseno_experimental",
+    "area": "control_experimental",
+    "pregunta": "Diseña un control experimental simple, ejecutable con los recursos del semillero, que ayude a distinguir si la espuma observada en el índice espumante proviene principalmente de saponinas o de dioscorina, sin necesidad de equipo especializado de purificación de proteínas.",
+    "respuesta_modelo": "Un control accesible es aprovechar la desnaturalización térmica de proteínas de forma controlada, distinta de la desnaturalización ácida extrema de la hidrólisis: tomar una alícuota del mismo extracto acuoso usado normalmente para el índice espumante, y someterla a calentamiento moderado pero suficiente para desnaturalizar proteínas (por ejemplo, 80-90°C durante 10-15 minutos en baño de agua, sin llegar a las condiciones extremas de la hidrólisis ácida que además degradaría las propias saponinas), luego enfriar a temperatura ambiente y medir el índice espumante de esta muestra tratada térmicamente, comparándolo contra el extracto sin tratar. Las saponinas, siendo moléculas pequeñas no-proteicas, no deberían verse afectadas significativamente por este tratamiento térmico moderado y mantendrían su capacidad tensioactiva intacta. La dioscorina y otras proteínas solubles, en cambio, se desnaturalizarían y perderían su conformación nativa funcional, reduciendo su contribución a la espuma. Si el índice espumante del extracto tratado térmicamente es sustancialmente menor que el del extracto sin tratar, eso sugiere que una fracción significativa de la espuma original provenía de proteínas (que el calor destruyó). Si el índice espumante se mantiene relativamente similar entre ambos tratamientos, eso sugiere que las saponinas dominan la contribución a la espuma, siendo poco afectadas por el calentamiento moderado. Este control es complementario, no sustituto, del índice diferenciado por pH ya usado en el protocolo —combinar ambos enfoques (diferenciación por pH Y por tratamiento térmico) daría una evidencia más robusta sobre el origen real de la actividad espumante que cualquiera de los dos por separado.",
+    "hint": "Piensa en una propiedad que distinga químicamente a las proteínas de las saponinas de forma distinta al pH — la estabilidad térmica es una opción accesible sin equipo especializado.",
+    "conexion_protocolo": "Este control adicional podría añadirse como verificación puntual en muestras donde el ratio IS₇/IS₂ dé resultados ambiguos o inesperados, sin necesidad de aplicarlo rutinariamente a todas las muestras.",
+    "dato_extra": "La combinación de múltiples tratamientos diferenciales (pH, temperatura, y potencialmente otros como tratamiento enzimático específico con proteasas) para 'diseccionar' la contribución de distintos componentes a una propiedad física observada es una estrategia experimental clásica y generalizable en bioquímica analítica de bajo costo.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_013"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_038",
+    "deck": "bioquimica",
+    "nivel": 4,
+    "tipo": "diseno_experimental",
+    "area": "controversia_dalata",
+    "pregunta": "Diseña el experimento más simple y económico posible, con los recursos que razonablemente tiene el semillero, para empezar a distinguir si la D. alata comercial de Bucaramanga pertenece al patrón de Lebot (ausencia total) o al patrón sugerido por Hata (presencia detectable).",
+    "respuesta_modelo": "El primer paso, más económico y rápido que cualquier análisis instrumental adicional, es simplemente maximizar el rigor de lo que el semillero YA puede hacer con su protocolo actual: procesar un número mayor de réplicas biológicas de D. alata específicamente (más de las 3 estándar del diseño principal, si los recursos lo permiten para esta pregunta puntual) proveniente de fuentes comerciales distintas dentro de Bucaramanga —diferentes vendedores o mercados, para capturar posible heterogeneidad genética entre lotes comerciales, ya que 'D. alata comercial' podría no ser genéticamente homogénea. Con cada una de estas réplicas, aplicar el protocolo completo (IC Baccou, IS diferenciado, FGL) y prestar atención específica a si CUALQUIERA de las réplicas muestra un IC consistentemente por encima del blanco (no solo si el promedio lo está), ya que el patrón esperado bajo la hipótesis de heterogeneidad poblacional (ver tarjeta anterior) seria que SOLO algunos individuos o algunas fuentes comerciales muestren señal, no necesariamente todos de forma uniforme. Si se detecta un candidato individual con IC notablemente por encima del blanco y de las demás réplicas de D. alata, ese sería el candidato prioritario para investigación adicional más específica —idealmente HPTLC con estándares (si el semillero logra acceso, aunque sea puntual, a un laboratorio con esa capacidad) para confirmar de forma más selectiva si la señal corresponde genuinamente a saponinas esteroidales o es un falso positivo por interferencia de fitoesteroles co-extraídos. Este enfoque de 'screening amplio con el método barato disponible, seguido de confirmación selectiva del candidato más prometedor con un método más caro pero más específico' es una estrategia experimental eficiente cuando los recursos son limitados y se está investigando la posible presencia de un fenómeno raro o heterogéneo, en vez de asumir de antemano que todo el grupo se comportará de forma uniforme.",
+    "hint": "Piensa en una estrategia de dos etapas: primero un screening barato y amplio con lo que ya tienes, buscando específicamente heterogeneidad entre individuos (no solo el promedio), y después confirmación más cara solo del candidato más prometedor.",
+    "conexion_protocolo": "Esta estrategia de 'screening amplio, confirmación selectiva' es generalmente más eficiente en recursos que intentar validar exhaustivamente con métodos costosos desde el principio, especialmente cuando el fenómeno buscado podría ser heterogéneo entre individuos.",
+    "dato_extra": "Esta estrategia de dos etapas —barato y amplio primero, caro y específico después solo para los candidatos más prometedores— es exactamente cómo funcionan los programas de descubrimiento de fármacos a partir de productos naturales: miles de extractos se prueban con ensayos baratos, y solo los pocos hits más prometedores avanzan a caracterización química costosa y detallada.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": false,
+    "prerequisito": [
+      "dio_bq_034"
+    ],
+    "desbloquea": [
+      "dio_bq_051"
+    ]
+  },
+  {
+    "id": "dio_bq_039",
+    "deck": "bioquimica",
+    "nivel": 4,
+    "tipo": "caso_problema",
+    "area": "interpretacion_ic_bajo",
+    "pregunta": "El IC de tu D. alata es 0.05, apenas por encima del blanco (que da consistentemente 0.02-0.03). ¿Cómo distingues, desde la bioquímica, entre 'ausencia genuina de saponinas' y 'extracción ineficiente que subestima una presencia real pero baja'?",
+    "respuesta_modelo": "Distinguir estas dos posibilidades requiere evidencia adicional más allá del valor de IC aislado, porque ambos escenarios producen exactamente el mismo resultado numérico observado. La primera línea de verificación es un control de recuperación indirecto: si el mismo lote de material que dio IC=0.05 en D. alata se procesó en la misma sesión, con el mismo reactivo Baccou, que sí dio señal fuerte y esperada en el control positivo de fenogreco (o en D. rotundata procesada en paralelo), eso descarta que el problema sea un fallo generalizado del reactivo o del protocolo esa sesión específica —confirma que el sistema analítico SÍ es capaz de detectar saponinas cuando están presentes en cantidad razonable, apoyando la interpretación de que 0.05 en D. alata refleja verdaderamente muy poca o ninguna saponina esteroidal presente, no una falla instrumental o de reactivo. La segunda línea es evaluar si el proceso de hidrólisis y extracción fue completo para esta muestra específica: revisar si el residuo sólido tras la filtración del hidrolizado (que normalmente se descarta) fue inusualmente grande para esta muestra comparado con las demás, lo cual podría indicar hidrólisis incompleta reteniendo saponinas glicosiladas sin liberar. La tercera línea, más definitiva pero también más costosa, sería repetir el análisis con una hidrólisis intencionalmente más agresiva (mayor tiempo o concentración de ácido, aceptando el riesgo de mayor degradación a dieno) específicamente en esta muestra de D. alata, para verificar si una hidrólisis más completa revela señal adicional no capturada por las condiciones estándar del protocolo —si el IC sigue siendo bajo incluso con hidrólisis más agresiva, eso refuerza la interpretación de ausencia genuina; si aumenta considerablemente, sugiere que las condiciones estándar subestimaban el contenido real por hidrólisis incompleta específicamente en esta matriz.",
+    "hint": "Piensa en tres tipos de evidencia: (1) ¿el sistema analítico funcionó correctamente esa sesión en otras muestras?, (2) ¿hay señales físicas de hidrólisis incompleta específicamente en esta muestra?, (3) ¿qué pasa si intencionalmente fuerzas más la hidrólisis solo en esta muestra particular?",
+    "conexion_protocolo": "Esta distinción es central para la interpretación correcta de la hipótesis principal del semillero — un IC bajo en D. alata solo respalda a Lebot 2019 si se puede descartar razonablemente la alternativa de extracción ineficiente.",
+    "dato_extra": "En química analítica, la diferencia entre 'no detectado porque no está' y 'no detectado porque el método falló para esta matriz específica' es una de las distinciones más importantes y más frecuentemente pasadas por alto en estudios con recursos limitados que no incluyen controles de recuperación sistemáticos.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_023"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_040",
+    "deck": "bioquimica",
+    "nivel": 4,
+    "tipo": "opcion_multiple",
+    "area": "ruta_mva",
+    "pregunta": "Según la literatura consultada (a nivel de búsqueda, no verificada en texto completo en esta revisión), CYP90B71 cataliza la 22-hidroxilación del colesterol y CYP90G6 cataliza la 16-hidroxilación posterior, en la ruta hacia diosgenina en Dioscorea zingiberensis. Si tuvieras que identificar cuál de estas dos enzimas es más probable que actúe como 'cuello de botella' regulador de la ruta completa, ¿qué razonamiento usarías?",
+    "opciones": {
+      "A": "La enzima que actúa primero en la secuencia (CYP90B71) es automáticamente el cuello de botella, porque en cualquier ruta el primer paso siempre limita a los posteriores",
+      "B": "No se puede determinar sin datos experimentales directos de expresión génica o actividad enzimática relativa — la posición secuencial por sí sola no determina qué paso limita la velocidad global",
+      "C": "La enzima que actúa al final de la secuencia siempre es el cuello de botella, porque acumula toda la presión de los pasos anteriores",
+      "D": "Ambas enzimas tienen exactamente la misma velocidad catalítica en todas las especies de Dioscorea, por lo que la pregunta no tiene sentido biológico real"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "B es la respuesta metodológicamente correcta: identificar el paso limitante (cuello de botella) de una ruta metabólica requiere evidencia experimental directa —como niveles de expresión génica relativa, actividad enzimática medida in vitro, o acumulación de intermediarios específicos— no puede inferirse solo de la posición secuencial de una enzima en la ruta. A y C son generalizaciones falsas: no existe una regla universal de que 'el primer paso' o 'el último paso' sea siempre limitante; depende de las propiedades cinéticas específicas de cada enzima particular y de su regulación. D es una afirmación sin respaldo que además contradice el sentido común biológico: es extremadamente improbable que dos enzimas distintas tengan cinéticas idénticas en todas las condiciones y especies.",
+    "hint": "Piensa en qué tipo de evidencia experimental (no solo la posición en un diagrama de ruta) se necesitaría realmente para identificar un paso limitante de velocidad.",
+    "conexion_protocolo": "Esto ilustra por qué la identidad exacta de las enzimas CYP90 en Dioscorea, aunque interesante académicamente, no es indispensable para el trabajo actual del semillero — sin datos de expresión específicos, no se puede usar esta información para predecir contenido de diosgenina de forma práctica todavía.",
+    "dato_extra": "Este es un buen ejemplo de por qué el conocimiento del nombre y posición de una enzima en una ruta bioquímica, aunque sea correcto, no siempre se traduce directamente en poder predictivo práctico sin datos cuantitativos adicionales sobre su actividad relativa.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_009"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_041",
+    "deck": "bioquimica",
+    "nivel": 4,
+    "tipo": "abierta",
+    "area": "estrategia_analitica",
+    "pregunta": "Evalúa si la estrategia analítica actual del semillero (IC colorimétrico + IS espumante diferenciado + FGL gravimétrica) es suficiente, desde el punto de vista bioquímico, para concluir con confianza que D. rotundata tiene más saponinas esteroidales que D. alata, o si haría falta un cuarto tipo de evidencia.",
+    "respuesta_modelo": "La estrategia de tres índices convergentes es razonablemente sólida para un estudio de perfilaje diferencial preliminar, precisamente porque cada índice tiene una base bioquímica distinta y limitaciones complementarias en vez de idénticas: el IC depende de la reactividad química específica con el reactivo Baccou (limitado por interferencia de fitoesteroles), el IS depende de propiedades tensioactivas generales (limitado por contribución de proteínas), y el FGL depende de solubilidad lipofílica general sin hidrólisis (limitado por coextracción de ceras y otros lípidos). Si los tres índices convergen consistentemente en la misma dirección (D. rotundata > D. alata en los tres), eso constituye evidencia razonablemente robusta precisamente porque es poco probable que las mismas tres limitaciones distintas produzcan el mismo sesgo direccional por coincidencia. Sin embargo, ninguno de los tres índices es específico para diosgenina en particular —todos miden proxies relacionados pero no la molécula exacta. Un cuarto tipo de evidencia que aumentaría sustancialmente la confianza, si los recursos del semillero lo permitieran en el futuro, sería algún método cromatográfico con al menos algo de resolución estructural —incluso una TLC simple con revelado específico (Liebermann-Burchard, o el propio anisaldehído-H₂SO₄ aplicado directamente sobre una placa en vez de en solución) permitiría visualizar si hay una o varias manchas distintas con Rf consistente entre las réplicas de D. rotundata pero ausentes o distintas en D. alata, aportando información sobre número de compuestos y consistencia entre réplicas que ningún índice colorimétrico o gravimétrico aislado puede dar. Esto no requiere necesariamente HPLC costoso —una TLC casera con placas de sílica comerciales y estándares de referencia accesibles (aunque no sean diosgenina pura) ya aportaría una dimensión de evidencia cualitativamente distinta y complementaria a los tres índices actuales.",
+    "hint": "Evalúa primero por qué la convergencia de tres índices con limitaciones DISTINTAS entre sí es más fuerte que un solo índice, y luego piensa en qué tipo de evidencia adicional accesible añadiría una dimensión de información que ninguno de los tres actuales aporta.",
+    "conexion_protocolo": "Esta evaluación es directamente relevante para decidir si el semillero debería invertir esfuerzo en implementar una TLC simple como cuarto índice antes de escribir las conclusiones finales de la Fase 1.",
+    "dato_extra": "La TLC es una de las técnicas cromatográficas más económicas y accesibles disponibles en química analítica, con un costo de operación por muestra considerablemente menor que HPLC, aunque con menor precisión cuantitativa — una excelente opción de bajo costo para aportar evidencia estructural complementaria sin comprometer significativamente el presupuesto del semillero.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_027"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_042",
+    "deck": "bioquimica",
+    "nivel": 4,
+    "tipo": "caso_problema",
+    "area": "estabilidad_almacenamiento",
+    "pregunta": "El semillero nota que el IC de un lote de polvo de D. rotundata, analizado dos veces con seis semanas de diferencia (mismo polvo, mismo frasco, almacenado a -20°C entre mediciones), bajó considerablemente en la segunda medición. Propón el mecanismo bioquímico más plausible y el protocolo de almacenamiento correcto para prevenirlo en el futuro.",
+    "respuesta_modelo": "Aunque el polvo se almacenó congelado a -20°C, que en principio debería ralentizar drásticamente cualquier degradación química, hay dos mecanismos plausibles que podrían explicar una pérdida de señal incluso bajo esas condiciones: primero, si el frasco no estaba completamente sellado o si se abrió repetidamente entre análisis, el polvo higroscópico de ñame pudo haber absorbido humedad ambiental durante los momentos de apertura, y esa humedad residual, incluso a baja temperatura, podría facilitar lentamente actividad hidrolítica residual de enzimas endógenas no completamente inactivadas durante el secado inicial a 48°C —las enzimas no se destruyen necesariamente por congelación, solo se ralentizan drásticamente, y trazas de actividad residual durante seis semanas podrían ser suficientes para causar degradación parcial detectable, especialmente si hubo ciclos repetidos de congelación-descongelación que localmente elevan la temperatura y la disponibilidad de agua líquida. Segundo, y más simple, es posible que el polvo no estuviera completamente homogeneizado al momento de tomar la submuestra para cada análisis, de modo que la 'diferencia' observada entre las dos mediciones no refleje degradación real en el tiempo, sino simplemente heterogeneidad espacial dentro del mismo frasco de polvo, si el contenido de saponinas no está perfectamente distribuido de forma uniforme tras la molienda. El protocolo correcto de almacenamiento para prevenir el primer mecanismo incluye: dividir el polvo en alícuotas individuales selladas desde el inicio (en vez de un solo frasco grande abierto repetidamente), evitando así ciclos de descongelación innecesarios del stock completo; y usar recipientes con buen sellado hermético y, si es posible, con un desecante interno o atmósfera de nitrógeno para minimizar exposición a humedad. Para descartar el segundo mecanismo, sería recomendable homogeneizar bien el polvo (agitación o mezcla) inmediatamente antes de cada toma de submuestra.",
+    "hint": "Considera dos explicaciones distintas: una que involucra degradación bioquímica real en el tiempo (incluso a baja temperatura), y otra que es puramente un artefacto de muestreo (heterogeneidad dentro del mismo frasco) sin que haya ocurrido ninguna degradación real.",
+    "conexion_protocolo": "El protocolo de almacenamiento propuesto —alícuotas individuales selladas en vez de un solo frasco grande de acceso repetido— debería incorporarse formalmente al manual de procedimientos del semillero para todas las fases futuras del proyecto.",
+    "dato_extra": "La distinción entre 'degradación real en el tiempo' y 'artefacto de muestreo por heterogeneidad' es una de las primeras preguntas que cualquier químico analítico experimentado se hace ante un resultado inesperado que cambia entre repeticiones — a menudo la explicación más aburrida (mezcla inadecuada) es más probable que la más interesante (degradación bioquímica activa).",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_022"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_043",
+    "deck": "bioquimica",
+    "nivel": 4,
+    "tipo": "abierta",
+    "area": "antipardeamiento",
+    "pregunta": "Reconciliando lo aprendido: Egwim et al. 2013 encontraron que el ácido ascórbico SÍ inhibió parcialmente la actividad enzimática de la PPO en D. rotundata, pero el pardeamiento visual aumentó de todos modos. Desde la bioquímica de la PPO, ¿es posible que ambos hallazgos (inhibición parcial de la enzima Y aumento del pardeamiento visual) sean simultáneamente correctos sin contradicción, y por qué?",
+    "respuesta_modelo": "Sí, ambos hallazgos son perfectamente compatibles y no representan ninguna contradicción, precisamente porque miden dos procesos bioquímicos parcialmente independientes que contribuyen al color final observado. La actividad enzimática de la PPO medida directamente (por ejemplo, mediante un ensayo espectrofotométrico específico de velocidad de formación de producto a partir de un sustrato modelo) refleja únicamente la vía enzimática de pardeamiento —cuánto está funcionando la enzima específica en sí misma. El pardeamiento visual final observado en el tejido, en cambio, es la suma acumulada de TODAS las vías de generación de color presentes, incluyendo tanto la vía enzimática (parcialmente inhibida por el ascórbico, como muestra el ensayo de actividad de PPO) como la vía no-enzimática de autooxidación del propio ascórbico hacia productos de degradación coloreados, que es completamente independiente de si la PPO está más o menos activa. Si la contribución de esta segunda vía no-enzimática es cuantitativamente mayor que la reducción lograda en la primera vía enzimática, el resultado neto observable —el color final del tejido— puede perfectamente ser MÁS oscuro que el control, incluso mientras la actividad de PPO medida por separado es menor que en el control. Esto no es una paradoja bioquímica, es simplemente el resultado esperado de sumar dos procesos con efectos direccionalmente opuestos sobre el color final, donde uno domina cuantitativamente sobre el otro. La lección metodológica más amplia es que medir un mecanismo aislado (actividad enzimática específica) no siempre predice correctamente el resultado fenotípico final observable (color visual), cuando existen vías paralelas independientes contribuyendo al mismo desenlace observado.",
+    "hint": "Piensa en que 'actividad de la PPO medida directamente' y 'color final observado en el tejido' son dos variables distintas que no tienen por qué moverse siempre en la misma dirección, si hay una vía adicional de color que no depende de la PPO.",
+    "conexion_protocolo": "Esta reconciliación es exactamente lo que hace que el hallazgo de Egwim sea científicamente interesante y no simplemente 'un resultado raro' — ilustra un principio bioquímico general sobre por qué medir mecanismos aislados a veces no predice el resultado observable final.",
+    "dato_extra": "Este mismo patrón —donde medir un mecanismo específico no predice el resultado observable final porque hay vías paralelas independientes— aparece constantemente en farmacología, donde un fármaco puede inhibir eficazmente su blanco molecular medido en un ensayo bioquímico aislado, pero no producir el efecto clínico esperado porque otras vías compensatorias o paralelas dominan el resultado fisiológico final.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_017"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_044",
+    "deck": "bioquimica",
+    "nivel": 4,
+    "tipo": "abierta",
+    "area": "genotipo_quimiotipo",
+    "pregunta": "La correlación entre genotipo (especie taxonómica) y quimiotipo (perfil químico de metabolitos secundarios) es notablemente débil en Dioscorea, como sugiere la variabilidad intraespecífica de 100 veces documentada por Niño 2007. ¿Qué implicaciones tiene esto para cualquier intento futuro de seleccionar 'la mejor variedad' de Dioscorea para producción de diosgenina basándose solo en identificación taxonómica de especie?",
+    "respuesta_modelo": "Una correlación débil entre genotipo (a nivel de especie) y quimiotipo implica que la identificación taxonómica de especie por sí sola es un predictor insuficiente del contenido real de diosgenina de un individuo o lote particular —saber que un tubérculo es 'D. rotundata' te dice que probablemente pertenece a una distribución de valores más alta que si fuera 'D. alata' (en promedio), pero no te dice dónde caerá ese individuo específico dentro de ese rango, que según Niño 2007 puede variar hasta 100 veces entre individuos de la misma especie. Esto tiene una implicación práctica importante para cualquier esfuerzo futuro de selección de material superior con fines de producción: seleccionar plantas basándose únicamente en su identidad de especie sería una estrategia de selección muy ineficiente comparada con incorporar caracterización química individual (aunque sea con un método rápido y barato como el índice espumante o colorimétrico) como criterio de selección adicional. La estrategia más eficiente sería un programa de 'screening fenotípico' —analizar químicamente un número considerable de individuos dentro de la especie candidata más prometedora (D. rotundata, según los datos actuales), identificar los individuos con mayor contenido, y propagar vegetativamente (mediante microtuberización o esquejes, técnicas ya usadas en cultivo de Dioscorea) específicamente esos individuos superiores, en vez de simplemente sembrar semilla o material vegetativo de la especie sin selección individual previa. Esto es, en esencia, el mismo principio de mejoramiento genético por selección fenotípica que se ha usado durante siglos en agricultura, aplicado aquí específicamente al contenido de un metabolito secundario de interés farmacéutico en vez de a rasgos agronómicos tradicionales como tamaño o rendimiento del tubérculo.",
+    "hint": "Piensa en la diferencia entre 'la especie te dice el promedio esperado' y 'la especie te dice dónde caerá un individuo específico' — y qué estrategia de selección sería más eficiente dado que la segunda predicción es débil.",
+    "conexion_protocolo": "Esto es directamente relevante para la Fase 3 futura del proyecto del semillero, que contempla mejorar la extracción y potencialmente la fuente vegetal misma — sugiere que seleccionar individuos superiores DENTRO de D. rotundata podría ser más productivo que solo confirmar que D. rotundata es mejor que D. alata en promedio.",
+    "dato_extra": "Este principio de selección fenotípica individual dentro de una especie, en vez de depender solo de la identidad de especie, es exactamente cómo se desarrollaron históricamente variedades de café con mayor contenido de cafeína o variedades de uva con perfiles de sabor específicos — la variabilidad intraespecífica, lejos de ser solo un problema estadístico, es también la materia prima de todo mejoramiento genético por selección.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_030"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_045",
+    "deck": "bioquimica",
+    "nivel": 4,
+    "tipo": "abierta",
+    "area": "estadistica_biologica",
+    "pregunta": "Considerando la corrección estadística ya identificada (t-test en vez de WMW para n=3), evalúa desde la bioquímica si tiene sentido esperar un tamaño de efecto grande (D≥6, según De Winter 2013) entre D. rotundata y D. alata, dado lo que sabes sobre la magnitud de la diferencia reportada por Lebot.",
+    "respuesta_modelo": "Sí, hay una base bioquímica razonable para esperar un tamaño de efecto extremadamente grande en este caso particular, lo cual es una buena noticia para la viabilidad estadística del diseño del semillero con n=3. La diferencia reportada por Lebot no es una diferencia de grado moderada entre dos poblaciones que se solapan considerablemente —es una diferencia categórica: presencia consistente de saponinas esteroidales (media 17.44 mg/g, con variabilidad intraespecífica documentada pero siempre por encima de cero) en D. rotundata, frente a ausencia total y consistente en 208 accesiones distintas de D. alata. Cuando la distribución de un grupo está centrada considerablemente por encima de cero con variabilidad moderada, y la distribución del otro grupo está esencialmente concentrada en cero (o muy cerca, limitada por el límite de detección del método), la superposición entre ambas distribuciones tiende a ser mínima, lo cual bioquímicamente predeciría un tamaño de efecto (Cohen's D) considerablemente grande, potencialmente compatible con el D≥6 necesario para buen poder estadístico con n=3 en diseño no pareado. Esto contrasta con lo que sería si la diferencia real fuera más sutil —por ejemplo, si ambas especies tuvieran saponinas pero en concentraciones moderadamente distintas con distribuciones solapadas—, donde el tamaño de efecto esperado sería mucho menor y la limitación estadística de n=3 sería un problema mucho más serio. La cautela importante es que esta expectativa de efecto grande se basa en la hipótesis de que el patrón de Lebot (ausencia total en D. alata) SÍ aplica al material colombiano del semillero — si en cambio resultara que el material colombiano sigue el patrón de Hata (presencia parcial, aunque menor que D. rotundata), el tamaño de efecto real sería más moderado y la limitación de poder estadístico con n=3 volvería a ser una preocupación seria y no resuelta simplemente por cambiar de test estadístico.",
+    "hint": "Piensa en si una diferencia 'presencia vs. ausencia total' produce distribuciones más o menos solapadas que una diferencia de grado entre dos poblaciones que ambas tienen el compuesto en cantidades distintas.",
+    "conexion_protocolo": "Esta expectativa de efecto grande es la razón por la que, a pesar de la limitación general de n=3 con tests estadísticos, el diseño del semillero podría funcionar razonablemente bien PARA ESTA COMPARACIÓN ESPECÍFICA, aunque no necesariamente para comparaciones más sutiles que el semillero quiera hacer en el futuro (por ejemplo, entre los dos tratamientos de antipardeamiento, donde la diferencia esperada es probablemente mucho más sutil).",
+    "dato_extra": "Esta es una ilustración práctica de por qué el tamaño de efecto esperado depende de la naturaleza biológica específica de la comparación que se está haciendo, no es una propiedad fija del diseño experimental en abstracto — el mismo n=3 puede ser perfectamente adecuado para una pregunta (diferencia categórica grande) e insuficiente para otra (diferencia sutil de grado) dentro del mismo estudio.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": false,
+    "prerequisito": [],
+    "desbloquea": [
+      "dio_bq_055"
+    ]
+  },
+  {
+    "id": "dio_bq_046",
+    "deck": "bioquimica",
+    "nivel": 5,
+    "tipo": "diseno_experimental",
+    "area": "ppo_saponinas",
+    "pregunta": "Diseña un experimento para determinar si la PPO, más allá de causar pardeamiento, podría estar degradando activamente las saponinas durante el procesamiento del ñame —una hipótesis distinta a la simple interferencia colorimétrica de los pigmentos de melanina.",
+    "respuesta_modelo": "Esta hipótesis es bioquímicamente plausible porque las o-quinonas generadas por la PPO son moléculas electrofílicas reactivas que pueden formar aductos covalentes con nucleófilos cercanos —incluyendo potencialmente grupos hidroxilo de otras moléculas presentes en el mismo compartimento celular tras el daño tisular, no solo con proteínas como se documenta más comúnmente. El diseño experimental para probar esto: preparar dos extractos acuosos idénticos de D. rotundata en paralelo —uno con PPO activa (extracto fresco sin ningún tratamiento inhibidor) y otro con PPO completamente inactivada desde el inicio (por ejemplo, calentando brevemente el tejido a temperatura de ebullición antes de macerar, lo cual desnaturaliza la enzima instantáneamente sin dar tiempo a que actúe, a diferencia del secado gradual del protocolo estándar). Incubar ambos extractos en condiciones idénticas de tiempo y temperatura ambiente, simulando el tiempo típico de exposición al aire durante el procesamiento real. Medir el índice espumante de ambos extractos en varios puntos temporales durante la incubación —si la PPO activa está efectivamente degradando saponinas (no solo generando pigmentos), se esperaría ver una caída del índice espumante en el extracto con PPO activa a lo largo del tiempo de incubación, más allá de cualquier cambio de color, mientras el extracto con PPO inactivada desde el inicio mantendría su actividad espumante más estable en el mismo período. Como control adicional, correr también el ensayo Baccou sobre ambos extractos tras la incubación, para verificar si el IC también decae de forma diferencial entre ambos tratamientos —una caída paralela en IS e IC en el extracto con PPO activa, ausente en el control con PPO inactivada, sería evidencia consistente con degradación real de saponinas mediada por productos de oxidación de la PPO, no solo interferencia colorimétrica por pigmentación.",
+    "hint": "Diseña un control donde inactivas la PPO INSTANTÁNEAMENTE (no gradualmente como en el secado normal) para poder comparar limpiamente 'con PPO activa un tiempo' vs 'sin PPO activa en absoluto', midiendo saponinas (no solo color) en ambos.",
+    "conexion_protocolo": "Si este experimento confirmara degradación real de saponinas por PPO (no solo interferencia de color), eso reforzaría aún más la importancia de un pretratamiento antipardeamiento efectivo, más allá de solo preservar la apariencia del polvo.",
+    "dato_extra": "Las o-quinonas reactivas formando aductos con nucleófilos distintos a proteínas es un fenómeno documentado en otros contextos de bioquímica de plantas, particularmente en la formación de compuestos coloreados complejos en vinos y jugos de frutas, donde antocianinas y otros metabolitos secundarios pueden verse modificados por productos de oxidación fenólica.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_026"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_047",
+    "deck": "bioquimica",
+    "nivel": 5,
+    "tipo": "diseno_experimental",
+    "area": "variabilidad_espacial",
+    "pregunta": "Lebot 2019 no encontró diferencia significativa entre las partes proximal, central y distal del mismo tubérculo de D. rotundata. Diseña un experimento independiente para verificar si este mismo patrón (homogeneidad espacial dentro del tubérculo) se cumple también en el material colombiano del semillero, considerando que factores de suelo y genética local podrían diferir.",
+    "respuesta_modelo": "Diseño experimental: seleccionar 3 tubérculos de D. rotundata de tamaño considerable (para poder seccionar claramente tres partes distinguibles), provenientes idealmente de la misma fuente comercial para minimizar variabilidad de origen como factor de confusión adicional. Para cada tubérculo, seccionar cuidadosamente en tres partes anatómicas (proximal —cerca de donde se conectaba al tallo—, central, y distal), procesando cada sección de forma completamente independiente a través de todo el protocolo (secado, molienda, hidrólisis, extracción, derivatización), manteniendo trazabilidad clara de qué sección proviene de qué tubérculo individual. Esto da un diseño de 3 tubérculos × 3 secciones = 9 muestras, permitiendo un análisis de dos factores: variabilidad ENTRE tubérculos (el eje que ya es de interés central para el semillero) y variabilidad DENTRO de cada tubérculo entre secciones (la pregunta específica de esta tarjeta). El análisis estadístico apropiado sería un ANOVA de dos factores (tubérculo y sección), o más simple dado el tamaño de muestra limitado, comparar visualmente si la variación entre secciones dentro del mismo tubérculo es sustancialmente menor que la variación entre tubérculos distintos —lo cual replicaría cualitativamente el hallazgo de Lebot si se confirma. Si en cambio se observa variación sustancial entre secciones DENTRO de tubérculos individuales del material colombiano, comparable o mayor a la variación entre tubérculos, eso sugeriría un patrón distinto al reportado por Lebot para material del Pacífico, posiblemente relacionado con diferencias de suelo, edad de cosecha, o genética local —un hallazgo por sí mismo interesante y digno de investigación adicional, no solo una confirmación esperada de la literatura internacional.",
+    "hint": "El diseño necesita mantener trazabilidad de sección DENTRO de cada tubérculo individual, para poder comparar variabilidad intra-tubérculo contra variabilidad inter-tubérculo por separado, no solo promediar todo junto.",
+    "conexion_protocolo": "Si el semillero confirma homogeneidad espacial similar a Lebot, eso simplificaría el protocolo de muestreo futuro (cualquier sección del tubérculo sería representativa), mientras que si encuentra heterogeneidad, necesitaría estandarizar de qué parte específica del tubérculo se toma la muestra de forma consistente entre réplicas.",
+    "dato_extra": "Verificar si un patrón reportado en una población geográficamente distinta (Pacífico, en el caso de Lebot) se replica en material local es una práctica de validación regional que a menudo se pasa por alto en estudios con recursos limitados, pero que puede revelar diferencias genuinas relacionadas con adaptación local o historia de cultivo específica de cada región.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": false,
+    "prerequisito": [
+      "dio_bq_015"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_048",
+    "deck": "bioquimica",
+    "nivel": 5,
+    "tipo": "diseno_experimental",
+    "area": "optimizacion_muestreo",
+    "pregunta": "Usando la distribución cáscara/pulpa documentada por Lebot 2019 (94.87 vs 37.61 mg/g en cv. Wailu), propón cómo el semillero podría rediseñar su protocolo de muestreo para maximizar la sensibilidad de detección de diferencias entre especies, sin cambiar fundamentalmente el resto del protocolo ya validado.",
+    "respuesta_modelo": "Si el objetivo primario del semillero es maximizar la capacidad de DETECTAR diferencias entre especies (más que estimar el contenido absoluto del tubérculo completo, que es un objetivo distinto), procesar la cáscara en vez de, o además de, la pulpa podría aumentar la señal absoluta medida y por tanto mejorar la relación señal-ruido del ensayo, especialmente relevante si D. alata realmente tiene contenido cercano a cero y el objetivo es detectar con la mayor sensibilidad posible cualquier señal residual que pudiera existir (relevante dada la controversia de Hata sobre posible presencia parcial en D. alata colombiana). Una estrategia de rediseño concreta, sin abandonar el protocolo de pulpa ya validado y en curso, sería añadir un análisis PARALELO de cáscara como línea de evidencia complementaria: para los mismos tubérculos ya usados en el diseño principal, conservar y procesar también la cáscara descartada (aplicando el mismo protocolo completo de forma independiente), generando así dos conjuntos de datos por especie —uno de pulpa (el diseño principal actual, comparable con estudios que también usan solo pulpa) y uno de cáscara (potencialmente más sensible para detectar señal residual en D. alata, y comparable directamente con los valores específicos de cáscara reportados por Lebot). Esta estrategia dual no compromete la comparabilidad del diseño principal ya en marcha, mientras añade una segunda línea de evidencia con mayor sensibilidad esperada para la pregunta específica de si D. alata tiene o no señal residual detectable —precisamente el punto de mayor incertidumbre e interés científico del proyecto actual.",
+    "hint": "Piensa en cómo añadir un análisis de cáscara en paralelo al de pulpa, sin necesidad de abandonar o rediseñar el protocolo de pulpa que ya está en curso y validado.",
+    "conexion_protocolo": "Esta estrategia dual (pulpa + cáscara en paralelo) resuelve simultáneamente dos necesidades del semillero: mantener comparabilidad con el diseño ya validado, y aumentar sensibilidad específicamente para la pregunta más incierta del proyecto (presencia residual en D. alata).",
+    "dato_extra": "Esta estrategia de 'añadir una línea de evidencia complementaria de mayor sensibilidad sin abandonar la línea principal ya validada' es un patrón de diseño experimental incremental muy común en investigación con recursos limitados, donde rediseñar completamente un protocolo en curso tiene costos de oportunidad altos comparado con complementarlo.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": false,
+    "prerequisito": [
+      "dio_bq_024"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_049",
+    "deck": "bioquimica",
+    "nivel": 5,
+    "tipo": "diseno_experimental",
+    "area": "hptlc",
+    "pregunta": "Diseña el protocolo completo de una HPTLC adaptada a los recursos de la UIS, usando como referencia el método de Lebot 2019, para identificar cualitativamente qué saponinas específicas (dioscina, gracillin, u otras) están presentes en el material del semillero.",
+    "respuesta_modelo": "Protocolo adaptado: (1) Extracción — macerar 200mg de polvo seco en 5mL de metanol durante toda la noche a temperatura ambiente con agitación suave, siguiendo el protocolo de extracción simple de Lebot (más rápido y menos degradante que la hidrólisis ácida, ya que aquí se busca visualizar las saponinas INTACTAS, no la aglicona liberada). Centrifugar y usar el sobrenadante. (2) Placas — usar placas de gel de sílice 60 F254 comerciales (razonablemente accesibles y económicas), aplicando el extracto en spots pequeños junto con cualquier estándar de referencia disponible (aunque no sea dioscina o gracillin puros, incluso un estándar de saponina genérica comercial serviría como referencia de Rf comparativo, o mejor aún si el semillero logra conseguir muestra auténtica de fenogreco procesada igual, como referencia positiva conocida). (3) Fase móvil — replicar la mezcla de Lebot: cloroformo:metanol:agua en proporción 26:8:1 (v/v), un sistema estándar para separar glucósidos esteroidales por polaridad relativa. (4) Desarrollo — correr la placa en cámara saturada con esta fase móvil hasta que el frente de solvente recorra una distancia estándar (por ejemplo 8cm desde el punto de aplicación). (5) Derivatización y detección — rociar la placa desarrollada y seca con el mismo reactivo de anisaldehído-H₂SO₄ usado en el ensayo Baccou en solución, y calentar brevemente en una plancha o estufa a aproximadamente 100°C hasta que aparezcan las bandas coloreadas características. (6) Análisis — fotografiar la placa bajo luz visible y, si se dispone de lámpara UV, también bajo 254nm y 366nm para detectar posible fluorescencia adicional; calcular el Rf de cada banda visible (distancia recorrida por la banda / distancia recorrida por el frente de solvente) y comparar los patrones de bandas entre D. rotundata y D. alata —presencia de múltiples bandas consistentes en D. rotundata y su ausencia o reducción marcada en D. alata sería evidencia visual directa, complementaria a los índices numéricos ya usados, de diferencia composicional real entre especies.",
+    "hint": "Divide el protocolo en las mismas seis etapas de cualquier TLC estándar: extracción, preparación de placa, fase móvil, desarrollo, derivatización/detección, y análisis de Rf — adaptando cada una a lo que la UIS razonablemente tiene disponible.",
+    "conexion_protocolo": "Esta TLC complementaria daría al semillero exactamente el tipo de evidencia estructural adicional identificada como valiosa en una tarjeta anterior sobre la suficiencia de la estrategia analítica actual.",
+    "dato_extra": "La TLC con revelado por anisaldehído-ácido sulfúrico es una de las técnicas de fitoquímica más antiguas y robustas, desarrollada mucho antes de que existieran los espectrofotómetros UV-Vis accesibles para laboratorios pequeños, y sigue siendo ampliamente usada precisamente por su bajo costo y alta información cualitativa por muestra analizada.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_041"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_050",
+    "deck": "bioquimica",
+    "nivel": 5,
+    "tipo": "abierta",
+    "area": "publicacion",
+    "pregunta": "¿Qué elementos adicionales, más allá de los resultados actuales de Fase 1, necesitaría el semillero para que su perfilaje diferencial de saponinas en Dioscorea colombiana sea publicable en una revista científica de nivel Q2?",
+    "respuesta_modelo": "Para alcanzar el nivel de rigor esperado en una revista Q2, el semillero necesitaría, además de los datos ya generados en Fase 1: primero, aumentar el número de réplicas biológicas más allá de n=3 por especie, idealmente a n=6-10 si los recursos lo permiten, tanto para mejorar el poder estadístico real como porque revisores de journals serios frecuentemente cuestionan conclusiones basadas en muestras tan pequeñas incluso con estadística técnicamente correcta. Segundo, incorporar al menos una línea de evidencia estructural adicional más allá de los tres índices actuales —TLC o idealmente HPLC/HPTLC con al menos algún estándar de referencia disponible, para reforzar la especificidad de las conclusiones sobre diosgenina específicamente y no solo 'actividad relacionada con saponinas en general'. Tercero, expandir el diseño para incluir explícitamente el material comercial de múltiples fuentes o proveedores dentro de la región de Bucaramanga, documentando la procedencia geográfica precisa de cada muestra —revisores de journals de fitoquímica valoran mucho la trazabilidad geográfica clara del material vegetal estudiado, especialmente cuando hay controversia en la literatura (como la de D. alata) que el estudio podría ayudar a resolver. Cuarto, un análisis estadístico completo y transparente que incluya no solo los tests de comparación entre especies sino también un análisis explícito de la convergencia (o divergencia) entre los tres índices usados, con la correlación entre ellos reportada cuantitativamente, no solo descrita cualitativamente. Quinto, una discusión explícita y honesta de las limitaciones metodológicas —el mismo tipo de párrafo de limitaciones desarrollado en el proceso de reconstrucción de estos decks— que demuestre al revisor que el equipo entiende exactamente los límites de lo que sus datos permiten concluir. Sexto, idealmente, contextualizar los hallazgos directamente en el marco de la controversia D. alata que emergió durante esta revisión (Lebot vs. Hata), posicionando el estudio del semillero como una contribución específica a resolver esa pregunta abierta en la literatura, en vez de presentarlo solo como un perfilaje descriptivo aislado sin conexión a un debate científico activo.",
+    "hint": "Piensa en las dimensiones típicas que un revisor de journal evalúa: tamaño de muestra, especificidad analítica, trazabilidad del material, rigor estadístico, honestidad sobre limitaciones, y conexión con la literatura existente y sus debates activos.",
+    "conexion_protocolo": "Este es un roadmap concreto de mejoras priorizadas que el semillero podría usar para planificar sus fases futuras si publicación es un objetivo explícito del proyecto.",
+    "dato_extra": "Posicionar un estudio como contribución específica a un debate activo en la literatura (en vez de como hallazgo aislado) es una de las estrategias más efectivas para aumentar el interés editorial de un journal en un manuscrito, especialmente relevante aquí dado que la controversia D. alata (Lebot vs. Hata) es exactamente ese tipo de debate abierto que el material colombiano del semillero podría ayudar a resolver.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_041"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_051",
+    "deck": "bioquimica",
+    "nivel": 5,
+    "tipo": "diseno_experimental",
+    "area": "comparacion_poblacional",
+    "pregunta": "Diseña el experimento que permitiría determinar con mayor confianza si el material colombiano de D. rotundata tiene el mismo perfil cualitativo de saponinas que el material del Pacífico estudiado por Lebot 2019 (predominio de dioscina, con gracillin, protodioscina y protogracillin como componentes minoritarios), o si difiere significativamente.",
+    "respuesta_modelo": "El experimento ideal requeriría acceso a los mismos cuatro estándares de referencia usados por Lebot (dioscina, gracillin, protodioscina, protogracillin) para una comparación directa por HPTLC bajo condiciones idénticas —si el semillero puede conseguir aunque sea uno o dos de estos estándares (posiblemente vía colaboración con un laboratorio de fitoquímica de otra universidad, dado que son compuestos especializados poco probables de estar disponibles comercialmente de forma económica), correr el material colombiano en la misma placa que estos estándares, en las mismas condiciones exactas de fase móvil (cloroformo:metanol:agua 26:8:1) y derivatización descritas por Lebot, permitiría comparación directa de Rf y color de banda entre el material colombiano y los patrones de referencia conocidos. Sin acceso a estándares específicos, una aproximación más limitada pero aún informativa sería correr el material colombiano y el protocolo estándar de fenogreco (como referencia de diosgenina en forma glicosilada, aunque de una especie distinta) en la misma placa, y comparar cualitativamente el NÚMERO y patrón relativo de bandas visibles entre el material colombiano y lo que Lebot reporta visualmente para D. rotundata del Pacífico (múltiples bandas correspondientes a las cuatro saponinas mencionadas) —si el material colombiano muestra un número y patrón de bandas notablemente distinto (por ejemplo, muchas menos bandas, o bandas con Rf claramente diferentes no explicables por variación experimental menor entre laboratorios), eso sugeriría una composición cualitativamente distinta, potencialmente indicando una historia evolutiva o de introducción distinta del material colombiano comparado con las poblaciones del Pacífico estudiadas por Lebot. Complementariamente, si el semillero logra colaboración con un laboratorio con capacidad de espectrometría de masas, un análisis LC-MS del extracto crudo (sin necesariamente estándares puros) podría identificar masas moleculares consistentes con dioscina, gracillin u otras saponinas conocidas, aportando una tercera línea de evidencia independiente sobre la identidad composicional del material.",
+    "hint": "Diseña el experimento en capas de accesibilidad decreciente: primero la opción ideal (estándares auténticos), luego una alternativa más accesible (comparación de patrón de bandas sin estándares específicos), y finalmente una opción de colaboración externa (LC-MS) si estuviera disponible.",
+    "conexion_protocolo": "Confirmar si el material colombiano tiene el mismo perfil composicional que el material del Pacífico sería un hallazgo importante para contextualizar los resultados del semillero dentro de la literatura internacional existente, o para identificar una diferencia genuina y potencialmente publicable por sí misma.",
+    "dato_extra": "Comparar patrones de bandas cualitativos sin estándares auténticos es una técnica de fitoquímica comparativa de bajo costo pero con limitaciones reales de certeza —es evidencia sugestiva, no confirmatoria, y cualquier conclusión basada solo en esto debería presentarse con la incertidumbre correspondiente explícitamente reconocida.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": false,
+    "prerequisito": [
+      "dio_bq_038",
+      "dio_bq_049"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_052",
+    "deck": "bioquimica",
+    "nivel": 5,
+    "tipo": "diseno_experimental",
+    "area": "altitud_diosgenina",
+    "pregunta": "Niño et al. 2007 encontraron que los tubérculos con mayor contenido de diosgenina (Salento y Salamina, ambos ~1850m de altitud, suelos volcánicos) contrastan con localidades de menor contenido a menor altitud. Propón la hipótesis mecanística bioquímica más parsimoniosa que conecte altitud con mayor síntesis de diosgenina, y diseña el experimento molecular mínimo para probarla.",
+    "respuesta_modelo": "La hipótesis mecanística más parsimoniosa conecta altitud con estrés ambiental general, específicamente mayor radiación UV (menor filtrado atmosférico a mayor altitud) y mayor amplitud térmica diaria (días cálidos, noches frías, típico de zonas altas tropicales) como señales de estrés abiótico que podrían activar transcripcionalmente la ruta biosintética de saponinas como parte de una respuesta general de defensa química —consistente con la función defensiva bien establecida de las saponinas, no exclusivamente contra herbívoros sino potencialmente también como parte de una respuesta pleiotrópica más amplia a estrés ambiental que en plantas frecuentemente comparte reguladores transcripcionales con las vías de defensa biótica. Una hipótesis alternativa, no mutuamente excluyente, involucra el suelo volcánico específicamente: suelos de origen volcánico suelen tener perfiles minerales distintos (por ejemplo, mayor disponibilidad de ciertos micronutrientes como boro o zinc, cofactores de algunas enzimas biosintéticas) que podrían favorecer directamente la actividad de enzimas específicas de la ruta MVA o de las oxidaciones P450 posteriores. El experimento molecular mínimo para empezar a distinguir estas hipótesis: cultivar (o conseguir muestras de) el mismo genotipo o accesión de D. polygonoides en dos condiciones contrastantes controladas —altitud alta vs. baja, idealmente con el mismo tipo de suelo para aislar el efecto de altitud del efecto de suelo, o alternativamente mismo suelo volcánico en ambas altitudes si existiera esa variación geográfica—, y medir mediante PCR cuantitativa (qPCR) la expresión relativa de genes clave de la ruta (por ejemplo, HMGR de la vía MVA temprana, y CYP90B si se dispone de las secuencias específicas de Dioscorea) entre ambas condiciones. Un aumento significativo en la expresión de estos genes en la condición de mayor altitud, correlacionado con mayor contenido final de diosgenina medido químicamente en las mismas plantas, apoyaría la hipótesis de regulación transcripcional inducida por estrés ambiental de altitud, mientras que ausencia de diferencia en expresión génica pero sí diferencia en contenido final apuntaría más hacia un mecanismo post-transcripcional o de disponibilidad de sustrato/cofactor relacionado con el suelo.",
+    "hint": "Propón un mecanismo que conecte una señal ambiental medible (radiación UV, amplitud térmica, o composición de suelo) con activación transcripcional de la ruta biosintética, y diseña el experimento de qPCR comparativo mínimo para probarlo.",
+    "conexion_protocolo": "Aunque este experimento está fuera del alcance inmediato de la Fase 1 del semillero, es relevante como dirección de investigación futura si el proyecto se conecta eventualmente con investigadores de biología molecular o fisiología vegetal con capacidad de qPCR.",
+    "dato_extra": "La conexión entre estrés ambiental (UV, temperatura) y activación de rutas de metabolitos secundarios defensivos es un fenómeno bien documentado en muchas especies vegetales —por ejemplo, el contenido de compuestos fenólicos protectores en uvas de vino frecuentemente aumenta con la altitud del viñedo, por mecanismos de inducción por estrés similares a los propuestos aquí para diosgenina.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_009",
+      "dio_bq_030"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_053",
+    "deck": "bioquimica",
+    "nivel": 5,
+    "tipo": "abierta",
+    "area": "expansion_fase2",
+    "pregunta": "Evalúa si tiene sentido incluir D. cayenensis (la especie con mayor contenido promedio según Lebot 2019, 42.15 mg/g) en la Fase 2 del proyecto del semillero, considerando argumentos tanto a favor como en contra desde la bioquímica y la logística.",
+    "respuesta_modelo": "Argumentos a favor: bioquímicamente, D. cayenensis representa según los datos disponibles la especie con mayor potencial de contenido de saponinas esteroidales entre las estudiadas internacionalmente, lo cual la convertiría en un candidato atractivo si el objetivo final del proyecto incluye eventualmente optimizar rendimiento de extracción de diosgenina —trabajar con la especie de mayor contenido de partida simplificaría la detección de señal en cualquier etapa posterior del proyecto y potencialmente mejoraría la viabilidad económica de una eventual aplicación práctica. Además, incluir una tercera especie ampliaría el alcance comparativo del perfilaje del semillero más allá del contraste binario D. alata vs. D. rotundata, aportando un punto de datos adicional en el espectro de variación interespecífica documentado por Lebot. Argumentos en contra: logísticamente, no está claro si D. cayenensis está disponible comercialmente en los mercados de Bucaramanga con la misma facilidad que D. alata y D. rotundata —si no lo está, incluirla requeriría esfuerzo adicional considerable de búsqueda de fuente, posiblemente viveros especializados o colecciones de germoplasma, lo cual desviaría recursos y tiempo de la comparación principal ya en curso. Metodológicamente, añadir una tercera especie a mitad de la Fase 1 introduciría inconsistencia temporal en el diseño —los datos de D. cayenensis no serían directamente comparables en términos de timing de procesamiento con los datos ya generados para las otras dos especies, a menos que se repita también el procesamiento de estas para mantener consistencia de sesión. La recomendación más razonable es NO incluir D. cayenensis en la Fase 1 actual (para no comprometer el diseño ya en marcha), pero sí considerarla explícitamente como candidata prioritaria para la Fase 2, donde un diseño experimental nuevo y específico —posiblemente enfocado directamente en comparar D. cayenensis vs. D. rotundata como las dos especies más prometedoras, en vez de mantener el contraste con D. alata que para ese punto ya habría cumplido su propósito de establecer la línea base comparativa— podría planificarse desde cero con la logística de abastecimiento resuelta de antemano.",
+    "hint": "Separa la evaluación en dos preguntas distintas: ¿tiene sentido bioquímicamente? (sí, dado el potencial reportado) y ¿tiene sentido logísticamente en ESTE momento del proyecto? (probablemente no, para no comprometer el diseño ya en marcha).",
+    "conexion_protocolo": "Esta evaluación proporciona una recomendación concreta y accionable para la planificación de la Fase 2 del semillero, con una razón clara de por qué NO precipitar la inclusión de esta especie en la Fase 1 actual.",
+    "dato_extra": "La tentación de expandir el alcance de un estudio en curso cuando surge información nueva prometedora (en este caso, el alto contenido reportado de D. cayenensis) es común en investigación experimental, pero frecuentemente compromete la calidad y comparabilidad del diseño original sin necesariamente compensarlo con beneficios proporcionales — una disciplina importante es reservar las expansiones de alcance para la siguiente fase planificada, no improvisarlas a mitad de un estudio en curso.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": false,
+    "prerequisito": [
+      "dio_bq_028"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_054",
+    "deck": "bioquimica",
+    "nivel": 5,
+    "tipo": "abierta",
+    "area": "genomica_predictiva",
+    "pregunta": "Si el semillero tuviera acceso puntual a secuenciación genómica básica (por ejemplo, a través de una colaboración con un laboratorio de biología molecular), ¿qué información genómica específica sería más útil para predecir el contenido de diosgenina en su material comercial, y cómo la usarías?",
+    "respuesta_modelo": "La información genómica más directamente útil sería la secuencia y estado de expresión de los genes ortólogos a CYP90B71 y CYP90G6 (las enzimas P450 identificadas en la literatura como catalizadoras de los pasos finales de la ruta hacia diosgenina en Dioscorea zingiberensis) en el material comercial específico de D. alata y D. rotundata del semillero. La estrategia de uso sería en dos niveles: primero, un nivel cualitativo simple —diseñar primers de PCR específicos para amplificar estos genes desde ADN genómico extraído de tejido del semillero, y simplemente verificar si el gen está PRESENTE en el genoma (amplifica) o parece estar ausente, truncado, o con mutaciones evidentes que sugieran pseudogenización (no amplifica, o amplifica un producto de tamaño inesperado) —esto respondería directamente si el material de D. alata del semillero pertenece al patrón de 'gen perdido/inactivado' consistente con Lebot, o retiene el gen aparentemente intacto, lo cual sería evidencia molecular directa relevante para la controversia D. alata identificada en esta revisión. Segundo, un nivel más informativo pero que requiere más recursos —análisis de expresión mediante RT-PCR o qPCR desde ARN extraído de tejido de tubérculo en desarrollo, para determinar no solo si el gen está presente en el genoma sino si efectivamente se está TRANSCRIBIENDO en el tejido relevante; es posible que un gen esté presente pero silenciado epigenéticamente sin estar mutado o eliminado, lo cual solo un análisis de expresión, no de presencia genómica, podría revelar. Esta información genómica y de expresión sería particularmente valiosa combinada con los datos químicos ya generados por el protocolo del semillero: si un individuo de D. alata muestra IC ligeramente por encima del blanco Y el gen CYP90B está presente y se expresa, eso sería evidencia convergente fuerte de presencia genuina de saponinas esteroidales en ese individuo específico, mucho más convincente que cualquiera de las dos líneas de evidencia por separado.",
+    "hint": "Piensa en dos niveles de información genómica: presencia/ausencia del gen en el genoma (más simple, PCR), y si el gen se expresa activamente en el tejido relevante (más informativo, requiere ARN y RT-PCR/qPCR) — y cómo combinar esto con los datos químicos ya generados.",
+    "conexion_protocolo": "Esta sería la validación molecular más directa posible de la hipótesis de heterogeneidad genética entre poblaciones de D. alata propuesta anteriormente para reconciliar la contradicción Lebot vs. Hata.",
+    "dato_extra": "La combinación de evidencia genómica/molecular con evidencia química fenotípica —en vez de depender de una sola de las dos— es exactamente el enfoque integrado que caracteriza a la fitoquímica moderna de precisión, cada vez más común en la caracterización de recursos genéticos vegetales de interés farmacéutico o agrícola.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_034",
+      "dio_bq_040"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_bq_055",
+    "deck": "bioquimica",
+    "nivel": 5,
+    "tipo": "caso_problema",
+    "area": "sintesis_critica",
+    "pregunta": "Eres el director del semillero. Un estudiante te presenta: IC(D. rotundata)=3.2 u.a./g DW, IC(D. alata)=0.1 u.a./g DW, n=3 por especie, y quiere escribir en la conclusión que 'D. rotundata tiene significativamente más diosgenina que D. alata'. Antes de aprobar esa conclusión, ¿qué preguntas críticas le haces, incorporando todo lo revisado en esta reconstrucción de decks?",
+    "respuesta_modelo": "Primero, sobre el test estadístico: ¿qué test usaste para determinar 'significativamente'? Si usaste Wilcoxon-Mann-Whitney con n=3 por grupo, ese test es estructuralmente incapaz de rechazar la hipótesis nula con esa muestra según Fay & Proschan 2010 —necesitas t-test, y aun con eso, verificar si el tamaño de efecto observado es compatible con detectar la diferencia dado el poder estadístico limitado con n=3. Segundo, sobre la palabra 'diosgenina' específicamente: ¿el IC es una cuantificación válida de diosgenina, o un índice relativo del ensayo colorimétrico Baccou que puede incluir contribución de fitoesteroles co-extraídos? Sin estándar certificado ni validación cruzada, la palabra correcta en la conclusión es 'sapogeninas esteroidales' o simplemente 'índice colorimétrico', no 'diosgenina' de forma tan directa y específica. Tercero, sobre el valor de D. alata: un IC de 0.1 —¿qué tan cerca está del blanco de reactivo/matriz? Si está muy cerca del límite de detección, la diferencia entre 'presencia baja detectable' y 'ausencia con ruido de fondo' merece discusión explícita, especialmente dada la controversia identificada entre Lebot (ausencia total) y Hata (presencia en material colombiano) — este resultado de 0.1 podría ser exactamente el tipo de señal residual que resolvería esa controversia si se investiga con el cuidado adecuado, en vez de simplemente reportarse como 'bajo' sin mayor análisis. Cuarto, sobre convergencia de evidencia: ¿los otros dos índices (IS y FGL) muestran el mismo patrón direccional? Si no se han medido o no convergen, la conclusión debería matizarse como 'sugerido por el índice colorimétrico' en vez de presentarse como un hallazgo robusto y multi-línea de evidencia. Quinto, sobre reproducibilidad del pretratamiento: si estas muestras vienen de los dos polvos con distinto tratamiento antipardeamiento, ¿se ha verificado que el pretratamiento no está introduciendo sesgo diferencial entre especies, dado el mecanismo de autooxidación del ascórbico documentado en D. rotundata específicamente por Egwim? Solo después de que el estudiante pueda responder satisfactoriamente estas cinco preguntas, la conclusión estaría lista para escribirse —y probablemente con lenguaje más matizado del que la versión original proponía.",
+    "hint": "Organiza tus preguntas en las mismas categorías que emergieron durante esta reconstrucción completa: estadística, especificidad analítica, interpretación de valores cercanos al blanco, convergencia entre índices, y posibles sesgos del pretratamiento.",
+    "conexion_protocolo": "Este es el ejercicio de síntesis final que integra literalmente todas las correcciones identificadas durante la reconstrucción completa de los decks FQ y BQ del semillero en un solo escenario de toma de decisión realista.",
+    "dato_extra": "Un buen director o mentor de investigación no rechaza automáticamente una conclusión estudiantil prometedora, pero tampoco la aprueba sin someterla al mismo escrutinio que un revisor externo aplicaría — el objetivo de estas preguntas no es desalentar al estudiante, sino fortalecer la conclusión antes de que enfrente un escrutinio menos amigable en una sustentación o publicación.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_bq_045"
+    ],
+    "desbloquea": []
+  }
+]

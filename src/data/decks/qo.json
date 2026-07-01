@@ -1,0 +1,1173 @@
+[
+  {
+    "id": "dio_qo_001",
+    "deck": "organica",
+    "nivel": 1,
+    "tipo": "opcion_multiple",
+    "area": "esteroides",
+    "pregunta": "El colesterol, las hormonas sexuales, la cortisona y la diosgenina comparten todos el mismo esqueleto estructural básico: cuatro anillos fusionados entre sí (tres de seis carbonos y uno de cinco), con distintos grupos funcionales añadidos según la molécula específica. Esta familia completa de compuestos con ese esqueleto compartido se llama:",
+    "opciones": {
+      "A": "Esteroides: familia de compuestos con el núcleo estructural de cuatro anillos fusionados, variando en grupos funcionales y saturación",
+      "B": "Alcaloides: compuestos nitrogenados básicos sin el esqueleto de anillos compartido característico de los esteroides",
+      "C": "Terpenos lineales: compuestos sin la estructura cíclica fusionada típica de la familia de los esteroides",
+      "D": "Ácidos grasos: cadenas hidrocarbonadas con un grupo carboxilo terminal, estructuralmente distintos a los esteroides"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Los esteroides (A) son una familia de compuestos que comparten el núcleo de cuatro anillos fusionados, variando en grupos sustituyentes y saturación. La diosgenina, el colesterol y las hormonas esteroidales son miembros de esta familia. Los alcaloides (B) son nitrogenados básicos sin este esqueleto. Los terpenos lineales (C) no tienen la estructura cíclica fusionada. Los ácidos grasos (D) son cadenas con carboxilo terminal, estructuralmente distintos.",
+    "hint": "Piensa en la familia de compuestos que incluye tanto al colesterol como a las hormonas sexuales — todos comparten un mismo 'esqueleto' de anillos fusionados.",
+    "conexion_protocolo": "La diosgenina, el compuesto de interés central del protocolo, es exactamente un miembro de esta familia de esteroides, con el núcleo de cuatro anillos como base estructural.",
+    "dato_extra": "Todos los esteroides biológicamente relevantes, sin importar su función tan distinta (estructural en membranas, hormonal, o de defensa vegetal como en el caso de la diosgenina), derivan evolutivamente de la misma ruta biosintética que comienza en Acetil-CoA.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": [
+      "dio_qo_009"
+    ]
+  },
+  {
+    "id": "dio_qo_002",
+    "deck": "organica",
+    "nivel": 1,
+    "tipo": "opcion_multiple",
+    "area": "estructura",
+    "pregunta": "Cuando dos anillos de una molécula comparten exactamente UN solo átomo (no un lado completo con dos átomos compartidos, como en anillos fusionados normales), ese punto de conexión especial se llama centro espiro, y la molécula resultante se describe con ese mismo término. La diosgenina tiene una estructura de este tipo en su extremo. ¿Cómo se llama esa característica estructural?",
+    "opciones": {
+      "A": "Anillo aromático: un anillo con electrones deslocalizados tipo benceno, sin relación con este tipo de conexión estructural",
+      "B": "Anillo espiro: punto de unión entre dos anillos donde comparten exactamente un único átomo, distinto de la fusión normal",
+      "C": "Puente disulfuro: un enlace covalente S-S entre residuos de cisteína en proteínas, sin relación aquí",
+      "D": "Anillo lactónico: un éster cíclico, una estructura química completamente distinta a este concepto"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Un anillo espiro (B) es un punto de unión entre dos anillos que comparten exactamente un único átomo, distinto de la fusión normal donde comparten un enlace completo. La diosgenina tiene esta característica en C22, dándole su nombre de 'espirostano'. El anillo aromático (A) es un concepto de deslocalización electrónica sin relación. El puente disulfuro (C) es un enlace S-S en proteínas. El anillo lactónico (D) es un éster cíclico, estructura distinta.",
+    "hint": "Piensa en la diferencia entre dos anillos que comparten un lado completo (fusión normal) versus dos anillos que solo se tocan en un único punto (espiro).",
+    "conexion_protocolo": "Este centro espiro en C22 es exactamente lo que da nombre a la familia de 'espirostanos' a la que pertenece la diosgenina, y es parte de la estructura que reacciona con el reactivo de Baccou.",
+    "dato_extra": "El término 'espiro' viene del latín para 'espiral' o 'torcido', describiendo visualmente cómo los dos anillos parecen girar en direcciones distintas desde ese único punto de conexión compartido.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_001"
+    ],
+    "desbloquea": [
+      "dio_qo_009"
+    ]
+  },
+  {
+    "id": "dio_qo_003",
+    "deck": "organica",
+    "nivel": 1,
+    "tipo": "opcion_multiple",
+    "area": "estereoquimica",
+    "pregunta": "Dos moléculas pueden tener exactamente la misma fórmula molecular y la misma secuencia de enlaces, pero diferir en cómo están dispuestos espacialmente sus átomos alrededor de un centro específico —como dos manos, que son 'iguales' pero no superponibles. Este sistema de nomenclatura que describe la disposición espacial exacta alrededor de un átomo se llama:",
+    "opciones": {
+      "A": "Isomería de posición: describe moléculas con el mismo esqueleto pero un grupo funcional en distinta posición",
+      "B": "Tautomería: equilibrio dinámico entre dos formas estructurales que interconvierten rápidamente entre sí",
+      "C": "Nomenclatura R/S (estereoquímica): describe la configuración espacial exacta alrededor de un centro estereogénico específico",
+      "D": "Isomería de cadena: describe diferencias en la ramificación del esqueleto carbonado de la molécula"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "La nomenclatura R/S (C) describe la configuración espacial exacta alrededor de un centro estereogénico, asignando R o S según prioridad de sustituyentes. Diosgenina y yamogenina difieren precisamente en la configuración R/S de C22. La isomería de posición (A) describe distinta posición de un grupo funcional, concepto diferente. La tautomería (B) describe interconversión dinámica rápida, no diferencia estática de configuración. La isomería de cadena (D) describe ramificación del esqueleto, también distinta.",
+    "hint": "Piensa en la analogía de las manos: misma composición, misma conectividad, pero disposición espacial especular que las hace no superponibles — ese es el fenómeno que este sistema de nomenclatura describe.",
+    "conexion_protocolo": "La diferencia entre diosgenina (22R) y yamogenina (22S) es exactamente una diferencia de este tipo — mismo esqueleto, distinta configuración espacial en un centro específico.",
+    "dato_extra": "La palabra 'quiral' (del griego para 'mano') se usa específicamente para describir moléculas con esta propiedad de tener una imagen especular no superponible — el mismo fenómeno que hace que tu mano izquierda y derecha sean similares pero no idénticas.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": [
+      "dio_qo_010"
+    ]
+  },
+  {
+    "id": "dio_qo_004",
+    "deck": "organica",
+    "nivel": 1,
+    "tipo": "opcion_multiple",
+    "area": "glucosidos",
+    "pregunta": "El enlace que une un azúcar a otra molécula (como en las saponinas, uniendo la cadena de azúcares a la aglicona diosgenina) es un tipo específico de enlace carbono-oxígeno-carbono, formado entre el carbono anomérico del azúcar y un grupo -OH de la otra molécula. Este tipo de enlace se llama:",
+    "opciones": {
+      "A": "Enlace peptídico: une aminoácidos en proteínas, una química completamente distinta a este contexto",
+      "B": "Enlace fosfodiéster: une nucleótidos en ácidos nucleicos, sin relación con azúcares en este caso",
+      "C": "Enlace amida: entre un grupo carboxilo y una amina, sin relación con la unión de azúcares",
+      "D": "Enlace glucosídico: acetal formado entre el carbono anomérico de un azúcar y un grupo -OH de otra molécula"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "El enlace glucosídico (D) es un acetal formado entre el carbono anomérico de un azúcar y un grupo -OH, exactamente el enlace que une los azúcares a la diosgenina en las saponinas. Su naturaleza de acetal lo hace susceptible a hidrólisis ácida. El enlace peptídico (A) une aminoácidos, química distinta. El fosfodiéster (B) une nucleótidos. La amida (C) es entre carboxilo y amina, sin relación con azúcares.",
+    "hint": "Piensa en el tipo de enlace específico entre un azúcar y otra molécula — el nombre contiene la raíz 'glico-' que indica su relación con carbohidratos.",
+    "conexion_protocolo": "Este es exactamente el enlace que el protocolo rompe con hidrólisis ácida durante el reflujo de 4h, liberando la diosgenina de sus azúcares acompañantes.",
+    "dato_extra": "Químicamente, un enlace glucosídico es un caso específico de acetal — la misma familia general de grupo funcional presente en muchas otras moléculas biológicas, desde el almidón hasta el ADN (en su componente de azúcar-base).",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": [
+      "dio_qo_012"
+    ]
+  },
+  {
+    "id": "dio_qo_005",
+    "deck": "organica",
+    "nivel": 1,
+    "tipo": "opcion_multiple",
+    "area": "solventes",
+    "pregunta": "Algunos solventes, como el agua o el metanol, tienen moléculas con una distribución desigual de carga eléctrica (un extremo parcialmente positivo, otro parcialmente negativo). Otros, como el hexano, tienen una distribución de carga mucho más uniforme, sin esa separación marcada. Esta propiedad de distribución desigual de carga se llama:",
+    "opciones": {
+      "A": "Polaridad: distribución desigual de carga eléctrica dentro de una molécula, debida a diferencias de electronegatividad",
+      "B": "Viscosidad: resistencia al flujo de un líquido, sin relación directa con distribución de carga eléctrica",
+      "C": "Densidad: masa por unidad de volumen, un concepto físico distinto a la distribución de carga",
+      "D": "Volatilidad: tendencia a evaporarse, relacionada con fuerzas intermoleculares pero distinta de la polaridad"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "La polaridad (A) describe la distribución desigual de carga dentro de una molécula, determinando en gran medida qué solutos se disuelven bien en cada solvente. La viscosidad (B) mide resistencia al flujo. La densidad (C) es masa por volumen. La volatilidad (D) describe tendencia a evaporarse, un concepto relacionado pero distinto de la polaridad en sí.",
+    "hint": "Piensa en qué propiedad determina si dos líquidos se mezclan entre sí o permanecen separados — 'lo similar disuelve lo similar' en términos de esta propiedad específica.",
+    "conexion_protocolo": "La elección de DCM, isopropanol y EtOAc en distintas etapas del protocolo se basa precisamente en la polaridad relativa de cada solvente respecto al compuesto que se busca disolver o extraer en cada paso.",
+    "dato_extra": "El parámetro de solubilidad de Hildebrand, usado repetidamente en las tarjetas del deck de fisicoquímica, es esencialmente una forma numérica de cuantificar esta propiedad de polaridad para predecir compatibilidad de solubilidad entre compuestos.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": [
+      "dio_qo_013"
+    ]
+  },
+  {
+    "id": "dio_qo_006",
+    "deck": "organica",
+    "nivel": 1,
+    "tipo": "opcion_multiple",
+    "area": "hidrolisis",
+    "pregunta": "Cuando una molécula reacciona con agua y se rompe en dos fragmentos más pequeños, incorporando los átomos del agua en el proceso, esa reacción química general se llama:",
+    "opciones": {
+      "A": "Oxidación: implica pérdida de electrones, no necesariamente incorporación de agua a la molécula",
+      "B": "Hidrólisis: ruptura de un enlace químico mediante reacción con agua, incorporando sus átomos en los fragmentos",
+      "C": "Sustitución nucleofílica: mecanismo específico que puede ser parte de una hidrólisis, no sinónimo del término",
+      "D": "Adición electrofílica: otro tipo distinto de mecanismo de reacción orgánica, sin incorporar agua necesariamente"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "La hidrólisis (B) es la ruptura de un enlace mediante reacción con agua, incorporando sus átomos en los fragmentos resultantes. La ruptura del enlace glucosídico bajo el protocolo es un caso de hidrólisis ácida. La oxidación (A) implica pérdida de electrones, no necesariamente agua. La sustitución nucleofílica (C) es un mecanismo que puede ser parte de una hidrólisis, no sinónimo. La adición electrofílica (D) es otro mecanismo distinto.",
+    "hint": "El nombre de la reacción contiene la raíz griega para 'agua' — piensa en qué molécula participa directamente rompiendo el enlace.",
+    "conexion_protocolo": "El reflujo con H₂SO₄ 2N en iPrOH/H₂O del protocolo es exactamente una hidrólisis ácida, rompiendo el enlace glucosídico de las saponinas para liberar diosgenina.",
+    "dato_extra": "La hidrólisis es una de las reacciones orgánicas más ubicuas en bioquímica — desde la digestión de proteínas y carbohidratos en el sistema digestivo hasta la degradación de ATP para liberar energía celular, todas involucran variantes de este mismo tipo de reacción fundamental.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": [
+      "dio_qo_012"
+    ]
+  },
+  {
+    "id": "dio_qo_007",
+    "deck": "organica",
+    "nivel": 1,
+    "tipo": "opcion_multiple",
+    "area": "deshidratacion",
+    "pregunta": "Lo opuesto de una hidrólisis, en cierto sentido, es una reacción donde una molécula PIERDE una molécula de agua completa (con sus átomos de H y O), formando típicamente un nuevo doble enlace en el proceso. Esta reacción se llama:",
+    "opciones": {
+      "A": "Hidratación: reacción opuesta, donde se añade una molécula de agua completa a la estructura",
+      "B": "Esterificación: reacción entre un ácido carboxílico y un alcohol para formar un éster",
+      "C": "Saponificación: hidrólisis básica de un éster, como en la fabricación tradicional de jabón",
+      "D": "Deshidratación: pérdida de una molécula de agua completa, formando típicamente un nuevo doble enlace"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "La deshidratación (D) es la pérdida de una molécula de agua completa, formando típicamente un nuevo doble enlace — exactamente el mecanismo por el cual la diosgenina forma el 25-spirosta-3,5-dieno bajo ácido prolongado. La hidratación (A) es la reacción opuesta, añade agua. La esterificación (B) forma un éster desde ácido y alcohol. La saponificación (C) es hidrólisis básica de un éster.",
+    "hint": "Piensa en el prefijo 'des-' indicando 'quitar' o 'remover' — es lo opuesto de añadir agua (hidratación).",
+    "conexion_protocolo": "Esta es exactamente la reacción responsable de la formación del subproducto de degradación 25-spirosta-3,5-dieno cuando la hidrólisis ácida del protocolo se prolonga demasiado tiempo.",
+    "dato_extra": "La deshidratación catalizada por ácido es un mecanismo tan común en química orgánica que aparece en contextos tan distintos como la producción industrial de etileno a partir de etanol y la formación de furfural a partir de azúcares — el mismo principio mecanístico aplicado a moléculas muy diferentes.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": [
+      "dio_qo_017"
+    ]
+  },
+  {
+    "id": "dio_qo_008",
+    "deck": "organica",
+    "nivel": 1,
+    "tipo": "opcion_multiple",
+    "area": "condensacion",
+    "pregunta": "Cuando dos moléculas orgánicas se unen formando un nuevo enlace, liberando simultáneamente una molécula pequeña (frecuentemente agua) como subproducto, ese tipo de reacción se llama:",
+    "opciones": {
+      "A": "Hidrogenación: añade hidrógeno a una molécula, típicamente reduciendo un doble enlace existente",
+      "B": "Halogenación: introduce un átomo de halógeno como cloro o bromo a una molécula orgánica",
+      "C": "Condensación: dos moléculas se combinan formando un enlace nuevo, con liberación de una molécula pequeña",
+      "D": "Reducción: término general que implica ganancia de electrones o hidrógeno por parte de la molécula"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Una condensación (C) es la unión de dos moléculas formando un nuevo enlace, con liberación simultánea de una molécula pequeña (típicamente agua) — exactamente el tipo de reacción entre la diosgenina deshidratada y el p-anisaldehído en el ensayo Baccou. La hidrogenación (A) añade hidrógeno. La halogenación (B) introduce un halógeno. La reducción (D) es un término más general de ganancia de electrones/hidrógeno.",
+    "hint": "Piensa en el tipo de reacción donde dos piezas se 'condensan' o unen en una sola, liberando algo pequeño como subproducto del proceso.",
+    "conexion_protocolo": "La formación del cromóforo coloreado del ensayo Baccou involucra exactamente una reacción de condensación entre la diosgenina deshidratada y el p-anisaldehído del reactivo.",
+    "dato_extra": "Las reacciones de condensación son la base química de la formación de muchos polímeros importantes, desde el nylon hasta las proteínas mismas (donde la formación de cada enlace peptídico es técnicamente una condensación con liberación de agua).",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": [
+      "dio_qo_015"
+    ]
+  },
+  {
+    "id": "dio_qo_009",
+    "deck": "organica",
+    "nivel": 2,
+    "tipo": "abierta",
+    "area": "estructura_diosgenina",
+    "pregunta": "Describe la estructura completa de la diosgenina: cuántos anillos tiene, qué grupos funcionales lleva en posiciones clave, y qué estereoquímica específica la caracteriza.",
+    "respuesta_modelo": "La diosgenina (fórmula molecular C₂₇H₄₂O₃) tiene seis anillos fusionados en total: los cuatro anillos clásicos del núcleo esteroidal (A, B, C, D, de la fusión ciclopentanoperhidrofenantrénica compartida con colesterol y otros esteroides), más dos anillos adicionales (E y F) que forman el sistema espiro característico de las sapogeninas esteroidales tipo espirostano. Los grupos funcionales clave son: un grupo hidroxilo (-OH) en la posición C3 del anillo A, sitio donde se une la cadena de azúcares en las saponinas intactas y también el sitio de reactividad química con el reactivo de Baccou; un doble enlace entre C5 y C6 (denominado Δ5) en la fusión de los anillos A y B; y el centro espiro en C22, donde los anillos E y F se conectan compartiendo ese único átomo de carbono. La estereoquímica específica que caracteriza a la diosgenina, distinguiéndola de otras sapogeninas relacionadas, es la configuración (22R, 25R) en los dos centros estereogénicos de la porción espiro-cetal —esta configuración específica es la que distingue a la diosgenina de su epímero yamogenina, que tiene configuración 22S en el mismo centro, manteniendo 25R.",
+    "hint": "Divide la respuesta en tres partes: número y organización de anillos, grupos funcionales en posiciones específicas (C3, C5-C6, C22), y la configuración estereoquímica exacta que la distingue de moléculas relacionadas.",
+    "conexion_protocolo": "Cada uno de estos elementos estructurales tiene relevancia directa en el protocolo: el C3-OH es el sitio de reacción con Baccou, el Δ5 contribuye a la reactividad, y el sistema espiro E-F define la clasificación 'espirostano' de esta familia de compuestos.",
+    "dato_extra": "El nombre científico completo de la diosgenina, (25R)-spirost-5-en-3β-ol, codifica en su propia nomenclatura toda esta información estructural: 'spirost' indica el esqueleto espirostano, '5-en' el doble enlace en posición 5, '3β-ol' el grupo hidroxilo en C3 con orientación beta, y '(25R)' la configuración estereoquímica específica en C25.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_001",
+      "dio_qo_002"
+    ],
+    "desbloquea": [
+      "dio_qo_010",
+      "dio_qo_011"
+    ]
+  },
+  {
+    "id": "dio_qo_010",
+    "deck": "organica",
+    "nivel": 2,
+    "tipo": "opcion_multiple",
+    "area": "estereoisomeros",
+    "pregunta": "La yamogenina es un estereoisómero de la diosgenina, con exactamente la misma fórmula molecular y la misma conectividad de átomos, pero difiere en la configuración espacial de un centro estereogénico específico. ¿Cuál es esa diferencia exacta?",
+    "opciones": {
+      "A": "La yamogenina tiene configuración 22S en vez de 22R (manteniendo 25R en ambas), una inversión espacial en un solo centro estereogénico del sistema espiro",
+      "B": "La yamogenina tiene un anillo adicional que la diosgenina no tiene, haciendo su fórmula molecular distinta",
+      "C": "La yamogenina tiene el grupo -OH en la posición C6 en vez de C3, un cambio de posición en el anillo A",
+      "D": "La yamogenina no tiene el doble enlace Δ5 que sí tiene la diosgenina, siendo por lo demás idéntica en estereoquímica"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "La diferencia exacta entre diosgenina y yamogenina (A) es la configuración en C22: diosgenina es (22R,25R) mientras yamogenina es (22S,25R) — una inversión estereoquímica en un solo centro del sistema espiro-cetal, manteniendo idéntica la fórmula molecular y la conectividad completa de átomos. B es falso: ambas tienen exactamente la misma fórmula molecular C₂₇H₄₂O₃ y el mismo número de anillos. C es falso: la posición del grupo -OH es la misma (C3) en ambas moléculas. D es falso: ambas conservan el mismo doble enlace Δ5; la diferencia está específicamente en C22, no en la insaturación del núcleo A-B.",
+    "hint": "Recuerda que son epímeros —difieren en UN SOLO centro estereogénico específico, no en la fórmula molecular, ni en la posición de otros grupos funcionales.",
+    "conexion_protocolo": "Esta diferencia estereoquímica sutil significa que el ensayo colorimétrico Baccou, sin capacidad de resolución estereoquímica, no puede distinguir entre diosgenina y yamogenina si ambas están presentes en el extracto — ambas contribuirían de forma similar a la señal.",
+    "dato_extra": "Aunque diosgenina y yamogenina son estereoisómeros con propiedades fisicoquímicas generales muy similares (solubilidad, reactividad química básica), tienen distinta importancia farmacéutica histórica: la diosgenina fue el precursor preferido para la hemisíntesis industrial de esteroides por razones de accesibilidad y rendimiento en las rutas sintéticas desarrolladas.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_003",
+      "dio_qo_009"
+    ],
+    "desbloquea": [
+      "dio_qo_028"
+    ]
+  },
+  {
+    "id": "dio_qo_011",
+    "deck": "organica",
+    "nivel": 2,
+    "tipo": "abierta",
+    "area": "reactividad_c3",
+    "pregunta": "Explica por qué el grupo -OH en C3 de la diosgenina es simultáneamente el sitio de unión con los azúcares en las saponinas intactas Y el sitio donde ocurre la reacción química con el reactivo de Baccou —¿es una coincidencia, o hay una razón química que conecta ambos roles?",
+    "respuesta_modelo": "No es una coincidencia — ambos roles están conectados por la misma propiedad química fundamental del grupo -OH en C3: su capacidad de actuar como nucleófilo (para formar el enlace glucosídico con el azúcar, donde el oxígeno del -OH ataca el carbono anomérico del azúcar) y, en condiciones ácidas distintas, su capacidad de ser protonado y posteriormente eliminado como agua (deshidratación), generando un carbocatión alílico estabilizado por la proximidad del doble enlace Δ5 adyacente. Es precisamente esta segunda capacidad —la facilidad con la que el C3-OH puede protonarse y perder agua bajo catálisis ácida fuerte, formando un carbocatión relativamente estable gracias a la conjugación con el Δ5 cercano— la que inicia la secuencia de reacciones que culmina en la condensación con el p-anisaldehído para formar el cromóforo coloreado del ensayo Baccou. Si el grupo -OH estuviera en una posición distinta del esqueleto esteroidal, sin la proximidad favorable al doble enlace Δ5 que estabiliza el carbocatión intermedio, la reacción de Baccou probablemente no ocurriría con la misma eficiencia, o requeriría condiciones mucho más forzadas. En resumen: la misma posición estructural (C3, adyacente al Δ5) que hace al -OH un buen sitio de unión glucosídica en la biosíntesis natural de la planta, es también lo que lo hace un buen sitio de deshidratación catalizada por ácido en el laboratorio — ambas propiedades derivan de la misma característica estructural subyacente.",
+    "hint": "Piensa en qué propiedad química del -OH en C3 —su capacidad de reaccionar de dos formas distintas según las condiciones— conecta ambos roles aparentemente separados.",
+    "conexion_protocolo": "Esta conexión mecanística explica por qué la hidrólisis del protocolo (que libera el C3-OH de su azúcar) y la posterior derivatización con Baccou (que aprovecha ese mismo C3-OH ahora libre) forman una secuencia lógica y no arbitraria de pasos.",
+    "dato_extra": "La estabilización de carbocationes por proximidad a dobles enlaces (formando sistemas alílicos conjugados) es uno de los principios más recurrentes en mecanismos de química orgánica, explicando la reactividad diferencial de muchas posiciones aparentemente similares en moléculas complejas.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_009"
+    ],
+    "desbloquea": [
+      "dio_qo_015",
+      "dio_qo_017"
+    ]
+  },
+  {
+    "id": "dio_qo_012",
+    "deck": "organica",
+    "nivel": 2,
+    "tipo": "abierta",
+    "area": "mecanismo_hidrolisis",
+    "pregunta": "Describe paso a paso el mecanismo por el cual el H₂SO₄ rompe el enlace glucosídico de una saponina durante la hidrólisis ácida del protocolo, nombrando el tipo de intermediario que se forma.",
+    "respuesta_modelo": "El mecanismo procede en varios pasos coordinados: primero, un protón (H+) del H₂SO₄ ataca y protona el oxígeno del enlace glucosídico (el oxígeno que conecta el carbono anomérico del azúcar con la aglicona diosgenina), haciendo a ese oxígeno un mejor grupo saliente al neutralizar parcialmente su capacidad de retener el enlace. Segundo, el enlace C-O entre el carbono anomérico del azúcar y ese oxígeno protonado se rompe heterolíticamente, generando dos fragmentos: la aglicona diosgenina, que queda con su grupo -OH libre en C3, y un catión oxocarbenio en el azúcar —un intermediario altamente reactivo y estabilizado por resonancia con el oxígeno del anillo piranósico del propio azúcar. Tercero, este oxocarbenio del azúcar es capturado rápidamente por una molécula de agua del medio de reacción (el sistema tiene agua como parte de la mezcla iPrOH/H₂O), regenerando el azúcar libre en su forma hidroxilada normal. El resultado neto de esta secuencia es la ruptura completa del enlace glucosídico, liberando diosgenina (o la aglicona correspondiente) como producto separado del azúcar liberado — este es esencialmente el mismo mecanismo general (tipo SN1, vía oxocarbenio) que opera en la hidrólisis ácida de prácticamente cualquier glucósido, desde la sacarosa hasta el almidón.",
+    "hint": "Divide el mecanismo en tres pasos: protonación del oxígeno del enlace, ruptura heterolítica generando el oxocarbenio, y captura de ese oxocarbenio por agua — es un mecanismo tipo SN1.",
+    "conexion_protocolo": "Este es exactamente el mecanismo molecular que ocurre durante las 4 horas de reflujo del protocolo, liberando la diosgenina de sus cadenas de azúcares acompañantes.",
+    "dato_extra": "El mismo mecanismo de oxocarbenio explica por qué el azúcar de mesa (sacarosa) se hidroliza fácilmente en medio ácido caliente (el proceso llamado 'inversión' del azúcar), un fenómeno familiar en la cocina que comparte la misma química fundamental que la liberación de diosgenina en el laboratorio.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_004",
+      "dio_qo_006"
+    ],
+    "desbloquea": [
+      "dio_qo_023"
+    ]
+  },
+  {
+    "id": "dio_qo_013",
+    "deck": "organica",
+    "nivel": 2,
+    "tipo": "opcion_multiple",
+    "area": "extraccion_selectiva",
+    "pregunta": "El DCM (diclorometano), un solvente de polaridad intermedia-baja, extrae eficientemente la diosgenina liberada tras la hidrólisis, pero NO extrae eficientemente las saponinas intactas (con sus cadenas de azúcar aún unidas) si accidentalmente estuvieran presentes en la mezcla. ¿Por qué esta diferencia de comportamiento?",
+    "opciones": {
+      "A": "El DCM reacciona químicamente con los azúcares de las saponinas intactas, destruyéndolos antes de poder extraerlos",
+      "B": "Las saponinas intactas son moléculas demasiado grandes físicamente para atravesar la interfase, sin importar su polaridad",
+      "C": "No hay ninguna diferencia real de comportamiento; ambas se extraen con la misma eficiencia en cualquier condición",
+      "D": "Los azúcares de la cadena glicosídica son grupos hidrofílicos que dominan la polaridad global, haciendo la saponina menos compatible con el DCM"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "La razón fundamental (D) es de polaridad global: los múltiples -OH de la cadena de azúcares dominan la polaridad total de la saponina intacta, haciéndola más soluble en agua que en DCM. Al remover los azúcares por hidrólisis, la diosgenina resultante tiene polaridad compatible con DCM. A es una fantasía sin base real. B confunde tamaño molecular con polaridad. C ignora la diferencia de comportamiento bien documentada.",
+    "hint": "Piensa en qué parte de la molécula 'domina' la polaridad general cuando tienes una aglicona relativamente apolar unida a múltiples azúcares muy polares — la extracción exitosa con DCM depende de remover esa parte polar primero.",
+    "conexion_protocolo": "Esta es la razón fisicoquímica exacta por la que el protocolo requiere hidrólisis ácida ANTES de la extracción con DCM — intentar extraer directamente las saponinas intactas con DCM daría rendimientos muy bajos.",
+    "dato_extra": "Este mismo principio de 'la parte polar domina el comportamiento de solubilidad global' es la razón por la que muchos fármacos con estructura similar (núcleo lipofílico con grupos polares añadidos) requieren modificaciones químicas específicas para mejorar su absorción oral, dependiendo de qué tan dominante sea la parte polar en su estructura completa.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_005"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_014",
+    "deck": "organica",
+    "nivel": 2,
+    "tipo": "opcion_multiple",
+    "area": "interferentes",
+    "pregunta": "Durante la hidrólisis ácida, los azúcares liberados de las saponinas (pentosas y hexosas libres) pueden sufrir una reacción de deshidratación múltiple, perdiendo varias moléculas de agua y ciclándose en un anillo aromático de cinco miembros con oxígeno. Este producto de deshidratación de azúcares se llama:",
+    "opciones": {
+      "A": "Ácido láctico: se forma por fermentación bacteriana, sin relación con deshidratación ácida de azúcares",
+      "B": "Glicerol: producto de hidrólisis de triglicéridos (grasas), no de azúcares en este contexto",
+      "C": "Furfural: se forma por deshidratación múltiple de pentosas y hexosas bajo catálisis ácida y calor",
+      "D": "Formaldehído: molécula de un solo carbono, sin relación estructural con este mecanismo de deshidratación"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "El furfural (C) se forma por deshidratación múltiple de pentosas y hexosas liberadas durante la hidrólisis, ciclándose en un anillo furánico con absorción residual a 430nm. El ácido láctico (A) se forma por fermentación bacteriana, sin relación aquí. El glicerol (B) proviene de hidrólisis de grasas, no de azúcares. El formaldehído (D) no tiene relación estructural con este mecanismo.",
+    "hint": "Es el compuesto responsable de un olor característico 'a almendra tostada' en jarabes sobrecalentados — un producto de deshidratación de azúcares bajo ácido y calor.",
+    "conexion_protocolo": "Este es exactamente el interferente que el protocolo elimina mediante el lavado con agua (2×10mL) tras la extracción con DCM, antes de continuar con la derivatización.",
+    "dato_extra": "El furfural industrial se produce a gran escala precisamente mediante este mismo mecanismo de deshidratación ácida de azúcares, típicamente a partir de residuos agrícolas ricos en pentosas como el olote de maíz o la cáscara de arroz.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_007",
+      "dio_qo_012"
+    ],
+    "desbloquea": [
+      "dio_qo_025"
+    ]
+  },
+  {
+    "id": "dio_qo_015",
+    "deck": "organica",
+    "nivel": 2,
+    "tipo": "abierta",
+    "area": "mecanismo_baccou",
+    "pregunta": "Describe el mecanismo completo, paso a paso, de cómo se forma el cromóforo coloreado del ensayo Baccou, desde la diosgenina libre hasta el producto final que absorbe a 430nm.",
+    "respuesta_modelo": "El mecanismo comienza con la protonación del grupo -OH en C3 de la diosgenina por el H₂SO₄ concentrado presente en el reactivo, convirtiéndolo en un mejor grupo saliente. Este grupo protonado se pierde como agua (deshidratación), generando un carbocatión en C3 que está estabilizado por resonancia alílica gracias a la proximidad del doble enlace Δ5 preexistente en la molécula —formando efectivamente un sistema catiónico conjugado y relativamente estable a lo largo de varios carbonos del anillo A-B. Este carbocatión estabilizado actúa entonces como un electrófilo, siendo atacado por el anillo aromático rico en electrones del p-anisaldehído (activado hacia sustitución electrofílica por el grupo metoxi donador de electrones en su estructura), en un mecanismo de tipo Friedel-Crafts o análogo de condensación electrofílica aromática. El producto de esta condensación es una nueva molécula conjugada, uniendo el sistema de anillos esteroidal (ahora con una insaturación adicional producto de la deshidratación) con el anillo aromático del anisaldehído a través de un nuevo enlace carbono-carbono. Esta extensa conjugación electrónica resultante —combinando el sistema polieno del núcleo esteroidal deshidratado con el anillo aromático del anisaldehído— es lo que le da al producto final su capacidad de absorber fuertemente en la región visible del espectro, específicamente con un máximo cerca de los 430nm que el protocolo aprovecha para la cuantificación relativa.",
+    "hint": "Divide el mecanismo en tres etapas: protonación y deshidratación del C3-OH (formando un carbocatión estabilizado por el Δ5 cercano), luego condensación electrofílica con el anillo aromático del p-anisaldehído, y finalmente explica por qué el producto conjugado resultante absorbe luz visible.",
+    "conexion_protocolo": "Este es el mecanismo completo detrás de la reacción central del ensayo Baccou, la base química de todo el índice colorimétrico del protocolo.",
+    "dato_extra": "El mecanismo exacto de esta reacción específica de anisaldehído-ácido sulfúrico con esteroides no está completamente elucidado en la literatura general disponible —el mecanismo aquí descrito representa el consenso mecanístico más plausible basado en principios de química orgánica bien establecidos, pero vale la pena reconocer esta incertidumbre residual en la literatura si se cita en trabajos formales del semillero.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_008",
+      "dio_qo_011"
+    ],
+    "desbloquea": [
+      "dio_qo_024",
+      "dio_qo_052"
+    ]
+  },
+  {
+    "id": "dio_qo_016",
+    "deck": "organica",
+    "nivel": 2,
+    "tipo": "opcion_multiple",
+    "area": "ruta_biosintetica",
+    "pregunta": "En la ruta biosintética que lleva del escualeno hacia los esteroides, el intermediario 2,3-oxidoescualeno se cicla enzimáticamente en un mecanismo tipo carbocatión en cascada, formando cuatro anillos en una sola secuencia coordinada de reacciones. ¿Qué característica mecanística general describe mejor este proceso de ciclación?",
+    "opciones": {
+      "A": "Una sola reacción de sustitución nucleofílica que forma los cuatro anillos simultáneamente en un único paso",
+      "B": "Una cascada de ataques nucleofílicos internos, donde cada doble enlace ataca un carbocatión adyacente, generando el siguiente carbocatión sucesivamente",
+      "C": "Cuatro reacciones de condensación independientes, sin relación mecanística entre sí, ocurriendo por coincidencia",
+      "D": "Una reacción de oxidación simple sin ningún intermediario catiónico, formando los anillos por pérdida de electrones"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "La ciclación (B) procede como cascada de carbocationes: cada doble enlace ataca intramolecularmente al carbocatión adyacente, formando un anillo y generando el siguiente carbocatión, repitiéndose hasta completar la estructura tetracíclica en una secuencia coordinada. A es falso: no es un paso concertado sino una cascada secuencial. C es falso: los anillos se forman conectados mecanísticamente. D es falso: el mecanismo involucra intermediarios catiónicos explícitos.",
+    "hint": "Piensa en un mecanismo tipo 'dominó', donde cada paso genera la especie reactiva necesaria para el siguiente paso, en vez de varios eventos independientes o un solo paso simultáneo.",
+    "conexion_protocolo": "Este mecanismo de cascada catiónica es la base de la formación del núcleo esteroidal tetracíclico que, tras oxidaciones posteriores, eventualmente da lugar a la diosgenina en la ruta biosintética de Dioscorea.",
+    "dato_extra": "Esta cascada de ciclación catión-mediada es considerada uno de los mecanismos enzimáticos más elegantes y complejos conocidos en bioquímica, formando cuatro anillos con control estereoquímico preciso en una sola secuencia catalizada por una única proteína.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_017",
+    "deck": "organica",
+    "nivel": 2,
+    "tipo": "abierta",
+    "area": "mecanismo_dieno",
+    "pregunta": "Explica el mecanismo E1 (eliminación unimolecular) por el cual la diosgenina se convierte en el subproducto 25-spirosta-3,5-dieno bajo exposición prolongada a ácido fuerte, y por qué este mecanismo es cinéticamente favorecido con MÁS tiempo de exposición al ácido.",
+    "respuesta_modelo": "El mecanismo E1 procede en dos etapas claramente separadas en el tiempo: primero, protonación del grupo -OH en C3 por el H₂SO₄ del medio, seguida de la pérdida lenta y espontánea de agua para formar un carbocatión relativamente estable (estabilizado por resonancia alílica con el Δ5 adyacente, como se describió en la formación del cromóforo de Baccou) —esta primera etapa es la etapa determinante de la velocidad, y es unimolecular porque depende solo de la concentración del sustrato protonado, no de una segunda molécula atacante simultánea. Segunda etapa, una base (que puede ser simplemente el solvente, agua o iPrOH, actuando como base débil) remueve un protón de un carbono adyacente al carbocatión, formando un nuevo doble enlace y regenerando la neutralidad de carga —el resultado neto es la formación de un sistema dieno conjugado (Δ3,5), con dos dobles enlaces donde antes había un grupo -OH y un doble enlace Δ5 aislado. La razón por la que este mecanismo es cinéticamente favorecido con MÁS tiempo de exposición, en vez de ocurrir instantáneamente, es que el carbocatión intermedio, aunque relativamente estable por la conjugación alílica, sigue siendo una especie de vida media limitada dentro del ambiente de reacción —cuanto más tiempo permanece la diosgenina ya liberada en contacto con el ácido fuerte tras completarse su propia hidrólisis desde la saponina original, mayor es la probabilidad acumulada de que ocurra esta protonación-deshidratación secundaria, incluso si la probabilidad de que ocurra en cualquier instante individual es relativamente baja. Es exactamente esta dependencia acumulativa del tiempo total de exposición al ácido —no solo del tiempo necesario para completar la hidrólisis inicial de las saponinas— la que explica por qué extender la hidrólisis más allá del tiempo óptimo (documentado experimentalmente por Taylor 2000 como 2h en el sistema del protocolo) incrementa progresivamente la formación de este subproducto de degradación.",
+    "hint": "El mecanismo E1 tiene dos etapas separadas en el tiempo (formación lenta del carbocatión, luego pérdida rápida de un protón) — piensa en por qué la PRIMERA etapa, dependiente solo de tiempo de exposición acumulado, explica el patrón cinético observado experimentalmente.",
+    "conexion_protocolo": "Este mecanismo es la explicación química fundamental y completa detrás de la tensión identificada entre el tiempo de hidrólisis del protocolo (4h) y el óptimo experimental documentado por Taylor 2000 (2h) en el sistema de solvente idéntico.",
+    "dato_extra": "El mecanismo E1 es notoriamente sensible al tiempo de reacción de una forma que otros mecanismos (como SN2 o E2, que son procesos concertados de un solo paso) no lo son tanto — esta es la razón mecanística general por la que reacciones E1 requieren control cuidadoso del tiempo de exposición a condiciones ácidas para minimizar productos de sobre-reacción no deseados.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_007",
+      "dio_qo_011"
+    ],
+    "desbloquea": [
+      "dio_qo_026",
+      "dio_qo_032"
+    ]
+  },
+  {
+    "id": "dio_qo_018",
+    "deck": "organica",
+    "nivel": 2,
+    "tipo": "opcion_multiple",
+    "area": "polaridad_comparada",
+    "pregunta": "La diosgenina libre (aglicona) tiene un δ de Hildebrand estimado cercano a 21.4 MPa^0.5, mientras la dioscina (diosgenina + ramnosa + glucosa, saponina intacta) tiene un δ considerablemente más alto, posiblemente superior a 25 MPa^0.5. ¿Qué explica esta diferencia numérica tan marcada en la polaridad estimada?",
+    "opciones": {
+      "A": "La ramnosa y la glucosa añaden múltiples grupos -OH adicionales, elevando sustancialmente la polaridad global de la molécula completa",
+      "B": "La dioscina tiene mayor masa molecular, y la masa molecular por sí sola determina directamente el valor de δ de Hildebrand",
+      "C": "La unión de los azúcares introduce carga eléctrica neta negativa, y esa carga es la única causa del aumento de δ",
+      "D": "No hay ninguna razón química real para esta diferencia; ambos valores de δ deberían ser idénticos"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "La razón correcta (A) es la adición de múltiples grupos -OH por los azúcares, cada uno capaz de formar puentes de hidrógeno, elevando el δ de Hildebrand de la molécula completa. B es falso: la masa molecular por sí sola no determina δ. C es falso: ni diosgenina ni dioscina tienen carga neta significativa en condiciones neutras. D ignora la base fisicoquímica real y bien establecida.",
+    "hint": "Piensa en cuántos grupos -OH adicionales aportan los dos azúcares (ramnosa y glucosa) comparado con la aglicona sola, y qué le hace eso a la capacidad de la molécula de interactuar con solventes polares.",
+    "conexion_protocolo": "Esta diferencia de polaridad tan marcada entre la aglicona libre y la saponina intacta es exactamente la razón fisicoquímica por la que el protocolo necesita hidrólisis previa antes de poder extraer eficientemente con DCM.",
+    "dato_extra": "Este mismo principio —cada grupo hidroxilo adicional incrementa notablemente la polaridad global de una molécula— es la razón por la que los azúcares simples como la glucosa son extremadamente solubles en agua pero prácticamente insolubles en solventes apolares como el hexano.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_013"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_019",
+    "deck": "organica",
+    "nivel": 2,
+    "tipo": "abierta",
+    "area": "marker_historia",
+    "pregunta": "Describe, a nivel de mecanismo químico general, en qué consistió la hemisíntesis de progesterona de Russell Marker a partir de diosgenina, y por qué fue un hito histórico tan significativo para la industria farmacéutica.",
+    "respuesta_modelo": "La hemisíntesis de Marker consistió en una serie de transformaciones químicas que degradaban selectivamente la cadena lateral espirostánica (los anillos E y F con su sistema espiro característico) de la diosgenina, removiendo esa porción de la molécula para dejar expuesto un grupo cetónico en la posición correspondiente del anillo D, generando así el esqueleto de pregnano (C21) característico de las hormonas esteroidales como la progesterona, a partir del esqueleto original C27 de la diosgenina. El proceso involucraba oxidaciones controladas y rupturas selectivas de enlaces C-C en la porción espiro, una secuencia de reacciones que Marker desarrolló y refinó específicamente para este propósito en los años 1940. La importancia histórica de este logro fue doble: primero, demostró que era posible producir hormonas esteroidales complejas —previamente aisladas solo en cantidades minúsculas de fuentes animales, con costos prohibitivos para uso farmacéutico a gran escala— a partir de una fuente vegetal abundante y relativamente barata, transformando radicalmente la economía de producción de anticonceptivos hormonales y otros fármacos esteroidales. Segundo, específicamente el hecho de que Marker identificara Dioscorea mexicana como fuente rica de diosgenina, y lograra procesar varios kilogramos de progesterona con equipo relativamente rudimentario en un contexto improvisado, catalizó el establecimiento de toda una industria farmacéutica mexicana basada en el procesamiento de ñame silvestre, sentando las bases técnicas y económicas para el desarrollo posterior de la píldora anticonceptiva oral y otros fármacos esteroidales sintéticos derivados de esta misma ruta de partida.",
+    "hint": "Piensa en la hemisíntesis como 'recortar' la cadena lateral compleja de la diosgenina para dejar expuesto un grupo funcional más simple, generando un esqueleto más pequeño (pregnano) útil como punto de partida para hormonas esteroidales.",
+    "conexion_protocolo": "Este es el mismo compuesto —diosgenina— que el semillero busca detectar y caracterizar en Dioscorea colombiana, con esta misma potencial aplicación farmacéutica histórica como parte del contexto de valor del proyecto.",
+    "dato_extra": "La ruta de Marker fue tan influyente que se conoce en la literatura histórica de química farmacéutica como la 'degradación de Marker', y su identificación de Dioscorea mexicana como fuente de diosgenina se hizo mediante observación de campo, no mediante análisis químico sofisticado previo, en un ejemplo notable de descubrimiento científico impulsado por curiosidad naturalista práctica.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_009"
+    ],
+    "desbloquea": [
+      "dio_qo_028",
+      "dio_qo_046"
+    ]
+  },
+  {
+    "id": "dio_qo_020",
+    "deck": "organica",
+    "nivel": 2,
+    "tipo": "opcion_multiple",
+    "area": "sobreestimacion_etoac",
+    "pregunta": "Le Bot et al. 2022 documentan que el uso de acetato de etilo (EtOAc) como solvente en el reactivo de Baccou clásico puede causar sobreestimación de hasta 30% en matrices complejas, comparado con usar etanol en su lugar. ¿Cuál es la explicación química más plausible de esta sobreestimación diferencial entre solventes?",
+    "opciones": {
+      "A": "El EtOAc reacciona químicamente de forma directa con el p-anisaldehído, generando un cromóforo independiente de cualquier esteroide",
+      "B": "El EtOAc, con polaridad similar a la diosgenina, co-extrae más fitoesteroles de la matriz, los cuales también reaccionan parcialmente con Baccou",
+      "C": "El etanol es intrínsecamente incapaz de disolver ningún compuesto esteroidal, por lo que la diferencia se debe a eso",
+      "D": "No hay ninguna diferencia química real; la diferencia reportada se debe a un error de calibración del espectrofotómetro"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "La explicación más plausible (B) conecta con la polaridad relativa: el EtOAc mantiene más eficientemente en solución fitoesteroles co-extraídos, que reaccionan parcialmente con Baccou sumando señal no específica. A es una fantasía sin base real. C es falso: el etanol sí disuelve razonablemente bien esteroides, solo con selectividad distinta. D descarta sin justificación un hallazgo bien documentado.",
+    "hint": "Piensa en la polaridad relativa de EtOAc vs etanol, y en cómo esa diferencia de polaridad podría afectar diferencialmente qué otros compuestos de la matriz (además de diosgenina) permanecen disueltos y disponibles para reaccionar con el Baccou.",
+    "conexion_protocolo": "Este hallazgo sugiere que el semillero podría considerar, en fases futuras, evaluar si sustituir EtOAc por etanol en la reconstitución previa a la derivatización reduce la sobreestimación por interferentes, aunque esto requeriría validación adicional específica para el sistema del protocolo.",
+    "dato_extra": "Este mismo principio de 'el solvente de reconstitución afecta qué interferentes permanecen disponibles para reaccionar' es relevante en muchos ensayos colorimétricos de matrices complejas, no exclusivo de este caso específico de saponinas.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_005"
+    ],
+    "desbloquea": [
+      "dio_qo_035"
+    ]
+  },
+  {
+    "id": "dio_qo_021",
+    "deck": "organica",
+    "nivel": 3,
+    "tipo": "calculo",
+    "area": "peso_molecular",
+    "pregunta": "La dioscina se compone de diosgenina (C₂₇H₄₂O₃, PM=414.6 g/mol) unida a una cadena de ramnosa (C₆H₁₂O₅, PM=164.2 g/mol) y glucosa (C₆H₁₂O₆, PM=180.2 g/mol) mediante enlaces glucosídicos, cada uno con pérdida de una molécula de agua (PM=18.0) en la formación del enlace. Calcula el PM de la dioscina.",
+    "respuesta_modelo": "N/A",
+    "solucion_detallada": "1) Suma de los tres componentes antes de la condensación: 414.6 (diosgenina) + 164.2 (ramnosa) + 180.2 (glucosa) = 759.0 g/mol. 2) Cada enlace glucosídico formado libera una molécula de agua: hay dos enlaces glucosídicos (diosgenina-ramnosa y ramnosa-glucosa, en cadena), así que se pierden 2 moléculas de agua: 2 × 18.0 = 36.0 g/mol. 3) PM dioscina = 759.0 - 36.0 = 723.0 g/mol. Nota: el valor comúnmente citado en literatura para dioscina es cercano a 869 g/mol, sugiriendo que la estructura real de la dioscina involucra una cadena de azúcares algo más compleja que la simplificación de dos azúcares en línea recta usada en este ejercicio —la dioscina real tiene una estructura ramificada con glucosa adicional, ilustrando que los cálculos estequiométricos simples son aproximaciones útiles para entender el principio, pero requieren verificación contra la estructura exacta reportada en literatura para valores precisos.",
+    "hint": "Recuerda restar una molécula de agua por cada enlace glucosídico formado, no solo sumar los pesos moleculares de los componentes por separado.",
+    "conexion_protocolo": "Este tipo de cálculo estequiométrico es la base para estimar cuánta diosgenina (en masa) corresponde a una cantidad dada de saponina intacta medida por otros métodos.",
+    "dato_extra": "Este ejercicio ilustra un principio importante en verificación de datos: cuando un cálculo simplificado da un resultado notablemente distinto al valor reportado en la literatura, es una señal de que la estructura real es más compleja de lo asumido, no necesariamente que el cálculo esté mal ejecutado — vale la pena verificar la estructura exacta antes de confiar en el número simplificado.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_022",
+    "deck": "organica",
+    "nivel": 3,
+    "tipo": "calculo",
+    "area": "grado_insaturacion",
+    "pregunta": "Calcula el grado de insaturación (índice de deficiencia de hidrógeno) de la diosgenina (C₂₇H₄₂O₃), y explica a qué elementos estructurales específicos de la molécula corresponde ese número.",
+    "respuesta_modelo": "N/A",
+    "solucion_detallada": "1) Fórmula del grado de insaturación (GI) para una molécula CₙHₘOₚ (el oxígeno no afecta el cálculo): GI = (2n+2-m)/2. 2) Sustituyendo: GI = (2×27+2-42)/2 = (54+2-42)/2 = 14/2 = 7. 3) Interpretación estructural: la diosgenina tiene 7 grados de insaturación totales, que se distribuyen así: 6 anillos (cada anillo cuenta como un grado de insaturación, ya que cierra la cadena y requiere un enlace adicional), correspondientes a los seis anillos fusionados A-B-C-D-E-F del esqueleto espirostano; más 1 doble enlace (el Δ5 entre C5 y C6). Total: 6 (anillos) + 1 (doble enlace) = 7, coincidiendo exactamente con el cálculo algebraico. Esto confirma que no hay insaturaciones adicionales ocultas (como anillos aromáticos o dobles enlaces adicionales) que el cálculo simple de fórmula molecular no capturaría de otra forma.",
+    "hint": "Aplica la fórmula GI=(2n+2-m)/2 usando solo carbonos e hidrógenos (el oxígeno no participa en la fórmula), y luego verifica que la suma de anillos más dobles enlaces coincida con el resultado numérico.",
+    "conexion_protocolo": "Verificar el grado de insaturación es una forma rápida de confirmar que la estructura propuesta de una molécula (6 anillos + 1 doble enlace) es consistente con su fórmula molecular reportada.",
+    "dato_extra": "El grado de insaturación es una herramienta de verificación estructural muy usada en elucidación de estructuras nuevas por RMN o espectrometría de masas — antes de proponer una estructura completa, calcular el GI desde la fórmula molecular da un primer chequeo rápido de plausibilidad.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_009"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_023",
+    "deck": "organica",
+    "nivel": 3,
+    "tipo": "abierta",
+    "area": "prediccion_estructural",
+    "pregunta": "Predice cómo cambiaría la solubilidad acuosa y el comportamiento de extracción de la dioscina si, hipotéticamente, se reemplazara la ramnosa de su cadena de azúcares por una glucosa adicional (dando una cadena de dos glucosas en vez de ramnosa+glucosa).",
+    "respuesta_modelo": "La ramnosa (6-desoxi-manosa) tiene un grupo -OH menos que la glucosa, ya que carece de uno de los hidroxilos característicos de las hexosas estándar (siendo una 'desoxi-azúcar'), lo cual la hace ligeramente menos polar que la glucosa en comparación directa. Si se reemplazara la ramnosa por una glucosa adicional en la cadena de la dioscina, la molécula resultante tendría un grupo -OH adicional respecto a la estructura original, incrementando ligeramente su polaridad global y, por tanto, aumentando marginalmente su solubilidad en agua respecto a la dioscina real. En términos de comportamiento de extracción, esto significaría que esta molécula hipotética con dos glucosas sería, en teoría, aún más difícil de extraer eficientemente con un solvente apolar como el DCM sin hidrólisis previa, comparado con la dioscina real —el mismo principio general que ya explica por qué la hidrólisis es necesaria para toda la familia de saponinas, simplemente acentuado ligeramente por la diferencia estructural hipotética propuesta. Este ejercicio de sustitución mental es útil pedagógicamente porque ilustra que pequeños cambios estructurales en la cadena de azúcares (no solo su número total, sino también su identidad química específica, como ramnosa vs. glucosa) tienen efectos predecibles y cuantificables sobre las propiedades fisicoquímicas globales de la molécula completa, un principio de estructura-propiedad aplicable ampliamente en química orgánica más allá de este caso específico.",
+    "hint": "Recuerda que la ramnosa es una 'desoxi-azúcar' con un -OH menos que la glucosa — piensa en qué le pasaría a la polaridad global si sustituyeras ese azúcar 'menos polar' por uno con un grupo -OH adicional.",
+    "conexion_protocolo": "Este tipo de razonamiento predictivo sobre estructura-propiedad es transferible a entender por qué distintas saponinas del extracto real del semillero (dioscina, gracillin, con distintos azúcares) podrían comportarse ligeramente diferente durante la extracción, aunque todas requieran hidrólisis previa.",
+    "dato_extra": "Las desoxi-azúcares como la ramnosa son sorprendentemente comunes en productos naturales glicosilados de origen vegetal, incluyendo muchos glucósidos cardiacos y saponinas — su menor polaridad relativa comparada con hexosas estándar puede influir en propiedades como permeabilidad de membrana celular en la planta viva.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_018"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_024",
+    "deck": "organica",
+    "nivel": 3,
+    "tipo": "abierta",
+    "area": "furfural_interferencia",
+    "pregunta": "Los furfurales tienen un pico de absorción máxima cerca de 277nm, pero también absorben levemente en la región de 430nm donde se lee el cromóforo de Baccou. Explica, desde la estructura del furfural, por qué tiene absorción residual tan lejos de su máximo principal.",
+    "respuesta_modelo": "El furfural tiene un sistema de electrones π conjugado, consistente en el anillo furánico aromático unido a un grupo aldehído (-CHO) en posición conjugada con el anillo. La transición electrónica principal responsable del máximo de absorción a 277nm corresponde a una transición π→π* del sistema conjugado completo del anillo con el grupo carbonilo. Sin embargo, las bandas de absorción en espectroscopía UV-Vis no son líneas infinitamente estrechas sino que tienen una anchura finita, con 'colas' de absorción que se extienden considerablemente hacia longitudes de onda mayores que el máximo principal, debido a la superposición de múltiples niveles vibracionales asociados a cada transición electrónica —este ensanchamiento vibracional es un fenómeno espectroscópico general, no específico del furfural. Es esta cola de absorción, extendiéndose desde el máximo a 277nm hacia longitudes de onda mayores, la que produce una contribución residual pero real y medible incluso a 430nm, mucho más allá del máximo de absorción principal. Aunque esta contribución residual por molécula individual de furfural es pequeña comparada con la absorción específica del cromóforo de Baccou en su propio máximo, si la concentración de furfural en el extracto sin lavar adecuadamente es suficientemente alta (dado que se genera a partir de TODOS los azúcares liberados de las saponinas hidrolizadas, en cantidad potencialmente considerable), la contribución acumulada podría no ser completamente despreciable, justificando la importancia del paso de lavado con agua del protocolo para eliminarlo antes de la derivatización.",
+    "hint": "Piensa en que las bandas de absorción UV-Vis tienen anchura finita con 'colas' que se extienden más allá del máximo principal — el furfural sigue absorbiendo, aunque débilmente, en longitudes de onda alejadas de su pico principal.",
+    "conexion_protocolo": "Esta es la justificación espectroscópica detallada de por qué el lavado con agua tras la extracción con DCM es un paso necesario, no opcional, del protocolo — incluso una contribución 'leve' por molécula puede acumularse si la concentración total de furfural es alta.",
+    "dato_extra": "El fenómeno de 'colas de absorción' extendiéndose más allá del máximo espectral principal es una fuente común de interferencia sutil en espectrofotometría cuantitativa, frecuentemente subestimada por quienes solo consideran el máximo de absorción reportado en tablas de referencia sin considerar la forma completa de la banda.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_014"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_025",
+    "deck": "organica",
+    "nivel": 3,
+    "tipo": "opcion_multiple",
+    "area": "mecanismo_dieno_reactividad",
+    "pregunta": "El 25-spirosta-3,5-dieno, con dos dobles enlaces conjugados (Δ3,5) en vez del único Δ5 de la diosgenina, ¿reacciona de la misma forma que la diosgenina con el reactivo de Baccou (misma intensidad de color), o de forma distinta?",
+    "opciones": {
+      "A": "Reacciona de forma idéntica en todos los aspectos, porque ambas moléculas tienen el mismo número de átomos de carbono en su esqueleto",
+      "B": "El dieno reacciona mucho MÁS intensamente que la diosgenina, porque dos dobles enlaces siempre producen proporcionalmente más color",
+      "C": "Reacciona de forma distinta, porque el dieno ya no tiene el grupo -OH libre en C3, eliminando el sitio necesario para el mecanismo con Baccou",
+      "D": "Ninguna de las dos moléculas reacciona con el reactivo de Baccou bajo ninguna circunstancia real"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "El dieno reacciona de forma distinta (C) porque, al formarse por deshidratación del C3-OH, ya no posee ese grupo hidroxilo necesario para iniciar el mecanismo de protonación-deshidratación-condensación con Baccou. A ignora esta diferencia crítica de grupos funcionales disponibles. B es una generalización falsa sobre dobles enlaces y color. D contradice el mecanismo bien establecido de Baccou con diosgenina.",
+    "hint": "Piensa en qué grupo funcional específico necesita la diosgenina para INICIAR su reacción con Baccou, y si ese mismo grupo sigue disponible en el dieno que ya perdió agua para formarse.",
+    "conexion_protocolo": "Esta diferencia de reactividad explica por qué la formación del dieno como subproducto de degradación durante hidrólisis excesiva representa una PÉRDIDA real de señal detectable en el IC, no solo una molécula 'equivalente' que simplemente cambió de forma.",
+    "dato_extra": "Este principio —que perder un grupo funcional específico necesario para una reacción elimina la reactividad de esa vía específica, sin importar cuántos otros cambios estructurales acompañen a esa pérdida— es fundamental para entender por qué ciertas transformaciones químicas 'apagan' selectivamente reactividades específicas mientras dejan otras intactas.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_017"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_026",
+    "deck": "organica",
+    "nivel": 3,
+    "tipo": "abierta",
+    "area": "acidos_lewis_bronsted",
+    "pregunta": "Compara mecanísticamente el uso de un ácido de Lewis (como BF₃·Et₂O) frente al H₂SO₄ (ácido de Brønsted) para catalizar la ruptura del enlace glucosídico: ¿qué similitudes y qué diferencias mecanísticas fundamentales existirían?",
+    "respuesta_modelo": "La similitud mecanística fundamental es que ambos tipos de catalizadores ácidos, aunque por vías distintas, terminan activando el mismo oxígeno del enlace glucosídico hacia la ruptura heterolítica, generando el mismo tipo de intermediario oxocarbenio en el azúcar y liberando la aglicona diosgenina de forma equivalente en el resultado final. La diferencia mecanística central está en CÓMO se activa ese oxígeno: el H₂SO₄, como ácido de Brønsted (donador de protones), protona directamente el oxígeno del enlace glucosídico mediante transferencia de un H+, formando un intermediario protonado antes de la ruptura del enlace C-O. El BF₃, como ácido de Lewis (aceptor de par de electrones, sin protón que donar), en cambio coordina directamente con el par de electrones no compartido del oxígeno del enlace glucosídico, formando un complejo de coordinación oxígeno-boro que debilita el enlace C-O de forma análoga pero sin involucrar transferencia de protón alguna —el boro trivalente, con un orbital vacío, acepta densidad electrónica del oxígeno, generando un efecto electrónico similar al de la protonación en términos de activar la salida del grupo saliente. Consecuencia práctica de esta diferencia: el BF₃ podría en principio operar en condiciones más anhidras y con menor riesgo de reacciones secundarias asociadas específicamente a la alta concentración de protones libres (como la deshidratación del C3-OH de la diosgenina ya liberada, que sí requiere protonación directa de ese grupo específico) —sugiriendo que, en teoría, un catalizador tipo ácido de Lewis podría potencialmente reducir la formación del subproducto de dieno comparado con H₂SO₄, aunque esto requeriría verificación experimental específica, ya que el BF₃ trae sus propias consideraciones prácticas de manejo (sensibilidad a humedad, toxicidad, costo) que lo hacen menos práctico que el H₂SO₄ para un protocolo de laboratorio de pregrado estándar.",
+    "hint": "Piensa en la diferencia fundamental entre un ácido de Brønsted (dona protones) y un ácido de Lewis (acepta pares de electrones) — ambos pueden activar el mismo oxígeno hacia la ruptura del enlace, pero por mecanismos electrónicos distintos.",
+    "conexion_protocolo": "Esta comparación mecanística abre una vía teórica interesante para reducir la formación del dieno de degradación en fases futuras del protocolo, aunque con consideraciones prácticas de manejo que requerirían evaluación cuidadosa antes de implementarse.",
+    "dato_extra": "Los ácidos de Lewis como el BF₃ son extensamente usados en síntesis orgánica industrial precisamente por su capacidad de catalizar reacciones similares a las de ácidos de Brønsted fuertes, pero con perfiles de reactividad secundaria distintos que a veces resultan en mayor selectividad hacia el producto deseado.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_012",
+      "dio_qo_017"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_027",
+    "deck": "organica",
+    "nivel": 3,
+    "tipo": "opcion_multiple",
+    "area": "hemisintesis_estereoquimica",
+    "pregunta": "Marker eligió específicamente la diosgenina (22R) como material de partida para su hemisíntesis de progesterona, en vez de yamogenina (22S), aunque ambas son abundantes en fuentes vegetales similares. ¿Cuál es la razón estereoquímica más plausible de esta preferencia?",
+    "opciones": {
+      "A": "La yamogenina es una molécula completamente distinta sin ninguna relación estructural con la progesterona, haciendo su uso imposible",
+      "B": "La diosgenina es la única de las dos que existe en la naturaleza; la yamogenina fue sintetizada artificialmente décadas después",
+      "C": "No hubo ninguna razón química real para la preferencia; fue una elección completamente arbitraria de Marker",
+      "D": "La configuración 22R de la diosgenina permite una degradación más directa y con mejor rendimiento hacia el pregnano deseado que la 22S de yamogenina"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "La razón más plausible (D) es que la configuración específica en C22 de diosgenina se presta mejor a la secuencia de degradación de Marker, dando mejores rendimientos que la yamogenina, aunque ambas comparten el esqueleto general C27. A es falso: yamogenina comparte el mismo esqueleto esteroidal general. B es falso: ambas existen naturalmente, coexistiendo en las mismas fuentes vegetales. C ignora que las elecciones de Marker tenían fundamento experimental documentado.",
+    "hint": "Piensa en que ambas moléculas comparten el mismo esqueleto general (C27, espirostano) pero difieren en un solo centro estereoquímico — esa diferencia sutil puede afectar significativamente el rendimiento de una secuencia de reacciones química específica sin hacer imposible la ruta completa.",
+    "conexion_protocolo": "Esta consideración histórica es relevante si el semillero alguna vez considera evaluar el contenido relativo de diosgenina vs yamogenina en su material colombiano, dado que ambas podrían estar presentes simultáneamente y solo una tiene el historial de aplicación farmacéutica más consolidado.",
+    "dato_extra": "La diferencia de rendimiento entre estereoisómeros en una secuencia de síntesis química es un fenómeno bien documentado en química orgánica —pequeñas diferencias de configuración espacial pueden tener efectos desproporcionados en la eficiencia de rutas sintéticas complejas de múltiples pasos.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_010",
+      "dio_qo_019"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_028",
+    "deck": "organica",
+    "nivel": 3,
+    "tipo": "opcion_multiple",
+    "area": "secado_diosgenina",
+    "pregunta": "El protocolo usa Na₂SO₄ anhidro para secar la fase orgánica de DCM con diosgenina disuelta, no CaCl₂ anhidro. ¿Cuál es la razón química específica de esta elección, considerando la estructura de la diosgenina?",
+    "opciones": {
+      "A": "El Na₂SO₄ es el único desecante capaz de absorber agua de soluciones de DCM; ningún otro desecante funciona con este solvente",
+      "B": "El CaCl₂ puede formar complejos con el -OH en C3 de la diosgenina, secuestrando el compuesto junto con el agua; el Na₂SO₄ es más inerte",
+      "C": "El CaCl₂ reacciona directamente con el doble enlace Δ5 de la diosgenina, destruyendo la molécula por completo",
+      "D": "No existe ninguna diferencia química real entre ambos desecantes; la elección del protocolo es arbitraria"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "El CaCl₂ forma complejos de coordinación con alcoholes y grupos donadores de electrones —incluyendo el -OH en C3 de esteroides como diosgenina (B)— causando pérdida parcial del compuesto. El Na₂SO₄ es prácticamente inerte frente a estos grupos. A es falso: existen otros desecantes compatibles (MgSO₄). C es una fantasía sin base química real. D ignora la razón química real específica.",
+    "hint": "Piensa en si el desecante podría 'atrapar' accidentalmente parte de la diosgenina, específicamente a través de su grupo -OH en C3, junto con el agua que está removiendo.",
+    "conexion_protocolo": "Esta elección protege específicamente la recuperación cuantitativa de diosgenina —con su grupo -OH libre en C3 tras la hidrólisis— en la fase orgánica antes de la evaporación.",
+    "dato_extra": "Este mismo problema de secuestro de compuestos con grupos -OH libres por desecantes de calcio es bien conocido en purificación de productos naturales con alcoholes o esteroles libres, siendo el Na₂SO₄ o el MgSO₄ las opciones preferidas precisamente por su menor tendencia a formar complejos de coordinación con estos grupos funcionales.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_009"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_029",
+    "deck": "organica",
+    "nivel": 3,
+    "tipo": "opcion_multiple",
+    "area": "solventes_comparados",
+    "pregunta": "Desde el parámetro de solubilidad de Hildebrand, ¿cuál sería el orden esperado de eficiencia de extracción de diosgenina (δ≈21.4 MPa^0.5) entre n-hexano (δ≈14.9), DCM (δ≈20.2) y EtOAc (δ≈18.2), de MÁS a MENOS eficiente?",
+    "opciones": {
+      "A": "n-hexano > DCM > EtOAc, porque los solventes de menor δ numérico siempre son más eficientes para cualquier compuesto orgánico sin excepción",
+      "B": "DCM > EtOAc > n-hexano, siguiendo el orden de qué tan cerca está cada δ del solvente respecto al δ estimado de la diosgenina (21.4), siendo DCM el más próximo numéricamente",
+      "C": "EtOAc > n-hexano > DCM, en un orden que no sigue ninguna relación clara con la cercanía de los valores de δ entre solvente y soluto",
+      "D": "Los tres solventes serían exactamente igual de eficientes, ya que el parámetro de Hildebrand no tiene ninguna relación real con la eficiencia de extracción práctica"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Según el principio de Hildebrand, la máxima solubilidad (y por tanto la extracción más eficiente) ocurre cuando el δ del solvente está más cerca del δ del soluto. Calculando las diferencias: |21.4-20.2|=1.2 (DCM), |21.4-18.2|=3.2 (EtOAc), |21.4-14.9|=6.5 (n-hexano) — el orden de menor a mayor diferencia (y por tanto de mayor a menor eficiencia esperada) es DCM > EtOAc > n-hexano (B), exactamente coincidente con la elección real del DCM como solvente principal de extracción en el protocolo. A es falso: no existe una regla de 'menor δ siempre mejor' independiente del soluto específico. C es una ordenación sin justificación basada en el principio de Hildebrand. D ignora la relación bien establecida entre parámetro de solubilidad y eficiencia de extracción práctica.",
+    "hint": "Calcula la diferencia absoluta entre el δ de cada solvente y el δ estimado de la diosgenina (21.4) — el solvente con menor diferencia debería ser el más eficiente según el principio de Hildebrand.",
+    "conexion_protocolo": "Este cálculo confirma cuantitativamente, no solo cualitativamente, por qué el protocolo elige DCM como solvente principal de extracción sobre otras alternativas como hexano o EtOAc puro.",
+    "dato_extra": "Aunque el DCM resulta teóricamente el más eficiente por esta comparación de δ, en la práctica real el hexano o mezclas de solventes a veces se prefieren por razones de seguridad, costo o facilidad de evaporación posterior — la eficiencia de extracción pura no es el único criterio relevante en el diseño real de un protocolo de laboratorio.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_009"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_030",
+    "deck": "organica",
+    "nivel": 3,
+    "tipo": "abierta",
+    "area": "liebermann_burchard",
+    "pregunta": "Describe el mecanismo de la reacción de Liebermann-Burchard (ácido acético anhídrido + H₂SO₄) para detectar esteroides, y explica en qué se diferencia mecanísticamente de la reacción de Baccou (anisaldehído + H₂SO₄).",
+    "respuesta_modelo": "La reacción de Liebermann-Burchard comienza de forma similar a Baccou: el H₂SO₄ protona el grupo -OH en C3 del esteroide (colesterol, diosgenina, u otro esterol con esta posición funcional), iniciando una deshidratación que genera un carbocatión estabilizado por conjugación con el sistema de dobles enlaces cercano. Sin embargo, en vez de una condensación con un aldehído aromático externo como en Baccou, el anhídrido acético en Liebermann-Burchard actúa primero acetilando cualquier grupo hidroxilo libre restante, y el mecanismo subsecuente involucra una serie de reacciones de oxidación y polimerización del sistema poliénico generado por deshidrataciones sucesivas del núcleo esteroidal bajo el ácido fuerte, formando gradualmente un sistema de conjugación extendida responsable del color azul-verde característico de esta reacción, en vez del color naranja-rosado del Baccou. La diferencia mecanística clave es que Liebermann-Burchard depende primariamente de la extensión de la conjugación dentro del propio núcleo esteroidal (formando múltiples dobles enlaces conjugados por deshidrataciones sucesivas), mientras Baccou depende de la condensación con una molécula externa aromática (el anisaldehído) que aporta su propio sistema conjugado adicional al del esteroide. Esta diferencia mecanística tiene una consecuencia práctica de selectividad: Liebermann-Burchard es un reactivo más 'universal' para esteroles y triterpenos en general (cualquier molécula capaz de deshidratarse y polimerizar de esta forma daría color), mientras Baccou, al depender de la condensación específica con el anisaldehído, podría tener una selectividad ligeramente distinta hacia estructuras que favorezcan esa condensación electrofílica particular.",
+    "hint": "Ambos mecanismos comienzan con la misma protonación-deshidratación del C3-OH, pero divergen después: Liebermann-Burchard depende de polimerización interna del propio esqueleto esteroidal, mientras Baccou depende de condensación con una molécula externa (anisaldehído).",
+    "conexion_protocolo": "Esta comparación mecanística confirma por qué ambos métodos, aunque relacionados en su etapa inicial, dan colores distintos (azul-verde vs naranja-rosado) y podrían tener perfiles de selectividad ligeramente diferentes frente a distintos esteroides de la matriz.",
+    "dato_extra": "La reacción de Liebermann-Burchard es uno de los ensayos colorimétricos más antiguos de la química de esteroides, desarrollado en el siglo XIX, y sigue siendo ampliamente usado en pruebas de campo rápidas y en detección cualitativa preliminar en cromatografía en capa fina.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_015"
+    ],
+    "desbloquea": [
+      "dio_qo_055"
+    ]
+  },
+  {
+    "id": "dio_qo_031",
+    "deck": "organica",
+    "nivel": 3,
+    "tipo": "calculo",
+    "area": "cinetica_e1",
+    "pregunta": "Si asumes que la formación del dieno sigue una cinética de primer orden respecto a la diosgenina libre presente, con una constante de velocidad aproximada k=0.15 h⁻¹ a 100°C (valor ilustrativo estimado a partir de patrones cualitativos de la literatura), calcula qué fracción de diosgenina se habría convertido en dieno tras 2h y tras 4h de exposición continua al ácido en esas condiciones.",
+    "respuesta_modelo": "N/A",
+    "solucion_detallada": "1) Para una reacción de primer orden, la fracción NO convertida (remanente) sigue: fracción_remanente = e^(-kt). 2) A t=2h: fracción_remanente = e^(-0.15×2) = e^(-0.30) = 0.741, es decir, 74.1% de diosgenina remanente, o 25.9% convertida a dieno. 3) A t=4h: fracción_remanente = e^(-0.15×4) = e^(-0.60) = 0.549, es decir, 54.9% de diosgenina remanente, o 45.1% convertida a dieno. 4) Interpretación: bajo este modelo cinético ilustrativo, extender el tiempo de hidrólisis de 2h a 4h casi duplicaría la fracción de diosgenina perdida hacia el dieno de degradación (de ~26% a ~45%), una pérdida sustancial de señal potencial del compuesto de interés. Nota importante: los valores de k usados aquí son ilustrativos, no verificados experimentalmente para el sistema específico del protocolo — este ejercicio demuestra el TIPO de cálculo y su sensibilidad al tiempo, motivando precisamente el experimento piloto de verificación empírica (2h vs 4h vs 6h) propuesto en el deck de fisicoquímica, en vez de asumir cualquier valor de k sin datos reales del sistema del semillero.",
+    "hint": "Aplica la ecuación de decaimiento de primer orden e^(-kt) para calcular la fracción REMANENTE, y resta de 1 para obtener la fracción convertida a dieno en cada tiempo.",
+    "conexion_protocolo": "Este cálculo ilustrativo cuantifica de forma concreta por qué la tensión entre 4h (protocolo actual) y 2h (óptimo según Taylor 2000) podría representar una diferencia sustancial en pérdida de señal, motivando fuertemente la verificación empírica directa propuesta en otro deck.",
+    "dato_extra": "Este tipo de modelo cinético simplificado de primer orden es una aproximación razonable para muchas reacciones de degradación en química orgánica, aunque el valor real de k para la formación específica del 25-spirosta-3,5-dieno bajo las condiciones exactas del protocolo del semillero no ha sido determinado experimentalmente en esta revisión — sería un excelente proyecto de caracterización cinética propia si el semillero decide profundizar en esta pregunta.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_017"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_032",
+    "deck": "organica",
+    "nivel": 3,
+    "tipo": "abierta",
+    "area": "efecto_temperatura_concentracion",
+    "pregunta": "Explica por qué aumentar la concentración de H₂SO₄ acelera TANTO la hidrólisis del enlace glucosídico (deseada) COMO la deshidratación hacia el dieno (no deseada), en vez de acelerar selectivamente solo una de las dos reacciones.",
+    "respuesta_modelo": "Ambas reacciones —la hidrólisis del enlace glucosídico y la deshidratación del C3-OH hacia el dieno— comparten el mismo paso inicial mecanístico: la protonación de un oxígeno por parte del H+ proveniente del H₂SO₄. En la hidrólisis, se protona el oxígeno del enlace glucosídico; en la deshidratación posterior (que ocurre sobre la diosgenina YA liberada), se protona el oxígeno del grupo -OH en C3. Como ambos procesos dependen de la disponibilidad de protones libres en el medio (concentración efectiva de H+), aumentar la concentración de H₂SO₄ incrementa la velocidad de AMBAS reacciones de forma proporcional a esa mayor disponibilidad de protones, sin ninguna razón mecanística intrínseca por la que una reacción se beneficiaría desproporcionadamente más que la otra del aumento de acidez. Esto es fundamentalmente distinto de una situación donde dos reacciones tuvieran mecanismos de activación completamente diferentes (por ejemplo, una catalizada por ácido y otra por un mecanismo redox independiente de protones), donde sí sería posible acelerar selectivamente una sin afectar la otra. La consecuencia práctica es que no existe, dentro del marco de simplemente 'más o menos ácido concentrado', una forma de optimizar independientemente el rendimiento de hidrólisis y minimizar la degradación a dieno —ambas están mecanísticamente acopladas a través de la misma variable (concentración de protones), y la única palanca de control verdaderamente independiente disponible es el TIEMPO de exposición, deteniendo la reacción en el punto óptimo antes de que la degradación secundaria se acumule excesivamente, en vez de intentar manipular la concentración de ácido para separar ambos procesos.",
+    "hint": "Piensa en que ambas reacciones (hidrólisis y deshidratación) comparten el mismo primer paso mecanístico —protonación de un oxígeno por H+—, así que cualquier cambio que afecte la disponibilidad de protones afecta a ambas reacciones de forma acoplada, no independiente.",
+    "conexion_protocolo": "Esta es la razón mecanística profunda por la cual el TIEMPO, no la concentración de ácido, es la variable de control más directa disponible para el semillero al intentar optimizar el balance entre hidrólisis completa y minimización de degradación a dieno.",
+    "dato_extra": "Este tipo de acoplamiento mecanístico entre una reacción deseada y una reacción secundaria no deseada, ambas dependientes de la misma variable de control (en este caso, concentración de ácido), es un patrón recurrente en optimización de procesos químicos, donde la solución frecuentemente está en encontrar la variable de control INDEPENDIENTE correcta (aquí, el tiempo) en vez de intentar ajustar la variable acoplada.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_012",
+      "dio_qo_017"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_033",
+    "deck": "organica",
+    "nivel": 3,
+    "tipo": "opcion_multiple",
+    "area": "espectro_diosgenina",
+    "pregunta": "La diosgenina, sin derivatizar con Baccou, tiene absorción débil en el UV cercano a 194nm (asociada al doble enlace Δ5 aislado), pero NO absorbe apreciablemente a 430nm sin el reactivo. ¿Por qué es necesaria la derivatización con Baccou para poder detectarla en la región visible?",
+    "opciones": {
+      "A": "Un doble enlace aislado como el Δ5 no tiene conjugación suficiente para absorber en el visible; Baccou crea, vía condensación, un sistema mucho más conjugado",
+      "B": "La diosgenina sin derivatizar es completamente transparente a cualquier longitud de onda, incluyendo el UV, contradiciendo la absorción a 194nm",
+      "C": "El reactivo de Baccou no cambia la absorción real de la diosgenina; simplemente amplifica artificialmente cualquier señal ya presente",
+      "D": "La diosgenina absorbe naturalmente a 430nm sin necesitar ningún reactivo; el papel del Baccou es solo estabilizar esa señal existente"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "La razón correcta (A) es que un doble enlace aislado tiene conjugación limitada (absorbe solo en UV lejano, 194nm), pero la derivatización con Baccou genera un sistema mucho más conjugado que absorbe en el visible. B contradice el dato dado en la pregunta. C ignora que Baccou produce una transformación química real. D es falso: sin derivatizar, la diosgenina no absorbe apreciablemente a 430nm.",
+    "hint": "Recuerda el principio general de que sistemas con más conjugación electrónica extendida absorben luz a longitudes de onda mayores — piensa en qué le hace la derivatización de Baccou a la extensión de conjugación de la molécula original.",
+    "conexion_protocolo": "Este es el fundamento espectroscópico básico de por qué todo el ensayo Baccou existe: convertir un compuesto sin señal útil en el visible en un producto derivado con absorción fuerte y medible a 430nm.",
+    "dato_extra": "Este principio general —mayor conjugación electrónica desplaza la absorción hacia longitudes de onda mayores (efecto batocrómico)— es la base de prácticamente todos los ensayos colorimétricos de derivatización en química analítica, no exclusivo del caso específico de la diosgenina y el Baccou.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_015"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_034",
+    "deck": "organica",
+    "nivel": 4,
+    "tipo": "abierta",
+    "area": "estequiometria_lebot",
+    "pregunta": "Evalúa por qué el método Le Bot 2022 usa concentraciones mucho mayores de p-anisaldehído (2.3% v/v) y H₂SO₄ (45.5% v/v) comparado con el Baccou clásico (0.13% y 12.5% respectivamente), desde una perspectiva de estequiometría y cinética de reacción.",
+    "respuesta_modelo": "El aumento sustancial en la concentración de ambos reactivos en el método Le Bot tiene implicaciones mecanísticas y estequiométricas distintas para cada componente. Para el H₂SO₄: una concentración mucho mayor (45.5% vs 12.5%) acelera considerablemente tanto la protonación inicial del C3-OH como la subsecuente deshidratación, favoreciendo una conversión más rápida y más completa del sustrato esteroidal hacia el intermediario reactivo necesario para la condensación posterior —esto es consistente con el hecho de que Le Bot reporta un coeficiente de extinción molar UNIFORME entre familias de saponinas, sugiriendo que a esta mayor concentración de ácido, la reacción alcanza más consistentemente su rendimiento máximo teórico independientemente de diferencias estructurales sutiles entre distintos tipos de sapogeninas, en vez de depender de diferencias cinéticas de protonación entre ellas. Para el p-anisaldehído: una concentración mucho mayor (2.3% vs 0.13%, un aumento de casi 18 veces) desplaza el equilibrio de la reacción de condensación hacia la formación de producto, siguiendo el principio de Le Chatelier —con exceso considerable de uno de los reactivos de la condensación, la reacción se completa más eficientemente y de forma más reproducible entre muestras, reduciendo la variabilidad que podría surgir si la concentración de anisaldehído fuera limitante y sensible a pequeñas diferencias de cantidad de sustrato esteroidal presente en cada muestra particular. En conjunto, este diseño de 'exceso de ambos reactivos' es una estrategia clásica en química analítica para maximizar la reproducibilidad de una reacción de derivatización, sacrificando cierta economía de reactivos a cambio de mayor robustez y consistencia entre muestras y sesiones.",
+    "hint": "Piensa en dos efectos distintos del exceso de reactivo: aceleración cinética (más rápido) y desplazamiento de equilibrio hacia el producto (Le Chatelier) — ambos favorecen reproducibilidad entre muestras.",
+    "conexion_protocolo": "Esta comparación explica por qué el método Le Bot podría ser más robusto y menos sensible a variaciones sutiles entre muestras que el Baccou clásico usado en el protocolo actual del semillero, un factor a considerar si se evalúa adoptarlo en el futuro.",
+    "dato_extra": "La estrategia de usar exceso considerable de reactivos derivatizantes para maximizar reproducibilidad, en vez de cantidades estequiométricamente exactas, es un principio de diseño muy común en química analítica de derivatización, aplicable mucho más allá de este caso específico de esteroides.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_015"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_035",
+    "deck": "organica",
+    "nivel": 4,
+    "tipo": "abierta",
+    "area": "etoac_vs_dcm",
+    "pregunta": "Evalúa qué ventajas y qué problemas específicos introduciría usar EtOAc como solvente extractor principal (en vez de DCM) para la etapa de extracción líquido-líquido del protocolo, considerando tanto polaridad como propiedades prácticas de manejo.",
+    "respuesta_modelo": "Ventajas del EtOAc sobre DCM: primero, un perfil toxicológico considerablemente más favorable —el DCM está clasificado como posible cancerígeno (IARC grupo 2A), mientras el EtOAc tiene un perfil de seguridad mucho más benigno, siendo incluso un solvente aprobado para uso alimentario en ciertas aplicaciones; esto representa una ventaja real de seguridad de laboratorio para los estudiantes del semillero. Segundo, según el ranking de solubilidad de Chen 2012, el acetato de etilo mostró la MAYOR solubilidad de diosgenina entre todos los solventes probados, incluso superior a la de otros ésteres, sugiriendo que podría ser eficiente o incluso más eficiente que el DCM para la extracción específica de diosgenina. Problemas del EtOAc: primero, mayor miscibilidad parcial con agua comparado con DCM —el EtOAc es apreciablemente más soluble en agua que el DCM, lo que podría complicar la separación limpia de fases durante la extracción líquido-líquido, potencialmente requiriendo ajustes en el protocolo de pre-dilución o en la cantidad de NaCl usado para el salting-out. Segundo, mayor volatilidad e inflamabilidad —el EtOAc es considerablemente más inflamable que el DCM, requiriendo precauciones adicionales de manejo cerca de fuentes de calor, relevante dado que el protocolo involucra baños calientes en etapas cercanas. Tercero, y quizás más importante desde la perspectiva analítica ya discutida: el propio EtOAc es el solvente usado en el reactivo de Baccou, y Le Bot 2022 documenta que precisamente el EtOAc en esa etapa causa sobreestimación por co-extracción de interferentes —sustituir DCM por EtOAc en la etapa de extracción inicial podría potencialmente amplificar este mismo problema de interferencia, ya presente en la etapa de derivatización, extendiéndolo también a la etapa de extracción principal.",
+    "hint": "Organiza la evaluación en dos columnas: ventajas de seguridad/eficiencia de extracción, y problemas de separación de fases/inflamabilidad/posible amplificación del problema de interferencia ya identificado con EtOAc.",
+    "conexion_protocolo": "Esta evaluación sugiere que sustituir DCM por EtOAc completamente en el protocolo no es una mejora obviamente ventajosa sin más consideración —requeriría rediseñar cuidadosamente el paso de separación de fases y evaluar si amplifica el problema de interferencia ya conocido del EtOAc.",
+    "dato_extra": "Esta es exactamente el tipo de evaluación de trade-offs multidimensional (seguridad, eficiencia, practicidad operativa, especificidad analítica) que caracteriza las decisiones reales de diseño de protocolos experimentales, donde rara vez existe una opción 'estrictamente mejor' en todas las dimensiones simultáneamente.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_020",
+      "dio_qo_029"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_036",
+    "deck": "organica",
+    "nivel": 4,
+    "tipo": "abierta",
+    "area": "distincion_estereoisomeros",
+    "pregunta": "Evalúa si el ensayo colorimétrico Baccou puede, en principio, distinguir diosgenina de yamogenina, y qué modificación estructural mínima permitiría a un método distinguirlas.",
+    "respuesta_modelo": "El ensayo colorimétrico Baccou, tal como opera mecanísticamente, no puede distinguir diosgenina de yamogenina, porque ambas comparten exactamente el mismo grupo funcional de partida (C3-OH adyacente al Δ5) que inicia la secuencia de protonación-deshidratación-condensación con el anisaldehído —la diferencia estereoquímica entre ambas (configuración 22R vs 22S) está ubicada en una porción de la molécula (el sistema espiro-cetal E-F) que no participa directamente en el mecanismo de formación del cromóforo, centrado en el anillo A y la conjugación resultante. Como el color producido depende de la extensión de conjugación electrónica alcanzada tras la deshidratación y condensación, y esta conjugación se forma en una región de la molécula idéntica entre ambos estereoisómeros, es esperable que ambos produzcan un cromóforo con coeficiente de extinción molar y máximo de absorción prácticamente idénticos, haciendo al Baccou ciego a esta diferencia estereoquímica específica. Para distinguirlas, se necesitaría un método analítico sensible específicamente a la disposición espacial tridimensional de los átomos, no solo a su conectividad y reactividad química general —la cromatografía quiral (usando fases estacionarias especialmente diseñadas para interactuar diferencialmente con estereoisómeros) sería la aproximación más directa, aunque requiere equipo especializado poco probable en un laboratorio de pregrado. Alternativamente, la espectroscopía de dicroísmo circular (CD), que mide la interacción diferencial de luz polarizada circularmente con centros quirales, podría en principio distinguir ambos compuestos, aunque también requiere instrumentación especializada no disponible típicamente en semilleros universitarios de pregrado.",
+    "hint": "Piensa en si el mecanismo de formación del cromóforo Baccou involucra directamente la porción de la molécula (C22) donde diosgenina y yamogenina difieren, o si ocurre en una región distinta de la estructura.",
+    "conexion_protocolo": "Esta limitación confirma que el IC del semillero mide 'sapogeninas con este patrón de reactividad estructural en el anillo A', potencialmente incluyendo tanto diosgenina como yamogenina sin distinguirlas, una limitación de especificidad adicional a la ya identificada con fitoesteroles.",
+    "dato_extra": "La incapacidad de un método colorimétrico simple de distinguir estereoisómeros es una limitación general y esperada de esta clase de técnicas —la resolución estereoquímica típicamente requiere técnicas especializadas (cromatografía quiral, CD, o RMN con reactivos de desplazamiento quiral) que van considerablemente más allá del alcance y presupuesto de un ensayo colorimétrico de rutina.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_010",
+      "dio_qo_015"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_037",
+    "deck": "organica",
+    "nivel": 4,
+    "tipo": "diseno_experimental",
+    "area": "tlc_diseno",
+    "pregunta": "Diseña una TLC de fase normal específicamente orientada a separar diosgenina de fitoesteroles co-extraídos comunes (β-sitosterol, estigmasterol) en un extracto crudo, especificando fase estacionaria, fase móvil, y el criterio de detección.",
+    "respuesta_modelo": "Diseño: fase estacionaria de sílica gel 60 F254 (estándar, polar), aprovechando que la diosgenina y los fitoesteroles comunes tienen polaridades ligeramente distintas debido a diferencias sutiles en su estructura del anillo D-E-F (la diosgenina tiene el sistema espiro-cetal adicional que los fitoesteroles comunes como β-sitosterol no poseen, alterando ligeramente su interacción con la sílica polar). Fase móvil: un sistema de polaridad intermedia como hexano:acetato de etilo en proporción 7:3 (v/v), ajustable experimentalmente si la separación inicial no es suficiente —el objetivo es encontrar una proporción donde diosgenina y los fitoesteroles principales muestren Rf claramente distintos, no superpuestos. Desarrollo: cámara saturada, placa desarrollada hasta 8-10cm desde el punto de aplicación, con estándares de referencia aplicados en carriles adyacentes si están disponibles (β-sitosterol comercial es relativamente accesible y económico, útil como referencia comparativa aunque no se tenga diosgenina pura). Detección: revelado con el mismo reactivo de anisaldehído-H₂SO₄ usado en el Baccou en solución, rociado sobre la placa y calentado brevemente —dado que tanto diosgenina como fitoesteroles reaccionan con este reactivo (siendo precisamente la base del problema de interferencia que se busca caracterizar), ambos aparecerán como manchas coloreadas, pero en posiciones (Rf) potencialmente distintas si la separación cromatográfica fue exitosa, permitiendo al menos una estimación visual cualitativa de cuánta señal del extracto crudo corresponde a cada compuesto según el área relativa de cada mancha. Si el desarrollo con hexano:EtOAc 7:3 no separa suficientemente los compuestos, ajustar hacia proporciones con más hexano (menos polar, para separar mejor compuestos de polaridad similar) como siguiente iteración experimental.",
+    "hint": "Especifica los cuatro elementos clave de cualquier diseño de TLC: fase estacionaria, fase móvil (con proporción específica), método de desarrollo, y criterio de detección — ajustando cada uno para maximizar la separación específica diosgenina/fitoesteroles.",
+    "conexion_protocolo": "Esta TLC específicamente diseñada para separar diosgenina de fitoesteroles complementa la TLC más general ya diseñada en el deck de bioquímica, con el objetivo específico y más ambicioso de cuantificar la contribución relativa de interferentes.",
+    "dato_extra": "La separación de esteroides estructuralmente similares por TLC de fase normal es notoriamente desafiante porque comparten gran parte de su estructura y polaridad general — a menudo requiere iteración experimental cuidadosa de la fase móvil (o el uso de sistemas de fase móvil multicompuesta) para lograr resolución satisfactoria entre compuestos tan relacionados.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_029"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_038",
+    "deck": "organica",
+    "nivel": 4,
+    "tipo": "abierta",
+    "area": "microondas_evaluacion",
+    "pregunta": "Evalúa el uso de calentamiento por microondas (en vez de reflujo convencional en baño de agua) para acelerar la hidrólisis ácida, considerando tanto las ventajas cinéticas como el riesgo de degradación diferencial hacia el dieno.",
+    "respuesta_modelo": "El calentamiento por microondas ofrece una ventaja cinética real y bien documentada en química orgánica general: al calentar directamente las moléculas polares del medio de reacción (mediante rotación dipolar inducida por el campo electromagnético oscilante) en vez de depender de conducción térmica lenta desde las paredes del recipiente hacia el interior de la solución (como en el reflujo convencional), el microondas puede alcanzar temperaturas de reacción efectivas más rápidamente y de forma más homogénea en todo el volumen, potencialmente reduciendo el tiempo total necesario para completar la hidrólisis del enlace glucosídico. Sin embargo, esta misma ventaja cinética introduce un riesgo específico relevante para el problema ya identificado de formación de dieno: si el calentamiento por microondas permite alcanzar la temperatura de reacción más rápidamente, mientras que la reacción de deshidratación E1 hacia el dieno sigue dependiendo del mismo mecanismo fundamental de protonación-pérdida de agua ya descrito (que ocurre sobre la diosgenina YA liberada, en cualquier punto tras completarse su propia liberación desde el azúcar), el riesgo real depende de si el microondas permite un control más preciso del TIEMPO TOTAL de exposición a temperatura de reacción, no solo de la velocidad de calentamiento inicial. Si el microondas permite alcanzar la temperatura óptima más rápido Y detener la reacción con mayor precisión en el punto óptimo (por ejemplo, con control automatizado de tiempo-temperatura más preciso que un baño de agua manual), podría en principio REDUCIR el riesgo de sobre-hidrólisis comparado con el reflujo convencional, donde el tiempo de calentamiento inicial hasta alcanzar 100°C introduce una ambigüedad sobre cuándo exactamente comienza a contar el tiempo de reacción efectivo. Esta es una hipótesis razonable que, sin embargo, requeriría verificación experimental específica con el sistema del protocolo antes de recomendarse como mejora definitiva.",
+    "hint": "Separa dos efectos distintos del microondas: velocidad de calentamiento inicial (ventaja clara) y control preciso del tiempo total de exposición a temperatura de reacción (potencialmente una ventaja adicional para minimizar degradación, pero requiere verificación).",
+    "conexion_protocolo": "Esta evaluación sugiere que el microondas podría ser una mejora tecnológica valiosa para fases futuras del protocolo, especialmente si permite mayor precisión en el control del tiempo de reacción exacto, directamente relevante a la tensión ya identificada entre 2h y 4h de hidrólisis.",
+    "dato_extra": "La química asistida por microondas se ha vuelto una herramienta estándar en muchos laboratorios de síntesis orgánica moderna precisamente por esta combinación de velocidad de calentamiento y, en equipos más sofisticados, control preciso de parámetros de reacción —aunque el equipo especializado necesario podría no estar disponible en todos los contextos de un semillero de pregrado.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_032"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_039",
+    "deck": "organica",
+    "nivel": 4,
+    "tipo": "caso_problema",
+    "area": "precipitado_diagnostico",
+    "pregunta": "Después de la extracción con DCM, notas un precipitado blanco insoluble en el fondo del matraz que no se disuelve al agitar. ¿Qué podría ser químicamente, y cómo lo manejarías antes de continuar con el protocolo?",
+    "respuesta_modelo": "Varias hipótesis químicas plausibles, en orden de probabilidad considerando el sistema del protocolo: primero, y más probable, cristalización parcial de sulfato de sodio (Na₂SO₄) usado como desecante, si se añadió en exceso o si no se filtró completamente antes de continuar —esto es fácilmente distinguible porque el Na₂SO₄ es inorgánico y se disolvería en agua pero no en DCM puro, y su presencia no representa pérdida de diosgenina siempre que se filtre adecuadamente. Segunda hipótesis: precipitación de fitoesteroles de baja solubilidad si la concentración del extracto es inusualmente alta y la temperatura de la solución bajó considerablemente (algunos fitoesteroles tienen solubilidad limitada en DCM frío), lo cual SÍ podría representar pérdida parcial del material de interés si no se recupera adecuadamente. Tercera hipótesis, menos probable pero posible: residuos de material vegetal no completamente hidrolizado o partículas finas que pasaron el filtro inicial Whatman, indicando una filtración incompleta en un paso anterior del protocolo. Manejo recomendado: primero, intentar recalentar suavemente la solución (sin llegar a ebullición del DCM, que tiene punto de ebullición bajo) para ver si el precipitado se redisuelve, lo cual apoyaría la hipótesis de fitoesteroles precipitados por frío en vez de Na₂SO₄ residual. Si no se redisuelve con calor moderado, filtrar cuidadosamente el precipitado (con papel filtro fino) ANTES de continuar con la evaporación, examinando visualmente el residuo filtrado (cristales blancos brillantes sugieren sal inorgánica como Na₂SO₄; residuo más ceroso o amorfo sugiere material orgánico como fitoesteroles) para documentar la observación en el cuaderno de laboratorio, incluso si no se puede identificar con certeza absoluta sin análisis adicional.",
+    "hint": "Considera tres hipótesis distintas en orden de probabilidad: sal desecante residual (más probable, benigno), fitoesteroles precipitados por frío (posible pérdida real), o material vegetal sin filtrar completamente (error de paso anterior) — cada una requiere un manejo diferente.",
+    "conexion_protocolo": "Este tipo de diagnóstico visual cuidadoso ante observaciones inesperadas, documentado explícitamente en el cuaderno de laboratorio, es parte del rigor experimental que distingue resultados confiables de resultados con fuentes de error no reconocidas.",
+    "dato_extra": "La capacidad de generar y descartar sistemáticamente varias hipótesis plausibles ante una observación inesperada, en vez de asumir la primera explicación que viene a la mente, es una habilidad de diagnóstico experimental que se desarrolla con práctica y que resulta valiosa mucho más allá de este caso específico.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_028"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_040",
+    "deck": "organica",
+    "nivel": 4,
+    "tipo": "abierta",
+    "area": "derivatizacion_alternativa",
+    "pregunta": "Propón una derivatización alternativa al reactivo de Baccou usando periodato de sodio (NaIO₄) como reactivo oxidante, explicando la base química de tu propuesta y qué ventaja de especificidad podría ofrecer.",
+    "respuesta_modelo": "El periodato de sodio es un reactivo oxidante clásico en química orgánica, específicamente conocido por su capacidad de romper selectivamente enlaces C-C entre carbonos adyacentes que llevan grupos hidroxilo vecinales (dioles vecinales, -CH(OH)-CH(OH)-), generando dos grupos carbonilo (aldehído o cetona) por cada ruptura, mediante un mecanismo de oxidación cíclica a través de un éster de periodato intermediario. La propuesta de usar NaIO₄ como derivatización alternativa se basaría en identificar si existe algún diol vecinal específico en la estructura de la diosgenina (o en compuestos relacionados) que no esté presente, o esté presente de forma distinta, en los fitoesteroles interferentes comunes —si tal diferencia estructural existiera y fuera detectable selectivamente por esta química de ruptura oxidativa, podría ofrecer una vía de mayor especificidad que la condensación general con anisaldehído del Baccou clásico. Sin embargo, es importante reconocer una limitación real de esta propuesta: la diosgenina, tal como está estructuralmente descrita (con un único grupo -OH en C3, sin un diol vecinal evidente en su estructura estándar), no parece poseer el tipo de estructura de diol vecinal que el periodato ataca selectivamente, lo cual sugiere que esta derivatización alternativa específica probablemente NO ofrecería ventaja de especificidad práctica para diosgenina tal como está estructurada, a menos que se investigara más a fondo alguna posible modificación estructural intermedia generada durante el propio proceso de hidrólisis que pudiera introducir tal diol vecinal de forma transitoria. Esta propuesta, aunque mecanísticamente interesante como ejercicio de pensamiento creativo sobre alternativas de derivatización, requeriría verificación estructural cuidadosa antes de invertir tiempo experimental real en desarrollarla, ilustrando que no toda alternativa químicamente plausible en teoría general resulta aplicable al compuesto específico de interés sin verificación estructural previa.",
+    "hint": "Recuerda que el periodato de sodio es específico para romper dioles VECINALES (dos -OH en carbonos adyacentes) — verifica primero si la diosgenina realmente tiene esa estructura específica antes de proponerlo como derivatización útil.",
+    "conexion_protocolo": "Este ejercicio de evaluación crítica de una propuesta propia, reconociendo honestamente sus limitaciones tras análisis estructural cuidadoso, modela el tipo de escrutinio que cualquier idea nueva debería recibir antes de comprometer tiempo experimental real del semillero a desarrollarla.",
+    "dato_extra": "La oxidación con periodato de sodio (a menudo llamada 'ruptura de Malaprade') es extensamente usada en química de carbohidratos precisamente porque los azúcares SÍ tienen múltiples dioles vecinales en su estructura —una diferencia estructural real entre carbohidratos y esteroides que explica por qué este reactivo es mucho más relevante para analizar azúcares que para analizar diosgenina específicamente.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_009"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_041",
+    "deck": "organica",
+    "nivel": 4,
+    "tipo": "abierta",
+    "area": "spe_limitaciones",
+    "pregunta": "Evalúa si la extracción en fase sólida (SPE, fase reversa C18) podría reemplazar la extracción líquido-líquido con DCM del protocolo, considerando ventajas y limitaciones específicas para este sistema.",
+    "respuesta_modelo": "La SPE en fase reversa C18 opera con un mecanismo de retención distinto al de la extracción líquido-líquido: en vez de repartir el compuesto entre dos fases líquidas inmiscibles según su coeficiente de distribución, la SPE C18 retiene compuestos lipofílicos (como la diosgenina) en una fase sólida estacionaria de cadenas hidrocarbonadas C18 unidas a partículas de sílica, mientras compuestos más polares (incluyendo furfurales y azúcares residuales) pasan sin retenerse; posteriormente, el compuesto retenido se eluye con un solvente orgánico apropiado (frecuentemente metanol o acetonitrilo). Ventajas potenciales sobre la extracción L-L con DCM: primero, evita completamente el uso de DCM (con su perfil toxicológico problemático), sustituyéndolo por metanol o acetonitrilo de manejo más seguro; segundo, ofrece potencialmente mayor especificidad de retención selectiva por lipofilicidad, posiblemente separando mejor la diosgenina de furfurales polares en un solo paso, sin necesitar el lavado adicional con agua que sí requiere el protocolo actual con DCM. Limitaciones reales importantes: primero, costo por muestra considerablemente mayor —los cartuchos de SPE C18 son material desechable de un solo uso con costo unitario no despreciable, comparado con el DCM reutilizable indirectamente a través de destilación o simplemente su bajo costo por volumen; para el número de muestras que maneja el semillero (18+ por sesión completa considerando réplicas), esto representa un costo acumulado significativo. Segundo, la SPE C18 no necesariamente resuelve el problema de especificidad hacia fitoesteroles co-extraídos —estos compuestos, siendo también lipofílicos, probablemente se retendrían igual de bien en la fase C18 que la propia diosgenina, sin ofrecer ventaja real de especificidad sobre ese problema particular ya identificado como limitación central del método Baccou. Tercero, requiere equipo adicional (colector de vacío para SPE, o al menos jeringas y adaptadores apropiados) que el protocolo actual, basado en técnicas de extracción líquida clásica, no necesita.",
+    "hint": "Evalúa la SPE en dos dimensiones separadas: ¿resuelve el problema de seguridad del DCM? (probablemente sí) y ¿resuelve el problema de especificidad hacia fitoesteroles? (probablemente no, dado que ambos son lipofílicos igual de retenidos).",
+    "conexion_protocolo": "Esta evaluación sugiere que la SPE C18 sería una mejora de seguridad y practicidad operativa razonable para fases futuras, pero no resolvería por sí sola la limitación de especificidad más central identificada repetidamente a lo largo de esta reconstrucción de decks.",
+    "dato_extra": "La distinción entre 'mejora de seguridad/practicidad' y 'mejora de especificidad analítica' es importante de mantener separada al evaluar cualquier cambio metodológico propuesto —una mejora puede ser valiosa en una dimensión sin necesariamente resolver limitaciones en otra dimensión completamente distinta del método.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_013"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_042",
+    "deck": "organica",
+    "nivel": 4,
+    "tipo": "caso_problema",
+    "area": "viraje_color",
+    "pregunta": "El cromóforo de Baccou se forma inicialmente con un color naranja claro, pero vira gradualmente hacia un marrón más oscuro en aproximadamente 8 minutos, incluso dentro de la ventana de lectura válida. ¿Qué está ocurriendo cinéticamente durante ese viraje de color?",
+    "respuesta_modelo": "El viraje de naranja a marrón dentro de la ventana de lectura, en vez de un color estable único, sugiere que el cromóforo inicial formado por la primera condensación no es el producto final termodinámicamente más estable del sistema, sino un intermediario cinético que continúa reaccionando —posiblemente sufriendo oxidación adicional por el H₂SO₄ concentrado presente en exceso en el medio de reacción, o polimerización parcial adicional del sistema conjugado inicial hacia estructuras de mayor peso molecular con conjugación más extendida, lo cual desplazaría progresivamente el máximo de absorción hacia longitudes de onda más largas (consistente con el desplazamiento visual de naranja hacia marrón, un color que en términos espectrales generalmente implica absorción más amplia y desplazada hacia el rojo del espectro visible). Este comportamiento es consistente con reacciones de condensación tipo Friedel-Crafts en medio ácido fuerte, donde el producto de condensación inicial frecuentemente no es estable indefinidamente y puede sufrir transformaciones secundarias continuas mientras las condiciones de reacción (ácido fuerte, cierta temperatura residual) persistan. La implicación práctica para el protocolo es que la absorbancia medida a 430nm específicamente (no necesariamente el color visual percibido, que integra toda la región visible) podría estar cambiando de forma más sutil que el cambio de color obvio a simple vista, dependiendo de si la absorción a esa longitud de onda específica aumenta, disminuye, o se mantiene relativamente estable durante esa evolución de color más general —esto refuerza la importancia crítica de la ventana de lectura estrecha de 5-15 minutos: no porque el color visual cambie dramáticamente fuera de ese rango (que podría ocurrir gradualmente incluso dentro de la ventana, como describe este caso), sino porque es el rango donde la absorbancia específica a 430nm se ha estabilizado lo suficiente como para dar mediciones reproducibles entre muestras leídas en momentos ligeramente distintos dentro de esa ventana.",
+    "hint": "Piensa en que el cromóforo inicial podría no ser el producto final estable, sino un intermediario que sigue reaccionando (oxidación adicional, polimerización) mientras las condiciones ácidas persisten — y que el cambio de color visual no siempre corresponde directamente a un cambio proporcional en la absorbancia específica a 430nm.",
+    "conexion_protocolo": "Esta observación refuerza por qué la ventana de lectura de 5-15 minutos, aunque parezca estrecha, es realista dada esta evolución continua del cromóforo — leer consistentemente dentro de esa ventana para todas las muestras minimiza (sin eliminar completamente) la variabilidad introducida por esta cinética residual.",
+    "dato_extra": "Este tipo de evolución continua de color en reacciones de condensación ácida es un fenómeno bien conocido en química analítica colorimétrica, y es la razón por la cual muchos ensayos de este tipo especifican no solo un tiempo mínimo de espera antes de leer, sino también un tiempo máximo, definiendo una ventana precisa en vez de solo un punto de partida.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_015"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_043",
+    "deck": "organica",
+    "nivel": 4,
+    "tipo": "caso_problema",
+    "area": "tension_tiempo_mecanistica",
+    "pregunta": "Desde la perspectiva del mecanismo E1 ya explicado, evalúa por qué la tensión entre el tiempo de hidrólisis del protocolo (4h) y el óptimo experimental de Taylor 2000 (2h, en sistema de solvente idéntico) tiene una explicación mecanística coherente, no es simplemente una discrepancia arbitraria entre estudios.",
+    "respuesta_modelo": "La coherencia mecanística de esta tensión se explica completamente por el hecho de que ambas reacciones —la hidrólisis del enlace glucosídico (deseada, libera diosgenina) y la deshidratación E1 hacia el dieno (no deseada, degrada diosgenina ya liberada)— no ocurren de forma completamente secuencial y separada en el tiempo, sino que se superponen: en cuanto una molécula individual de diosgenina se libera por hidrólisis de su saponina precursora, esa molécula específica queda inmediatamente expuesta y disponible para comenzar su propia degradación E1 hacia el dieno, incluso mientras OTRAS moléculas de saponina en la misma mezcla de reacción aún no han completado su hidrólisis. Esto significa que el tiempo óptimo de reacción no es simplemente 'el tiempo necesario para que toda la saponina se hidrolice' (que podría requerir más tiempo si la hidrólisis inicial es más lenta), sino un compromiso cinético entre maximizar la fracción de saponina ya hidrolizada Y minimizar el tiempo acumulado de exposición de la diosgenina YA liberada al ambiente ácido que la degrada progresivamente. Si la hidrólisis inicial (saponina→diosgenina) es relativamente rápida en el sistema específico de solvente usado (como parece ser el caso según los datos de Taylor 2000, donde 2h ya es suficiente para completar la mayor parte de la liberación), entonces continuar el reflujo más allá de ese punto solo añade tiempo de exposición acumulado adicional para la degradación E1 de la diosgenina ya liberada, sin beneficio correspondiente de mayor liberación adicional (que ya se completó), explicando por qué el rendimiento neto de diosgenina cae después del óptimo en vez de simplemente estabilizarse en una meseta. Esta comprensión mecanística explica por qué el óptimo temporal depende tan sensiblemente de qué tan RÁPIDA es la hidrólisis inicial en cada sistema específico de solvente y condiciones —diferente en cada combinación de ácido/alcohol/temperatura específica— en vez de ser un valor universal aplicable a cualquier sistema de hidrólisis de saponinas.",
+    "hint": "La clave es que ambos procesos (hidrólisis y degradación E1) ocurren SIMULTÁNEAMENTE, no secuencialmente — una molécula de diosgenina ya liberada empieza a degradarse mientras otras saponinas todavía se están hidrolizando, así que el óptimo depende de qué tan rápido termina la liberación inicial en cada sistema específico.",
+    "conexion_protocolo": "Esta comprensión mecanística profunda confirma que el experimento piloto de verificación empírica (2h vs 4h vs 6h) propuesto en el deck de fisicoquímica no es solo prudente por incertidumbre general, sino que tiene una base mecanística sólida que predice específicamente que el óptimo real depende de la velocidad de liberación inicial en el sistema exacto del semillero.",
+    "dato_extra": "Este patrón de dos reacciones superpuestas —una deseada que produce el intermediario de interés, otra indeseada que lo consume— compitiendo por el mismo intermediario a lo largo del tiempo, es un patrón cinético general conocido como 'rendimiento óptimo de intermediario' en cinética química, aplicable a muchos sistemas de reacción más allá de este caso específico de saponinas.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_017",
+      "dio_qo_032"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_044",
+    "deck": "organica",
+    "nivel": 4,
+    "tipo": "abierta",
+    "area": "bf3_evaluacion_practica",
+    "pregunta": "Evalúa si sería prácticamente recomendable que el semillero considere sustituir H₂SO₄ por BF₃·Et₂O como catalizador de hidrólisis, sopesando la ventaja teórica mecanística ya identificada contra las consideraciones prácticas reales de un laboratorio de pregrado.",
+    "respuesta_modelo": "Aunque el análisis mecanístico previo sugiere que un ácido de Lewis como BF₃ podría en teoría reducir la formación del dieno de degradación al no requerir protonación directa del C3-OH ya liberado (evitando así una de las dos vías de activación necesarias para la deshidratación E1), la recomendación práctica realista para el semillero es NO sustituir H₂SO₄ por BF₃ en el corto plazo, por varias razones prácticas de peso. Primero, manejo y seguridad: el BF₃·Et₂O es un reactivo considerablemente más peligroso de manejar que el H₂SO₄ —es altamente sensible a humedad (reacciona violentamente liberando gases tóxicos si entra en contacto con agua no controlada), requiere atmósfera inerte o al menos condiciones cuidadosamente anhidras, y es más tóxico por inhalación que el ácido sulfúrico diluido del protocolo actual, representando un riesgo de seguridad considerablemente mayor para estudiantes de pregrado sin experiencia extensa en manejo de reactivos sensibles a humedad. Segundo, costo y disponibilidad: el BF₃·Et₂O es un reactivo especializado de síntesis orgánica, considerablemente más costoso y con requisitos de almacenamiento más estrictos (refrigeración, atmósfera controlada) que el H₂SO₄, un ácido de laboratorio básico y ubicuo. Tercero, y quizás más importante, incompatibilidad fundamental con el sistema acuoso del protocolo: el BF₃ es altamente reactivo con agua, precisamente el componente mayoritario del medio de reacción actual (iPrOH/H₂O 70:30) —usarlo en este sistema específico requeriría rediseñar completamente el medio de reacción hacia condiciones anhidras, un cambio de protocolo mucho más profundo que simplemente 'cambiar el catalizador ácido'. La recomendación es: si la formación de dieno resulta ser un problema cuantitativamente significativo tras el experimento piloto de verificación (2h vs 4h vs 6h) ya propuesto, la solución más práctica y de menor riesgo sigue siendo optimizar el TIEMPO de reacción con H₂SO₄ (la variable de control ya identificada como más directamente accionable), no cambiar el catalizador ácido hacia una alternativa mecanísticamente interesante pero prácticamente mucho más compleja de implementar de forma segura.",
+    "hint": "Sopesa explícitamente la ventaja mecanística teórica (menos protonación directa del C3-OH liberado) contra los costos prácticos reales (seguridad, incompatibilidad con agua, costo) — la conclusión de un análisis mecanístico interesante no siempre se traduce en una recomendación práctica viable.",
+    "conexion_protocolo": "Esta evaluación de viabilidad práctica, más allá del interés mecanístico teórico, es exactamente el tipo de juicio que distingue una idea académicamente interesante de una recomendación de cambio de protocolo realmente implementable en el contexto específico de recursos y seguridad de un semillero de pregrado.",
+    "dato_extra": "Este patrón —una idea mecanísticamente elegante que resulta poco práctica al considerar restricciones reales de seguridad, costo y compatibilidad con el sistema existente— es extremadamente común en la brecha entre química teórica y química aplicada de laboratorio, y reconocerlo explícitamente es una habilidad de juicio experimental tan valiosa como el conocimiento mecanístico en sí.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_026"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_045",
+    "deck": "organica",
+    "nivel": 4,
+    "tipo": "abierta",
+    "area": "ascorbico_interferencia_organica",
+    "pregunta": "Desde una perspectiva de mecanismo orgánico, evalúa si los productos de autooxidación del ácido ascórbico (documentados por Egwim 2013 como causantes de pardeamiento no-enzimático) podrían interferir químicamente con la reacción de Baccou, más allá de simplemente contribuir color de fondo.",
+    "respuesta_modelo": "Es plausible que los productos de autooxidación del ácido ascórbico interfieran químicamente con la reacción de Baccou de dos formas distintas, más allá de simplemente aportar color de fondo pasivo. Primera vía de interferencia, contribución directa de color: el ácido dehidroascórbico y sus productos de degradación posterior (incluyendo compuestos con cierta conjugación electrónica) podrían absorber directamente en o cerca de la región de 430nm, sumándose a la señal del cromóforo real de Baccou de forma similar a como lo hacen los furfurales ya identificados —esta sería una interferencia puramente aditiva de señal de fondo, corregible en principio mediante el blanco de matriz si el arroz control también recibe el mismo pretratamiento con ascórbico. Segunda vía de interferencia, potencialmente más problemática: el ácido ascórbico y sus productos de oxidación son conocidos reductores químicos —es mecanísticamente plausible que, si trazas de ácido ascórbico o sus productos de oxidación parcial persisten en el extracto hasta la etapa de derivatización (a pesar del procesamiento intermedio de hidrólisis, extracción y evaporación), podrían interactuar directamente con el H₂SO₄ concentrado del reactivo de Baccou, o incluso reducir parcialmente el propio cromóforo ya formado de vuelta hacia una forma menos coloreada, de manera análoga a como el ascórbico reduce las o-quinonas de la PPO de vuelta a difenoles incoloros en el mecanismo bioquímico ya descrito. Si esta segunda vía fuera cuantitativamente significativa, tendría el efecto opuesto a la primera: en vez de sumar señal de fondo (sobreestimación), podría estar REDUCIENDO la señal real del cromóforo de diosgenina (subestimación), complicando aún más la interpretación de cualquier diferencia observada entre el polvo con antipardeamiento y sin él. Determinar cuál de estas dos vías domina, o si ambas ocurren simultáneamente con efectos parcialmente compensatorios, requeriría el experimento de verificación directa ya propuesto en el deck de fisicoquímica (comparando IC de D. rotundata con y sin el pretratamiento, con metabisulfito como comparación adicional sin este riesgo específico de interferencia).",
+    "hint": "Considera dos mecanismos de interferencia distintos y potencialmente opuestos en su efecto: contribución de color de fondo (sobreestimación) versus capacidad reductora que podría decolorar parcialmente el propio cromóforo ya formado (subestimación) — no asumas que solo una dirección de error es posible.",
+    "conexion_protocolo": "Esta hipótesis adicional de interferencia química directa (no solo de fondo aditivo) refuerza aún más la importancia del experimento de verificación directa del pretratamiento antipardeamiento ya propuesto, ya que ahora hay dos mecanismos plausibles con efectos potencialmente opuestos que solo un experimento directo puede desenredar.",
+    "dato_extra": "La capacidad del ácido ascórbico de actuar como reductor químico general, no solo en el contexto específico de revertir la oxidación enzimática de fenoles por PPO, es una propiedad química fundamental y bien conocida que explica su uso extendido como antioxidante en múltiples contextos industriales y alimentarios, más allá de esta aplicación específica de antipardeamiento.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": false,
+    "prerequisito": [
+      "dio_qo_015"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_046",
+    "deck": "organica",
+    "nivel": 5,
+    "tipo": "diseno_experimental",
+    "area": "sintesis_desde_escualeno",
+    "pregunta": "Diseña, desde primeros principios de química orgánica, una síntesis de diosgenina desde escualeno, incluyendo las enzimas clave de la ruta biosintética natural y sus equivalentes sintéticos aproximados de laboratorio.",
+    "respuesta_modelo": "Ruta propuesta en cinco etapas principales: Etapa 1, epoxidación del escualeno hacia 2,3-oxidoescualeno —biológicamente catalizada por escualeno epoxidasa; el equivalente sintético de laboratorio sería una epoxidación con un peroxiácido como mCPBA, aunque sin el control regioselectivo perfecto de la enzima. Etapa 2, ciclación en cascada hacia cicloartenol —biológicamente catalizada por cicloartenol sintasa mediante cascada catiónica; el equivalente sintético requeriría catálisis ácida de Lewis controlada (SnCl₄ o TiCl₄), con rendimientos y estereoselectividad considerablemente menores que la enzima natural. Etapa 3, transformación de cicloartenol hacia colesterol mediante desmetilaciones oxidativas e isomerización —sintéticamente sería más práctico partir directamente de colesterol comercial disponible que intentar sintetizarlo desde cicloartenol. Etapa 4, hidroxilaciones sucesivas en C22 y C16 —biológicamente catalizadas por CYP90B y CYP90G; el equivalente sintético más directo serían catalizadores de rutenio o manganeso con oxidantes específicos, aunque lograr la regioselectividad exacta sin la guía de un sitio activo enzimático sería extremadamente desafiante. Etapa 5, formación espontánea del sistema espiro E-F tras las hidroxilaciones —este paso ocurre espontáneamente una vez posicionados los grupos hidroxilo correctamente, siendo el más directamente replicable sintéticamente de toda la secuencia.",
+    "hint": "Divide la síntesis en las etapas de la ruta biosintética natural (epoxidación, ciclación, transformación a colesterol, hidroxilaciones C22/C16, ciclación espiro final), proponiendo para cada una un equivalente sintético y reconociendo dónde la síntesis artificial sería menos eficiente que la enzima natural.",
+    "conexion_protocolo": "Este ejercicio de diseño de síntesis total ilustra por qué, en la práctica, sigue siendo mucho más eficiente EXTRAER diosgenina de fuentes vegetales naturales que sintetizarla completamente desde precursores simples.",
+    "dato_extra": "La síntesis total de moléculas complejas como esteroides, aunque académicamente posible, casi nunca es económicamente competitiva frente a la extracción de fuentes naturales — la naturaleza, tras millones de años de optimización evolutiva de sus rutas enzimáticas, sigue siendo más eficiente que la síntesis química de laboratorio para muchas moléculas complejas.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_016",
+      "dio_qo_019"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_047",
+    "deck": "organica",
+    "nivel": 5,
+    "tipo": "diseno_experimental",
+    "area": "rmn_diagnostico",
+    "pregunta": "Si tuvieras acceso a un espectrómetro de RMN ¹H y ¹³C, diseña qué señales específicas buscarías en el extracto bruto del semillero para confirmar presencia de saponinas esteroidales antes de proceder con el ensayo Baccou.",
+    "respuesta_modelo": "En RMN ¹H, buscaría: primero, la señal característica de los dos grupos metilo angulares del núcleo esteroidal (C18 y C19), típicamente singletes bien definidos en 0.7-1.2 ppm, firma estructural característica de esteroides en general. Segundo, la señal del protón vinílico del doble enlace Δ5 (H-6), esperado como señal ancha alrededor de 5.3-5.4 ppm. Tercero, específicamente para el sistema espiro-cetal de sapogeninas tipo diosgenina, las señales de protones metílicos en C21 y C27 (dobletes alrededor de 0.7-1.0 ppm) junto con la señal del protón H-16 en el anillo E, esperada en 4.3-4.5 ppm, posición diagnóstica relativamente específica del sistema espiro-cetal. En RMN ¹³C, la señal más diagnóstica sería la del carbono espiro C22 mismo, un carbono cuaternario acetal esperado en 109-110 ppm —señal considerablemente distintiva porque pocos otros tipos de carbono aparecen en esa región, haciéndola una firma relativamente inequívoca del sistema espirostano. Si el extracto bruto muestra estas señales consistentemente en D. rotundata pero ausentes o reducidas en D. alata, esto constituiría evidencia estructural directa complementaria al IC Baccou, aunque el acceso a RMN de resolución suficiente probablemente requeriría colaboración externa fuera de los recursos típicos de un semillero de pregrado.",
+    "hint": "Busca tanto señales generales de 'es un esteroide' (metilos angulares C18/C19, protón vinílico Δ5) como señales específicas de 'tiene el sistema espiro-cetal de sapogeninas tipo diosgenina' (C22 cuaternario en ¹³C, protones característicos del anillo E).",
+    "conexion_protocolo": "Este análisis de RMN, si el semillero logra acceso puntual mediante colaboración externa, sería la validación estructural más directa y convincente posible del contenido de sapogeninas en su material.",
+    "dato_extra": "La señal del carbono acetal espiro C22 en RMN ¹³C es tan característica de la familia estructural de sapogeninas tipo espirostano que su presencia o ausencia es frecuentemente uno de los primeros indicadores usados para clasificar rápidamente un compuesto nuevo dentro o fuera de esta familia estructural.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_009"
+    ],
+    "desbloquea": [
+      "dio_qo_051"
+    ]
+  },
+  {
+    "id": "dio_qo_048",
+    "deck": "organica",
+    "nivel": 5,
+    "tipo": "diseno_experimental",
+    "area": "purificacion_columna",
+    "pregunta": "Diseña una estrategia de purificación de diosgenina desde el extracto crudo del protocolo del semillero, usando únicamente cromatografía en columna abierta de sílica gel (sin HPLC), especificando gradiente de elución y criterio de identificación de fracciones puras.",
+    "respuesta_modelo": "Estrategia: empacar una columna de vidrio con sílica gel 60, usando una relación aproximada de 30-50g de sílica por gramo de extracto crudo a purificar, empacada como suspensión en el solvente inicial de menor polaridad del gradiente planeado. Cargar el extracto crudo cuidadosamente en la parte superior de la columna. Eluir con un gradiente escalonado de polaridad creciente: comenzar con hexano puro, progresando gradualmente a través de mezclas hexano:acetato de etilo en proporciones crecientes de EtOAc (95:5, 90:10, 85:15, 80:20, hasta 70:30 si es necesario), recolectando fracciones de volumen constante a lo largo del gradiente. Para cada fracción, aplicar una gota sobre TLC analítica (la fase móvil ya optimizada para separar diosgenina de fitoesteroles), revelando con el reactivo de Baccou en solución para identificar rápidamente qué fracciones contienen el compuesto de interés por comparación de Rf con fenogreco de referencia. Las fracciones con una única mancha limpia en TLC, Rf consistente con el compuesto de interés y sin manchas adicionales, se combinan como fracción purificada; fracciones con mezclas se guardan por separado para posible repurificación. Evaporar el solvente de las fracciones combinadas puras bajo las mismas condiciones de rotaevaporación ya usadas en el protocolo, para obtener diosgenina purificada del extracto crudo original.",
+    "hint": "Divide el diseño en tres partes: preparación de la columna con gradiente de polaridad apropiado, criterio de recolección y monitoreo de fracciones por TLC, y criterio final de combinación de fracciones puras versus mezcladas.",
+    "conexion_protocolo": "Esta estrategia daría al semillero la capacidad de obtener diosgenina purificada de su propio material colombiano, un paso valioso hacia caracterización estructural más definitiva sin depender de un estándar comercial certificado.",
+    "dato_extra": "La cromatografía en columna abierta de sílica gel, aunque más lenta que HPLC preparativa moderna, sigue siendo perfectamente viable para purificaciones de escala de laboratorio de pregrado, y fue el método estándar de purificación de productos naturales durante gran parte del siglo XX, incluyendo la propia era de los trabajos de Marker con diosgenina.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_037"
+    ],
+    "desbloquea": [
+      "dio_qo_050"
+    ]
+  },
+  {
+    "id": "dio_qo_049",
+    "deck": "organica",
+    "nivel": 5,
+    "tipo": "diseno_experimental",
+    "area": "cuantificar_fitoesteroles",
+    "pregunta": "Diseña el experimento completo para cuantificar aproximadamente la contribución específica de fitoesteroles (no diosgenina) a la señal a 430nm en el extracto real del semillero, combinando la purificación por columna ya diseñada con el ensayo Baccou.",
+    "respuesta_modelo": "Diseño integrado en cuatro etapas: primero, purificar el extracto crudo de una muestra representativa de D. rotundata (IC alto confirmado) mediante la cromatografía en columna ya diseñada, separando la fracción 'rica en diosgenina' (por Rf comparado con fenogreco) de las fracciones ricas en otros compuestos, presumiblemente fitoesteroles co-extraídos. Segundo, correr el ensayo Baccou de forma independiente sobre cada fracción purificada, normalizando por masa, calculando un IC específico por fracción separada, no solo del extracto crudo total. Tercero, comparar el IC de la fracción de diosgenina purificada contra el IC del extracto crudo original —si el IC de la fracción purificada, ajustado por la fracción de masa que representa, es sustancialmente menor que el del extracto crudo completo, eso indica que una parte significativa de la señal total proviene de compuestos separados en otras fracciones, permitiendo estimar cuantitativamente qué fracción de la señal Baccou corresponde a diosgenina versus a otros compuestos co-extraídos. Cuarto, repetir todo el experimento con D. alata (IC bajo pero no necesariamente cero), evaluando si la señal residual, si existe, proviene mayoritariamente de la fracción 'tipo diosgenina' (apoyando presencia genuina) o de otras fracciones (apoyando interferencia de fitoesteroles).",
+    "hint": "El diseño necesita comparar el IC de la fracción purificada de diosgenina contra el IC del extracto crudo completo, para calcular por diferencia cuánta señal NO proviene de diosgenina purificada — y aplicarlo tanto a D. rotundata como a D. alata.",
+    "conexion_protocolo": "Este experimento resolvería cuantitativamente, con evidencia directa del material real del semillero, la limitación de especificidad del Baccou identificada repetidamente como la limitación más citada de todo el protocolo.",
+    "dato_extra": "Este tipo de experimento de 'purificación seguida de re-análisis por fracción' es una estrategia clásica en química analítica para descomponer una señal agregada compleja en sus componentes constituyentes, aplicable cuando se sospecha interferencia de compuestos estructuralmente relacionados en cualquier ensayo colorimétrico.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": false,
+    "prerequisito": [
+      "dio_qo_048"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_050",
+    "deck": "organica",
+    "nivel": 5,
+    "tipo": "diseno_experimental",
+    "area": "analogos_hidrosolubles",
+    "pregunta": "Propón, desde primeros principios de química orgánica, qué modificación estructural podría hacerse a la diosgenina para aumentar su solubilidad acuosa sin necesariamente destruir su actividad biológica de interés, explicando el razonamiento estructural.",
+    "respuesta_modelo": "Dado que la baja solubilidad acuosa de la diosgenina se debe fundamentalmente a la dominancia de su extenso núcleo esteroidal apolar sobre el único grupo -OH polar en C3, la estrategia estructural más directa para aumentar solubilidad sin alterar drásticamente el resto de la molécula sería introducir grupos polares adicionales específicamente en esa posición ya funcionalizada, en vez de modificar el núcleo esteroidal central. Una modificación clásica sería la glicosilación controlada —añadiendo una o dos unidades de azúcar simple en C3, análogo a las saponinas naturales pero con un azúcar más simple que la cadena completa de dioscina, buscando balance entre solubilidad y actividad preservada. Una alternativa más moderna sería la conjugación con cadenas de polietilenglicol (PEG) de bajo peso molecular unidas vía enlace éster en el C3-OH, estrategia de 'PEGilación' extensamente usada en química farmacéutica moderna. Una tercera alternativa sería la formación de un éster de fosfato en C3, que introduce carga negativa a pH fisiológico, aumentando dramáticamente la solubilidad mediante un mecanismo distinto al de hidroxilos simples —esta estrategia generalmente requiere que el compuesto sea metabolizado de vuelta a su forma original para recuperar actividad completa, funcionando como 'profármaco'. Cualquiera de estas tres estrategias requeriría evaluación experimental específica de actividad biológica tras la modificación, ya que no se puede asumir automáticamente que la actividad se preserva completamente solo porque la modificación se hizo en una posición periférica de la molécula.",
+    "hint": "Piensa en tres estrategias clásicas de química farmacéutica para mejorar solubilidad sin alterar el núcleo activo: glicosilación controlada, PEGilación, y fosforilación (profármaco) — todas modificando específicamente el único -OH disponible en C3.",
+    "conexion_protocolo": "Aunque esto está considerablemente más allá del alcance actual del proyecto, es relevante como dirección de investigación futura si el proyecto se orienta hacia aplicaciones farmacéuticas de la diosgenina extraída.",
+    "dato_extra": "La PEGilación de fármacos es una estrategia farmacéutica extraordinariamente exitosa y ampliamente implementada, usada en numerosos medicamentos aprobados precisamente para resolver el mismo tipo de problema de solubilidad limitada que afecta a la diosgenina y a muchos otros compuestos lipofílicos de interés terapéutico.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_018"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_051",
+    "deck": "organica",
+    "nivel": 5,
+    "tipo": "diseno_experimental",
+    "area": "elucidacion_estructural",
+    "pregunta": "Eres coautor de un artículo hipotético que reporta el aislamiento de una nueva saponina de D. rotundata colombiana, estructuralmente distinta de dioscina y gracillin. Describe el protocolo completo de elucidación estructural que usarías, combinando RMN y espectrometría de masas de alta resolución (HRMS).",
+    "respuesta_modelo": "Protocolo en etapas coordinadas: primero, HRMS del compuesto purificado para determinar la fórmula molecular exacta (error menor a 5 ppm), estableciendo el número exacto de C, H, O, dando el primer marco estructural incluyendo el grado de insaturación calculable. Segundo, RMN ¹H completo, identificando metilos angulares del núcleo esteroidal (0.7-1.2 ppm), protones anoméricos de azúcares si están presentes (4.3-5.5 ppm, con constantes de acoplamiento indicando configuración anomérica), protón vinílico del Δ5 (~5.3 ppm), y señales adicionales no explicadas por diosgenina conocida. Tercero, RMN ¹³C, confirmando o refutando el carbono espiro-cetal característico (~109-110 ppm) y contando carbonos distintos comparado con lo esperado de HRMS. Cuarto, RMN 2D —COSY para conectividad de protones vecinos, HSQC para asignar protón-carbono a un enlace, y HMBC crucial para establecer conectividad entre la aglicona y cualquier cadena de azúcares, incluyendo el punto exacto de unión glicosídica. Quinto, si hay ambigüedad estereoquímica en algún centro, NOESY para determinar proximidad espacial de protones específicos. La combinación completa permite proponer una estructura defendible, comparándola sistemáticamente contra dioscina, gracillin y diosgenina libre para confirmar similitudes y diferencias estructurales específicas.",
+    "hint": "Organiza el protocolo en el orden lógico estándar: primero fórmula molecular (HRMS), luego tipos de protones y carbonos (RMN 1D), luego conectividad completa (RMN 2D: COSY, HSQC, HMBC), y finalmente estereoquímica si es necesaria (NOESY).",
+    "conexion_protocolo": "Este protocolo completo, aunque fuera del alcance actual de recursos del semillero, representa el estándar de rigor científico hacia el cual cualquier hallazgo de una saponina genuinamente nueva del material colombiano debería aspirar antes de publicarse.",
+    "dato_extra": "La combinación de HRMS con la suite completa de RMN 2D (COSY, HSQC, HMBC, NOESY) es el estándar de oro actual en elucidación estructural de productos naturales, y prácticamente ningún journal de fitoquímica serio aceptaría el reporte de una estructura nueva sin este nivel de caracterización.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_047"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_052",
+    "deck": "organica",
+    "nivel": 5,
+    "tipo": "abierta",
+    "area": "termodinamica_cromoforo",
+    "pregunta": "Evalúa termodinámicamente si la formación del cromóforo de Baccou (deshidratación seguida de condensación) es una reacción reversible o irreversible en las condiciones del ensayo, y qué implica esto para la interpretación de la ventana de lectura.",
+    "respuesta_modelo": "La formación del cromóforo involucra dos etapas con reversibilidad distinta. La primera, deshidratación del C3-OH hacia el carbocatión intermedio, es en principio reversible en condiciones acuosas, pero en la práctica del ensayo el medio es predominantemente EtOAc con H₂SO₄ concentrado, con muy poca agua libre para revertir esta etapa —esto favorece que la reacción proceda hacia adelante, aunque no la hace formalmente irreversible en sentido termodinámico estricto, solo cinéticamente desfavorecida la reversión bajo estas condiciones. La segunda etapa, condensación electrofílica con el p-anisaldehído formando el nuevo enlace C-C, es termodinámicamente mucho más favorable hacia el producto (mayor estabilidad del sistema conjugado extendido), y romper ese enlace requeriría condiciones considerablemente más forzadas que las del ensayo —haciendo esta etapa efectivamente irreversible en la práctica. La implicación combinada es que, una vez formado, el cromóforo completo es esencialmente estable bajo las condiciones del ensayo —el aumento de absorbancia con el tiempo no representa un equilibrio dinámico oscilante, sino reacciones secundarias adicionales (oxidación posterior, polimerización) que consumen progresivamente el cromóforo hacia productos de mayor conjugación, no una reversión hacia los reactivos de partida. Esto es tranquilizador: no hay riesgo de que el cromóforo se deshaga espontáneamente durante la espera antes de la lectura, aunque sí sigue evolucionando hacia adelante, justificando la ventana de lectura acotada por ambos extremos.",
+    "hint": "Evalúa cada etapa por separado: ¿la deshidratación inicial es reversible? ¿la condensación final es reversible? — y piensa en qué implica la combinación de ambas respuestas para el comportamiento observado en la ventana de lectura.",
+    "conexion_protocolo": "Esta evaluación confirma que la evolución de color observada dentro de la ventana de lectura se debe a reacciones secundarias que avanzan el sistema hacia adelante, no a reversión inestable del cromóforo ya formado — información tranquilizadora sobre la robustez fundamental del método.",
+    "dato_extra": "La distinción entre 'reacción reversible en equilibrio dinámico' y 'reacción irreversible que sigue evolucionando hacia productos secundarios adicionales' es sutil pero importante, con implicaciones prácticas muy distintas para cómo interpretar el comportamiento temporal de cualquier sistema de reacción analítica.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_015",
+      "dio_qo_042"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_053",
+    "deck": "organica",
+    "nivel": 5,
+    "tipo": "diseno_experimental",
+    "area": "epsilon_experimental",
+    "pregunta": "Diseña el experimento para determinar el coeficiente de extinción molar (ε) del cromóforo de Baccou específicamente de la diosgenina pura, y discute cómo se esperaría que cambiara ese valor si la muestra contuviera una mezcla de diosgenina y yamogenina en proporciones desconocidas.",
+    "respuesta_modelo": "Diseño para determinar ε: requiere una cantidad conocida de diosgenina de pureza razonablemente confirmada (mediante purificación por columna seguida de verificación por TLC mostrando mancha única, o idealmente punto de fusión comparado con literatura). Preparar 5-6 soluciones de concentración conocida en EtOAc, abarcando un rango que tras derivatización produzca absorbancias dentro del rango lineal (0.05-1.20). Graficar absorbancia contra concentración molar (calculada con PM=414.6 g/mol) — la pendiente de la línea de mejor ajuste, según A=εbc con b=1cm, corresponde directamente a ε en L·mol⁻¹·cm⁻¹. Respecto al efecto de una mezcla diosgenina/yamogenina: dado que ambos estereoisómeros comparten el mismo mecanismo de formación de cromóforo (protonación-deshidratación del C3-OH común, seguida de condensación en la misma región del anillo A), es razonable esperar valores de ε muy similares o prácticamente idénticos entre sí, consistente con que el Baccou no puede distinguir estereoquímicamente entre ambos. Si esto se confirma, una mezcla de proporciones desconocidas NO introduciría error significativo en la cuantificación total de 'sapogeninas tipo diosgenina/yamogenina' usando un único ε promedio —el ensayo mediría correctamente la suma total, simplemente sin distinguir cuánto corresponde a cada uno individualmente.",
+    "hint": "El diseño requiere diosgenina pura de referencia para construir una curva de calibración real y calcular ε desde la pendiente — la predicción sobre la mezcla se basa en que ambos estereoisómeros comparten el mismo mecanismo de formación de color.",
+    "conexion_protocolo": "Si el semillero logra purificar suficiente diosgenina de su propio material mediante la cromatografía en columna ya diseñada, este experimento daría el primer valor de ε determinado experimentalmente y específico para el sistema exacto del protocolo.",
+    "dato_extra": "Determinar un coeficiente de extinción molar propio, específico del sistema experimental exacto que se está usando, en vez de asumir un valor genérico de la literatura, es una práctica de rigor analítico que aumenta considerablemente la confiabilidad de cualquier cuantificación posterior basada en ese valor.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_036",
+      "dio_qo_048"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_054",
+    "deck": "organica",
+    "nivel": 5,
+    "tipo": "diseno_experimental",
+    "area": "verificacion_mecanismo_e1",
+    "pregunta": "Diseña un experimento específicamente orientado a verificar directamente el mecanismo E1 propuesto para la formación del dieno, monitoreando la aparición del subproducto a lo largo del tiempo en el sistema exacto del protocolo del semillero.",
+    "respuesta_modelo": "Diseño de monitoreo cinético directo: usar el mismo experimento piloto de tres puntos temporales (2h, 4h, 6h) ya propuesto en el deck de fisicoquímica, añadiendo un análisis complementario específico para detectar el dieno mismo, no solo la diosgenina. Con la TLC ya diseñada (fase móvil hexano:EtOAc, revelado con Baccou en solución), correr cada extracto de los tres tiempos en la misma placa, en carriles adyacentes, para observar si aparece una mancha adicional con Rf distinto al de la diosgenina —presumiblemente el dieno, que por perder el grupo -OH polar se esperaría eluya con Rf mayor, más cerca del frente de solvente. Si esta mancha adicional aparece y su intensidad relativa (comparada con diosgenina en la misma placa) aumenta progresivamente entre 2h, 4h y 6h, esto constituiría evidencia visual directa del mecanismo E1 operando progresivamente, consistente con la predicción cinética ya calculada. Para verificación más cuantitativa, con acceso puntual a RMN, comparar espectros ¹H de extractos de 2h vs 6h buscando la aparición o crecimiento de nuevas señales vinílicas en 5.3-6.0 ppm consistentes con el sistema dieno conjugado (Δ3,5), comparado con la señal única del Δ5 esperada sin degradar —un aumento progresivo correlacionado con el tiempo confirmaría el mecanismo E1 de manera considerablemente más rigurosa que la evidencia de TLC sola.",
+    "hint": "Combina el experimento piloto de tiempo ya diseñado (2h, 4h, 6h) con un método de detección específico del DIENO, no solo de diosgenina — TLC con Rf distinto esperado, o idealmente RMN buscando la señal vinílica adicional característica del sistema dieno conjugado.",
+    "conexion_protocolo": "Este experimento cerraría el círculo completo de verificación —desde la predicción mecanística teórica (E1), pasando por el cálculo cinético ilustrativo, hasta la confirmación experimental directa— proporcionando la evidencia más sólida posible sobre el mecanismo exacto que motiva la discusión sobre tiempo óptimo de hidrólisis.",
+    "dato_extra": "Este tipo de verificación experimental directa de un mecanismo propuesto teóricamente, cerrando el ciclo completo desde la hipótesis hasta la evidencia observacional directa, es exactamente el proceso científico completo que distingue una explicación mecanística bien fundamentada de una especulación plausible pero no verificada.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": false,
+    "prerequisito": [
+      "dio_qo_031",
+      "dio_qo_037"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qo_055",
+    "deck": "organica",
+    "nivel": 5,
+    "tipo": "abierta",
+    "area": "revision_mecanismo_baccou",
+    "pregunta": "Como se identificó durante la reconstrucción de estos decks, el mecanismo exacto de la reacción de Baccou no está completamente elucidado en la literatura general consultada. Escribe una evaluación crítica de qué experimentos serían necesarios para elucidar completamente este mecanismo, y por qué esta incertidumbre residual es importante reconocer honestamente.",
+    "respuesta_modelo": "El mecanismo propuesto (protonación-deshidratación del C3-OH generando un carbocatión estabilizado por el Δ5 adyacente, seguido de condensación electrofílica con el anillo aromático del p-anisaldehído) es consistente con principios bien establecidos de química orgánica y representa la explicación más plausible disponible, pero no ha sido confirmado experimentalmente de forma directa e inequívoca en la literatura consultada —la referencia primaria de Baccou et al. 1977 no detalla completamente el mecanismo, y estudios posteriores se han enfocado más en optimizar el método analíticamente que en elucidarlo con técnicas espectroscópicas modernas. Para elucidar completamente el mecanismo, sería necesario: primero, aislar y caracterizar el producto cromóforo final mediante HRMS (confirmar fórmula molecular exacta, cuántas moléculas de agua se perdieron, estequiometría 1:1 propuesta) y RMN completo (confirmar conectividad exacta del nuevo enlace C-C y estructura del sistema conjugado responsable del color). Segundo, estudios cinéticos con seguimiento espectroscópico en tiempo real, para confirmar si el mecanismo de dos etapas separadas (deshidratación primero, condensación después) es correcto, o si ambos procesos ocurren más concertadamente. Tercero, experimentos con sustratos modelo modificados (diosgenina con C3-OH protegido) para confirmar experimentalmente que el mecanismo SÍ requiere ese grupo funcional específico. Reconocer esta incertidumbre honestamente, en vez de presentar el mecanismo como hecho establecido sin matices, es importante primero porque es la práctica científica correcta de no sobre-afirmar certeza más allá de la evidencia disponible; segundo, porque modela para el semillero el escepticismo constructivo que debería aplicarse a cualquier mecanismo 'ampliamente aceptado', incluso métodos usados rutinariamente durante décadas cuya base mecanística completa a veces no ha recibido tanto escrutinio experimental como su uso práctico extendido podría sugerir.",
+    "hint": "Propón experimentos de tres tipos: caracterización directa del producto final (MS/RMN), cinética en tiempo real, y experimentos con sustratos modificados para confirmar qué grupos funcionales son realmente necesarios — y reflexiona sobre por qué la honestidad sobre esta incertidumbre importa científicamente.",
+    "conexion_protocolo": "Esta reflexión final cierra el deck de química orgánica reconociendo explícitamente los límites del conocimiento mecanístico actual, un ejercicio de humildad científica consistente con el espíritu de toda esta reconstrucción de decks.",
+    "dato_extra": "Muchos métodos analíticos ampliamente usados en química durante décadas, precisamente por su utilidad práctica bien establecida, reciben paradójicamente menos escrutinio mecanístico riguroso que compuestos más nuevos y menos probados —una ironía reconocida en la práctica científica que vale la pena tener presente al evaluar críticamente cualquier método 'clásico' de la literatura.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qo_015",
+      "dio_qo_030",
+      "dio_qo_052"
+    ],
+    "desbloquea": []
+  }
+]

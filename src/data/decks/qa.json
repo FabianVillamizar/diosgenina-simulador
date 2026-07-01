@@ -1,0 +1,1122 @@
+[
+  {
+    "id": "dio_qa_001",
+    "deck": "analitica",
+    "nivel": 1,
+    "tipo": "opcion_multiple",
+    "area": "calibracion",
+    "pregunta": "Antes de poder decir 'esta muestra tiene X concentración' a partir de una lectura de absorbancia, necesitas primero medir la absorbancia de varias soluciones de concentración YA CONOCIDA y graficar absorbancia contra concentración. Esa gráfica de referencia se llama:",
+    "opciones": {
+      "A": "Una curva de calibración",
+      "B": "Un blanco de reactivo",
+      "C": "Un espectro de absorción",
+      "D": "Un cromatograma"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Una curva de calibración es la gráfica de una señal medida (como absorbancia) contra la concentración conocida de una serie de estándares, y es la base para convertir cualquier lectura futura de una muestra desconocida en un valor de concentración. Un blanco de reactivo (B) es una medición de control sin analito, no una curva. Un espectro de absorción (C) grafica absorbancia contra longitud de onda para una sola muestra, no concentración contra señal. Un cromatograma (D) es el resultado de una separación cromatográfica, un tipo de gráfico completamente distinto.",
+    "hint": "Piensa en qué necesitas graficar primero, con muestras de concentración ya conocida, antes de poder interpretar la lectura de una muestra desconocida.",
+    "conexion_protocolo": "El protocolo del semillero no construye una curva de calibración con diosgenina pura porque no tiene estándar — por eso el IC es un índice relativo, no una concentración calculada a partir de una curva real.",
+    "dato_extra": "La ausencia de curva de calibración con estándar auténtico es precisamente la diferencia técnica central entre 'perfilaje comparativo' y 'cuantificación absoluta' en cualquier método analítico, no solo en el caso de la diosgenina.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": [
+      "dio_qa_009",
+      "dio_qa_020"
+    ]
+  },
+  {
+    "id": "dio_qa_002",
+    "deck": "analitica",
+    "nivel": 1,
+    "tipo": "opcion_multiple",
+    "area": "sensibilidad",
+    "pregunta": "Un método analítico puede detectar la presencia de un compuesto a una concentración muy baja, pero eso no significa que pueda medir esa concentración con confianza numérica —a veces solo puede decir 'sí, está ahí' sin dar un número confiable. La concentración mínima que un método puede simplemente detectar (sin necesariamente cuantificar con precisión) se llama:",
+    "opciones": {
+      "A": "Límite de cuantificación (LOQ): la concentración mínima a la que un método ya puede dar valores numéricos precisos y confiables",
+      "B": "Coeficiente de variación (RSD): la medida de dispersión relativa entre mediciones repetidas, expresada como porcentaje",
+      "C": "Límite de detección (LOD): la concentración mínima a la que un método distingue con confianza la presencia del analito del ruido de fondo",
+      "D": "Rango dinámico: el intervalo completo de concentraciones donde el método mantiene un comportamiento lineal"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "El límite de detección (LOD, C) es la concentración mínima a la que un método puede distinguir con confianza la presencia del analito del ruido de fondo, sin necesariamente cuantificarlo con precisión. El LOQ (A) es una concentración más alta donde ya se puede dar un valor numérico confiable — la distinción LOD vs LOQ es exactamente esta: detectar vs cuantificar con confianza. El RSD (B) mide variabilidad relativa entre réplicas, concepto distinto. El rango dinámico (D) es el intervalo completo donde el método funciona linealmente, un concepto más amplio.",
+    "hint": "Piensa en la diferencia entre 'puedo decir que algo está presente' y 'puedo decirte con confianza cuánto hay' — son dos umbrales distintos, y este es el más bajo de los dos.",
+    "conexion_protocolo": "El protocolo del semillero especifica que la absorbancia de la muestra debe estar entre 0.05 y 1.20 — el límite inferior de ese rango está relacionado con este concepto de sensibilidad mínima confiable.",
+    "dato_extra": "Como regla general en química analítica, el LOQ suele fijarse en aproximadamente 3 veces el valor del LOD, aunque la relación exacta depende del método estadístico específico usado para calcularlos.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": [
+      "dio_qa_009"
+    ]
+  },
+  {
+    "id": "dio_qa_003",
+    "deck": "analitica",
+    "nivel": 1,
+    "tipo": "opcion_multiple",
+    "area": "calidad_medicion",
+    "pregunta": "Si disparas varias flechas a un blanco y todas caen juntas en la esquina superior izquierda —lejos del centro pero muy agrupadas entre sí— tienes buena consistencia entre disparos, pero mal acierto respecto al objetivo real. Esta distinción entre 'qué tan agrupados están los resultados entre sí' y 'qué tan cerca están del valor verdadero' corresponde, en química analítica, a la diferencia entre:",
+    "opciones": {
+      "A": "Sensibilidad y especificidad: conceptos relacionados con detección de un analito específico frente a otros compuestos",
+      "B": "Linealidad y rango: describen el comportamiento de la curva de calibración, no la calidad de mediciones repetidas",
+      "C": "Repetibilidad y reproducibilidad: subtipos específicos de precisión medidos en distintas condiciones de repetición",
+      "D": "Precisión y exactitud: la precisión mide qué tan agrupados están los resultados entre sí, la exactitud qué tan cerca están del valor verdadero"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "La precisión mide agrupamiento entre resultados, la exactitud mide cercanía al valor verdadero (D) — es posible tener alta precisión y baja exactitud o viceversa. Sensibilidad y especificidad (A) son conceptos relacionados pero distintos, de contexto de detección. Linealidad y rango (C) describen la curva de calibración, no la calidad de mediciones repetidas. Repetibilidad y reproducibilidad (B) son subtipos específicos de precisión, no el par conceptual general preguntado.",
+    "hint": "El ejemplo del arquero es la analogía clásica para esta distinción — piensa en cuál término describe 'agrupamiento' y cuál describe 'cercanía al centro'.",
+    "conexion_protocolo": "El RSD analítico del protocolo (< 15% como criterio de validez) es una medida de precisión, no de exactitud — el protocolo no puede evaluar exactitud sin un estándar certificado de referencia.",
+    "dato_extra": "Un método puede ser muy preciso pero completamente inexacto si tiene un error sistemático no detectado —por ejemplo, si el reactivo Baccou tuviera una impureza que reaccionara consistentemente con todas las muestras, las réplicas serían muy consistentes entre sí (alta precisión) pero todas estarían sesgadas en la misma dirección respecto al valor real (baja exactitud).",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": [
+      "dio_qa_018",
+      "dio_qa_019"
+    ]
+  },
+  {
+    "id": "dio_qa_004",
+    "deck": "analitica",
+    "nivel": 1,
+    "tipo": "opcion_multiple",
+    "area": "controles",
+    "pregunta": "Antes de leer la absorbancia de tu muestra real, mides la absorbancia de una preparación idéntica pero SIN el compuesto de interés —solo el resto de los reactivos e ingredientes del ensayo. Esta medición de control, que descuenta la señal de fondo generada por los propios reactivos, se llama:",
+    "opciones": {
+      "A": "Blanco de reactivo",
+      "B": "Estándar interno",
+      "C": "Réplica técnica",
+      "D": "Control positivo"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "El blanco de reactivo es exactamente esto: una preparación con todos los componentes del ensayo excepto el analito de interés, usada para medir y luego restar la señal de fondo generada por los propios reactivos. El estándar interno (B) es un compuesto de concentración conocida añadido A la muestra para corregir variabilidad del proceso, un concepto distinto. Una réplica técnica (C) es una repetición del mismo análisis sobre la misma muestra, para evaluar precisión, no para medir fondo. Un control positivo (D) es una muestra donde SÍ se espera y confirma la presencia del analito, lo opuesto conceptualmente a un blanco.",
+    "hint": "Piensa en qué preparación te permite saber 'cuánta señal habría incluso si no hubiera nada del compuesto que buscas' — esa es la definición exacta.",
+    "conexion_protocolo": "El protocolo usa el blanco de reactivo (Baccou + EtOAc sin extracto) para calcular la A430 neta, restándolo de la absorbancia bruta de cada muestra.",
+    "dato_extra": "Omitir el blanco de reactivo es uno de los errores más comunes en estudiantes nuevos en química analítica, porque sin él cualquier muestra parece tener más señal de la que realmente corresponde al compuesto de interés.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": [
+      "dio_qa_010"
+    ]
+  },
+  {
+    "id": "dio_qa_005",
+    "deck": "analitica",
+    "nivel": 1,
+    "tipo": "opcion_multiple",
+    "area": "validacion",
+    "pregunta": "Antes de confiar en los resultados de un método analítico nuevo o adaptado, se realiza un proceso formal para demostrar que el método efectivamente mide lo que dice medir, con precisión y exactitud aceptables, dentro de un rango de concentraciones definido. Este proceso completo se llama:",
+    "opciones": {
+      "A": "Calibración instrumental",
+      "B": "Validación analítica",
+      "C": "Estandarización de reactivos",
+      "D": "Control de calidad de rutina"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "La validación analítica es el proceso formal, generalmente evaluando parámetros como especificidad, linealidad, exactitud, precisión, LOD/LOQ y robustez, que demuestra que un método es adecuado para su propósito de medición previsto. La calibración instrumental (A) es un paso técnico específico del equipo, parte de la validación pero no el proceso completo. La estandarización de reactivos (C) se refiere a preparar reactivos con concentración conocida y confirmada, un componente pero no el proceso completo. El control de calidad de rutina (D) ocurre DESPUÉS de que un método ya está validado, para verificar que sigue funcionando correctamente sesión tras sesión.",
+    "hint": "Busca el término que describe el proceso COMPLETO de demostrar que un método funciona correctamente, no solo un paso técnico específico dentro de ese proceso.",
+    "conexion_protocolo": "El protocolo del semillero no puede completar una validación analítica formal para diosgenina específicamente porque carece de estándar certificado —por eso el IC se presenta como perfilaje comparativo, no como método validado de cuantificación.",
+    "dato_extra": "Las guías internacionales de validación analítica (como las de ICH para la industria farmacéutica) exigen típicamente evaluar ocho o más parámetros distintos antes de declarar un método 'validado' para uso regulatorio —un estándar mucho más exigente que lo que cualquier estudio académico exploratorio típicamente alcanza.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": [
+      "dio_qa_011"
+    ]
+  },
+  {
+    "id": "dio_qa_006",
+    "deck": "analitica",
+    "nivel": 1,
+    "tipo": "opcion_multiple",
+    "area": "variabilidad",
+    "pregunta": "Si mides el mismo tubo tres veces y obtienes valores de 0.72, 0.75 y 0.70, quieres expresar qué tan dispersos están estos tres valores entre sí, en una unidad que sea comparable sin importar la magnitud absoluta de la medición. La medida estándar para esto, expresada como porcentaje, se llama:",
+    "opciones": {
+      "A": "Error absoluto: la diferencia respecto a un valor verdadero conocido, un concepto de exactitud, no de dispersión",
+      "B": "Coeficiente de variación (RSD): la desviación estándar dividida por la media, expresada como porcentaje, midiendo dispersión relativa",
+      "C": "Sesgo sistemático: un error consistente en una dirección particular, relacionado con exactitud",
+      "D": "Factor de dilución: la proporción usada para diluir una muestra concentrada antes de medirla"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "El coeficiente de variación (RSD, B) es la desviación estándar dividida por la media, expresada como porcentaje — mide dispersión relativa comparable entre mediciones de magnitud distinta. El error absoluto (A) mide diferencia respecto a un valor verdadero conocido, concepto de exactitud. El sesgo sistemático (C) es error consistente en una dirección, también de exactitud. El factor de dilución (D) es un concepto completamente distinto.",
+    "hint": "Busca la medida que se calcula dividiendo la desviación estándar entre la media, y que se expresa típicamente como porcentaje.",
+    "conexion_protocolo": "El protocolo del semillero exige RSD analítico menor al 15% como criterio de validez de sesión —una muestra con réplicas demasiado dispersas entre sí no cumple este criterio de calidad.",
+    "dato_extra": "El RSD también se conoce como coeficiente de variación relativo, y es particularmente útil precisamente porque permite comparar la variabilidad de mediciones con magnitudes muy distintas (por ejemplo, un IC de 0.5 vs uno de 5.0) en una escala común y comparable.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": [
+      "dio_qa_017",
+      "dio_qa_019"
+    ]
+  },
+  {
+    "id": "dio_qa_007",
+    "deck": "analitica",
+    "nivel": 1,
+    "tipo": "opcion_multiple",
+    "area": "espectrofotometria",
+    "pregunta": "Un espectrofotómetro puede reportar dos medidas relacionadas pero distintas para la misma muestra: una describe qué fracción de la luz incidente LOGRA ATRAVESAR la muestra, y la otra describe cuánta luz fue ABSORBIDA (en escala logarítmica). ¿Cuál de estas dos es la que se usa directamente en la Ley de Beer-Lambert (proporcional a la concentración)?",
+    "opciones": {
+      "A": "La absorbancia, porque es la medida logarítmica directamente proporcional a la concentración según Beer-Lambert",
+      "B": "La transmitancia, porque es la medida más intuitiva y directa de cuánta luz pasó a través de la muestra",
+      "C": "Ambas son exactamente equivalentes y proporcionales a la concentración de la misma forma, sin ninguna diferencia práctica",
+      "D": "Ninguna de las dos tiene relación matemática directa con la concentración; solo la longitud de onda determina esa relación"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "La absorbancia (A) es la que se usa directamente en Beer-Lambert (A=εbc) porque su relación logarítmica con la intensidad de luz transmitida la hace directamente proporcional a la concentración del analito. La transmitancia (B) es útil e intuitiva, pero su relación con la concentración es exponencial inversa, no lineal, razón por la cual en química analítica cuantitativa casi siempre se trabaja con absorbancia. C es falso: aunque están matemáticamente relacionadas (A=-log T), su comportamiento respecto a la concentración es fundamentalmente distinto. D es falso: la longitud de onda determina QUÉ tan fuerte es la absorción de un compuesto específico (vía ε), pero no reemplaza la relación fundamental entre absorbancia y concentración.",
+    "hint": "Recuerda que la relación de Beer-Lambert (A=εbc) es lineal en absorbancia, no en transmitancia — piensa en cuál de las dos medidas usa esa ecuación directamente.",
+    "conexion_protocolo": "El protocolo del semillero lee y reporta absorbancia (A430), no transmitancia, precisamente porque es la medida que permite el cálculo lineal del índice colorimétrico.",
+    "dato_extra": "Los espectrofotómetros modernos generalmente miden la transmitancia de forma directa con el detector, y calculan internamente la absorbancia mediante la transformación logarítmica antes de mostrártela en pantalla — el usuario rara vez necesita hacer esa conversión manualmente.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": [
+      "dio_qa_009"
+    ]
+  },
+  {
+    "id": "dio_qa_008",
+    "deck": "analitica",
+    "nivel": 1,
+    "tipo": "opcion_multiple",
+    "area": "matriz",
+    "pregunta": "El extracto de ñame que el protocolo analiza no es diosgenina pura en un solvente limpio —contiene también fitoesteroles, furfurales residuales, restos de pigmentos, y otros compuestos co-extraídos. El conjunto completo de todos los componentes de la muestra, además del analito de interés, se llama en química analítica:",
+    "opciones": {
+      "A": "El estándar de referencia",
+      "B": "La matriz analítica",
+      "C": "El blanco instrumental",
+      "D": "El eluyente cromatográfico"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "La matriz analítica es el término que describe todos los componentes de una muestra distintos del analito de interés —en este caso, todo lo que co-extrae junto con la diosgenina durante el protocolo. La complejidad de la matriz es precisamente la razón por la que métodos como el Baccou pueden sufrir interferencias, ya que compuestos de la matriz (fitoesteroles) pueden reaccionar de forma similar al analito buscado. El estándar de referencia (A) es un compuesto puro de concentración conocida, lo opuesto a una matriz compleja. El blanco instrumental (C) es una medición sin muestra alguna, para verificar el propio instrumento. El eluyente cromatográfico (D) es un concepto específico de cromatografía, sin relación con este contexto colorimétrico.",
+    "hint": "Piensa en el término que describe 'todo lo demás' presente en la muestra, además del compuesto específico que estás intentando medir.",
+    "conexion_protocolo": "La complejidad de la matriz del extracto de ñame —con fitoesteroles co-extraídos— es exactamente la razón bioquímica y analítica por la que el IC del protocolo no puede considerarse específico para diosgenina sin validación adicional.",
+    "dato_extra": "El concepto de 'efecto matriz' —donde la matriz interfiere con la medición precisa del analito— es una de las razones principales por las que los métodos analíticos deben validarse específicamente en la matriz real de interés, no solo con soluciones puras del estándar en un solvente limpio.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": [
+      "dio_qa_010"
+    ]
+  },
+  {
+    "id": "dio_qa_009",
+    "deck": "analitica",
+    "nivel": 2,
+    "tipo": "opcion_multiple",
+    "area": "linealidad",
+    "pregunta": "Al construir una curva de calibración real, generalmente los puntos siguen una línea recta razonablemente bien en concentraciones bajas e intermedias, pero se desvían de la linealidad —típicamente aplanándose— en concentraciones muy altas. ¿Cuál es la razón física principal de este comportamiento, más allá de la simple 'saturación del detector'?",
+    "opciones": {
+      "A": "Las moléculas del analito interactúan entre sí a alta concentración, y hay luz parásita no absorbida, desviando el sistema del comportamiento ideal de Beer-Lambert",
+      "B": "La ley de Beer-Lambert deja de aplicar a concentraciones altas porque fue derivada solo para gases, nunca para soluciones líquidas",
+      "C": "El coeficiente de extinción molar del compuesto cambia de signo a alta concentración, invirtiendo la relación absorbancia-concentración",
+      "D": "La temperatura de la solución aumenta automáticamente a alta concentración, y ese aumento causa la desviación de linealidad"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Beer-Lambert asume moléculas independientes; a alta concentración esa independencia se rompe por interacciones intermoleculares y luz parásita (A), causando desviación de linealidad. B es históricamente falso: Beer-Lambert se aplica extensamente a soluciones líquidas. C es falso: ε es propiedad intrínseca del cromóforo, no cambia de signo. D es una fantasía sin base física real.",
+    "hint": "Piensa en qué deja de ser cierto sobre la independencia de las moléculas del analito cuando hay muchas juntas en el mismo volumen pequeño.",
+    "conexion_protocolo": "Por esto el protocolo especifica que la muestra debe leerse dentro del rango 0.05-1.20 de absorbancia, diluyendo si es necesario antes de calcular el IC.",
+    "dato_extra": "Este mismo fenómeno es la razón práctica por la que los laboratorios clínicos diluyen sistemáticamente muestras de sangre muy concentradas antes de medir glucosa o colesterol.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qa_001",
+      "dio_qa_007"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_010",
+    "deck": "analitica",
+    "nivel": 2,
+    "tipo": "abierta",
+    "area": "blancos",
+    "pregunta": "El protocolo del semillero usa DOS blancos distintos: un blanco de reactivo (Baccou + EtOAc sin extracto) y un blanco de matriz (el mismo pretratamiento y procesamiento aplicado a un control negativo como arroz blanco). Explica qué fuente de error corrige cada uno, y por qué ninguno de los dos por sí solo sería suficiente.",
+    "respuesta_modelo": "El blanco de reactivo corrige la señal de fondo generada por los propios componentes del reactivo Baccou —color residual del p-anisaldehído, posibles trazas de impurezas del reactivo, o absorción intrínseca del EtOAc— independientemente de cualquier proceso biológico o de matriz vegetal; es una corrección puramente química del sistema de reactivos. El blanco de matriz, en cambio, corrige por la señal de fondo generada específicamente por el procesamiento de material vegetal similar (arroz, elegido como control negativo de matriz porque no contiene saponinas esteroidales pero sí pasa por el mismo pretratamiento, secado, hidrólisis y extracción), capturando así interferencias que surgen del proceso completo aplicado a tejido vegetal real —como pigmentos residuales de pardeamiento, furfurales de la deshidratación de azúcares presentes en cualquier material vegetal rico en carbohidratos, o cualquier otro compuesto de matriz general que reaccione con el Baccou sin ser saponina. Ninguno de los dos blancos por sí solo sería suficiente porque corrigen fuentes de error distintas y no superpuestas: el blanco de reactivo no captura la interferencia de furfurales o pigmentos porque nunca pasó por el procesamiento completo de tejido vegetal; el blanco de matriz, aunque sí pasa por el procesamiento completo, ya tiene incorporada la señal de fondo del reactivo dentro de su propia lectura, así que usarlo solo (sin restar también el blanco de reactivo) subestimaría cuánta de esa señal viene específicamente del procesamiento de matriz vegetal en sí, mezclando ambas fuentes sin poder separarlas. La fórmula completa y correcta de A430 neta debe restar ambas contribuciones de fondo por separado para aislar limpiamente la señal atribuible específicamente al compuesto de interés en la muestra real.",
+    "hint": "Piensa en que un blanco corrige la química del reactivo por sí sola, y el otro corrige lo que le pasa a cualquier tejido vegetal similar al pasar por todo el proceso — son dos fuentes de fondo independientes que deben restarse por separado.",
+    "conexion_protocolo": "Esta es la lógica exacta detrás de por qué el protocolo mantiene ambos blancos como controles necesarios de cada sesión, no solo uno de los dos.",
+    "dato_extra": "El uso de un control negativo de matriz biológicamente relevante (como el arroz, en vez de simplemente agua o solvente puro) es una práctica de rigor analítico que muchos protocolos improvisados omiten, precisamente porque requiere pensar más allá del reactivo aislado hacia el sistema completo de matriz-más-reactivo.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qa_004",
+      "dio_qa_008"
+    ],
+    "desbloquea": [
+      "dio_qa_017"
+    ]
+  },
+  {
+    "id": "dio_qa_011",
+    "deck": "analitica",
+    "nivel": 2,
+    "tipo": "abierta",
+    "area": "indices",
+    "pregunta": "Describe con precisión qué mide el índice colorimétrico IC = A430_neta/g_DW, y enumera al menos tres cosas específicas que NO mide, aunque a veces se hable de él de forma imprecisa como si las midiera.",
+    "respuesta_modelo": "El IC mide la absorbancia neta a 430nm, generada por la reacción del reactivo de Baccou (p-anisaldehído + H₂SO₄) con cualquier compuesto de la muestra capaz de sufrir la deshidratación y condensación necesarias para formar el cromóforo coloreado, normalizada por gramo de masa seca analizada —es, estrictamente, un índice relativo de reactividad colorimétrica específica del ensayo, no una medida directa de ningún compuesto en particular. Primero, NO mide diosgenina específicamente y de forma exclusiva: cualquier compuesto estructuralmente similar con capacidad de reaccionar de forma análoga (fitoesteroles co-extraídos con grupo hidroxilo en posición equivalente) contribuye también a la señal, sin que el método pueda distinguir entre ambas fuentes. Segundo, NO mide la concentración molar absoluta de ningún compuesto, porque no existe una curva de calibración construida con un estándar puro auténtico —el número resultante solo tiene sentido como comparación relativa entre muestras procesadas de forma idéntica, no como un valor absoluto interpretable de forma aislada en unidades de concentración real. Tercero, NO mide el contenido total de saponinas de la muestra, porque es selectivo hacia compuestos con la estructura química adecuada para reaccionar con el reactivo bajo las condiciones específicas del ensayo (esteroidales predominantemente), dejando fuera cualquier saponina triterpenoidal u otros metabolitos secundarios presentes que no tengan esa reactividad particular. Cuarto (adicional), NO mide directamente el potencial farmacológico o comercial del material, que dependería de factores adicionales más allá de solo la cantidad relativa de sapogeninas esteroidales detectadas por este ensayo específico.",
+    "hint": "Piensa en tres categorías de limitación distintas: qué otros compuestos podrían contribuir a la señal (especificidad), si el número tiene sentido en unidades absolutas (calibración), y qué tan amplio es el tipo de compuestos que realmente detecta (selectividad de familia química).",
+    "conexion_protocolo": "Este ejercicio de precisión sobre qué mide y qué no mide el IC es exactamente lo que debería aparecer explícitamente en la metodología del reporte del semillero, para prevenir malinterpretaciones por parte de lectores del reporte.",
+    "dato_extra": "La confusión entre 'lo que un índice mide técnicamente' y 'lo que coloquialmente se dice que mide' es una fuente extremadamente común de sobre-interpretación en ciencia aplicada, no exclusiva de la fitoquímica de saponinas.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qa_005"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_012",
+    "deck": "analitica",
+    "nivel": 2,
+    "tipo": "opcion_multiple",
+    "area": "indice_espumante",
+    "pregunta": "El protocolo mide el índice espumante en dos condiciones distintas: IS₇ (pH natural, cercano a neutro) e IS₂ (ajustado a pH 2.0 con HCl). ¿Cuál es la razón analítica específica de medir en ambas condiciones, en vez de solo una?",
+    "opciones": {
+      "A": "Medir en dos pH permite promediar los resultados, dando un valor más preciso y con menor error que cualquiera de las mediciones individuales",
+      "B": "La comparación distingue saponinas (activas en ambos pH) de proteínas como dioscorina, que pierden actividad cerca de su punto isoeléctrico",
+      "C": "El pH ácido siempre da resultados más confiables que el pH neutro, siendo IS7 solo una medición redundante sin valor propio",
+      "D": "El ajuste a pH 2 es necesario únicamente para calibrar el pH-metro antes de cualquier otra medición del protocolo"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "La comparación diferencial (B) permite distinguir composicionalmente saponinas, que mantienen actividad tensioactiva en ambos pH, de proteínas como dioscorina, que pierden actividad cerca de su pI. A es falso: promediar dos mediciones con propósitos distintos pierde la información diferencial. C ignora el propósito comparativo del diseño. D es una fantasía sin relación con el análisis real.",
+    "hint": "Piensa en qué tipo de compuesto de la matriz pierde actividad tensioactiva específicamente a pH ácido, y por qué comparar ambas condiciones te dice algo que ninguna medición aislada podría decir.",
+    "conexion_protocolo": "Este es exactamente el fundamento analítico del índice espumante diferenciado del protocolo del semillero.",
+    "dato_extra": "Este tipo de diseño 'diferencial' —medir la misma propiedad bajo dos condiciones distintas para aislar la contribución de un componente específico— es una estrategia analítica general aplicable mucho más allá de este caso particular, común en bioquímica analítica de bajo costo.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_013",
+    "deck": "analitica",
+    "nivel": 2,
+    "tipo": "abierta",
+    "area": "fgl",
+    "pregunta": "Describe qué mide la Fracción Gravimétrica Lipofílica (FGL), cómo se obtiene metodológicamente (a diferencia del IC), y cuál es su principal limitación como índice.",
+    "respuesta_modelo": "La FGL se obtiene por maceración directa del polvo seco de ñame con DCM, SIN pasar por la etapa de hidrólisis ácida previa que sí requiere el índice colorimétrico —esta es la diferencia metodológica fundamental entre ambos índices, y es lo que los hace independientes entre sí como líneas de evidencia. Al no hidrolizar, la FGL extrae y pesa gravimétricamente TODO el material soluble en DCM presente de forma nativa en el polvo seco: esto incluye no solo saponinas parcialmente lipofílicas o fracciones de aglicona ya libre de forma natural en trazas, sino también, y de forma predominante, fitoesteroles libres, ceras cuticulares, ácidos grasos y otros lípidos neutros que naturalmente son solubles en un solvente de polaridad similar al DCM. Se mide por diferencia de masa: pesando el vial vacío, extrayendo con DCM, evaporando el solvente, y pesando de nuevo el residuo seco obtenido, expresando el resultado en mg de extracto por gramo de masa seca de polvo analizado. La limitación principal es precisamente esta falta de especificidad extrema: como no hay ninguna reacción química selectiva de por medio (a diferencia del Baccou, que al menos requiere cierta estructura química específica para reaccionar), la FGL captura indiscriminadamente CUALQUIER cosa soluble en DCM, lo cual significa que un valor alto de FGL podría reflejar mucha cantidad de ceras y fitoesteroles sin relación directa con el contenido real de saponinas o diosgenina —de ahí que Le Bot 2022 documente sobreestimaciones de hasta 93% de este tipo de método gravimétrico comparado con HPLC-ELSD como referencia más específica.",
+    "hint": "La clave de la diferencia metodológica es que la FGL NO hidroliza — trabaja directamente sobre el polvo seco sin liberar la aglicona de las saponinas glicosiladas, capturando en cambio cualquier lípido ya naturalmente soluble en DCM.",
+    "conexion_protocolo": "Esta independencia metodológica entre FGL (sin hidrólisis) e IC (con hidrólisis) es exactamente por lo que el protocolo del semillero los trata como líneas de evidencia complementarias e independientes, no redundantes.",
+    "dato_extra": "La sobreestimación de 93% documentada por Le Bot 2022 para métodos gravimétricos similares a la FGL es uno de los números más contundentes de toda la literatura revisada para ilustrar por qué la gravimetría simple, aunque barata y accesible, no debe usarse aisladamente como medida cuantitativa de saponinas específicamente.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_014",
+    "deck": "analitica",
+    "nivel": 2,
+    "tipo": "opcion_multiple",
+    "area": "hptlc",
+    "pregunta": "Lebot et al. 2019 usaron HPTLC (cromatografía en capa fina de alto rendimiento) con cuatro estándares auténticos (dioscina, gracillin, protodioscina, protogracillin), fase móvil cloroformo:metanol:agua 26:8:1, y detección a 200nm tras derivatización. ¿Qué ventaja analítica fundamental tiene este método sobre el ensayo colorimétrico Baccou del protocolo del semillero?",
+    "opciones": {
+      "A": "El HPTLC es mucho más barato de ejecutar por muestra que el ensayo Baccou, siendo esa su única ventaja real relevante",
+      "B": "El HPTLC no requiere ningún tipo de estándar de referencia para funcionar, a diferencia del Baccou que sí los necesita obligatoriamente",
+      "C": "El HPTLC con estándares identifica compuestos individuales por su posición (Rf), mientras Baccou da una sola señal colorimétrica agregada de todo lo reactivo",
+      "D": "El HPTLC es completamente insensible a interferencias de fitoesteroles, mientras el Baccou es extremadamente sensible a esa interferencia"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "La ventaja fundamental (C) es la resolución estructural: separar físicamente los compuestos antes de detectarlos permite identificar por Rf qué compuestos específicos están presentes, en vez de dar una señal agregada. A es falso: HPTLC generalmente requiere más equipo y reactivos especializados. B es falso: Lebot usó explícitamente cuatro estándares auténticos. D es una exageración sin respaldo.",
+    "hint": "Piensa en la diferencia fundamental entre un método que separa físicamente los compuestos antes de detectarlos (cromatografía) y uno que da una sola lectura agregada de todo lo que reacciona en la mezcla (colorimetría en solución).",
+    "conexion_protocolo": "Esta es la razón por la que una TLC o HPTLC complementaria, incluso simple, sería una mejora valiosa a la estrategia analítica actual del semillero si los recursos lo permiten en fases futuras.",
+    "dato_extra": "La combinación de cromatografía (separación) con detección específica (identificación) es el principio general detrás de casi todos los métodos analíticos de alta resolución en química de productos naturales, desde HPTLC hasta HPLC-MS de última generación.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_015",
+    "deck": "analitica",
+    "nivel": 2,
+    "tipo": "opcion_multiple",
+    "area": "hplc",
+    "pregunta": "Niño et al. 2007 usaron HPLC-DAD con hidrólisis ENZIMÁTICA (naringinasa) previa, en vez de hidrólisis ácida, antes de la cuantificación cromatográfica. ¿Cuál es la ventaja analítica específica de acoplar hidrólisis enzimática con detección por HPLC, en vez de hidrólisis ácida con el mismo detector?",
+    "opciones": {
+      "A": "La hidrólisis enzimática es siempre más rápida en tiempo total que la ácida, siendo esa velocidad la única ventaja relevante",
+      "B": "La hidrólisis enzimática hace innecesaria la curva de calibración con estándar de diosgenina, actuando la enzima como estándar interno",
+      "C": "El HPLC solo puede detectar compuestos liberados por hidrólisis enzimática, siendo incompatible con muestras hidrolizadas con ácido",
+      "D": "Al evitar el subproducto de degradación (dieno), produce un cromatograma más limpio, facilitando cuantificar con precisión el pico de diosgenina"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "La ventaja real (D) es que evitar la vía de degradación ácida reduce picos de subproductos interferentes cerca del tiempo de retención de diosgenina, facilitando integración limpia. A es una simplificación excesiva. B es falso: cualquier cuantificación por HPLC sigue necesitando curva de calibración con estándar auténtico, como hizo Niño 2007. C es falso: el HPLC detecta diosgenina sin importar el método de hidrólisis previo.",
+    "hint": "Piensa en qué le pasa al cromatograma —no solo al tiempo total del experimento— cuando evitas generar un subproducto de degradación adicional.",
+    "conexion_protocolo": "Esta ventaja de 'cromatograma más limpio' es relevante si el semillero considera en el futuro combinar hidrólisis enzimática con algún método cromatográfico, más allá del ensayo colorimétrico actual.",
+    "dato_extra": "En cromatografía cuantitativa, la presencia de picos vecinos mal resueltos (co-elución parcial) es una de las causas más comunes de error de cuantificación, incluso cuando el pico principal de interés parece visualmente bien definido a primera vista.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_016",
+    "deck": "analitica",
+    "nivel": 2,
+    "tipo": "abierta",
+    "area": "batch_effect",
+    "pregunta": "Explica qué es el batch effect en el contexto de la derivatización Baccou del protocolo, por qué el tiempo entre derivatizar y leer cada tubo lo introduce, y por qué la aleatorización del orden de lectura es la herramienta principal para controlarlo, en vez de simplemente eliminarlo por completo.",
+    "respuesta_modelo": "El batch effect, en este contexto específico, es la variación sistemática introducida en los resultados no por diferencias reales de composición entre las muestras, sino por diferencias en CUÁNDO y en qué orden cada tubo fue procesado dentro de una sesión de derivatización —dado que el cromóforo del reactivo Baccou tiene una cinética de formación y posterior evolución que cambia con el tiempo transcurrido desde la derivatización, si distintos grupos de muestras (por ejemplo, todas las de una especie primero, luego todas de la otra) se leen sistemáticamente en momentos distintos de esa ventana temporal, la especie leída más tarde acumula sistemáticamente más o menos evolución del cromóforo que la leída primero, generando una diferencia asociada al ORDEN de procesamiento, confundida con la diferencia real de especie que se busca medir. Es imposible eliminar completamente el batch effect en el sentido estricto, porque siempre habrá algún tiempo transcurrido entre derivatizar el primer tubo y el último de cualquier sesión —lo que sí se puede controlar es que ese tiempo transcurrido no esté sistemáticamente CORRELACIONADO con la variable de interés (especie), sino distribuido de forma aleatoria entre los grupos que se están comparando. Al aleatorizar el orden (por ejemplo, con una tabla de números aleatorios que decide en qué posición del bloque de lectura va cada tubo, mezclando D. rotundata y D. alata entre sí en vez de agruparlos), cualquier efecto residual del tiempo de procesamiento se distribuye por igual entre ambos grupos comparados, convirtiendo lo que sería un sesgo sistemático direccional en simplemente ruido adicional no direccional —que aumenta la varianza mostrada en las réplicas pero ya NO sesga sistemáticamente la comparación entre especies hacia una dirección particular.",
+    "hint": "La distinción clave es entre 'eliminar el efecto del tiempo' (imposible) y 'evitar que el efecto del tiempo esté correlacionado con la variable que te interesa comparar' (sí posible mediante aleatorización).",
+    "conexion_protocolo": "Esta es la justificación estadística completa detrás de por qué el protocolo exige un bloque único de derivatización con orden de lectura aleatorizado, registrado en la tabla T-04.",
+    "dato_extra": "La aleatorización como estrategia para convertir sesgo sistemático en ruido no direccional es uno de los principios fundacionales del diseño experimental moderno, formalizado por Ronald Fisher en los años 1920 para experimentos agrícolas, y aplicable prácticamente sin cambios a un laboratorio de fitoquímica un siglo después.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": [
+      "dio_qa_017"
+    ]
+  },
+  {
+    "id": "dio_qa_017",
+    "deck": "analitica",
+    "nivel": 2,
+    "tipo": "opcion_multiple",
+    "area": "criterios_validez",
+    "pregunta": "El protocolo define cuatro criterios de validez de sesión: ratio FEN/BLK>5, A430 blanco<0.05, A430 muestra entre 0.05-1.20, y RSD analítico<15%. ¿Qué tienen en común estos cuatro criterios, a nivel de propósito general?",
+    "opciones": {
+      "A": "Todos son requisitos exclusivamente legales impuestos por normativa de bioseguridad de laboratorio, sin relación con la calidad de los datos",
+      "B": "Los cuatro criterios son completamente redundantes entre sí, midiendo exactamente lo mismo de formas ligeramente distintas",
+      "C": "Cada uno verifica, desde un ángulo distinto, que el sistema analítico completo funcionó correctamente esa sesión antes de confiar en los resultados",
+      "D": "Solo el criterio de RSD es realmente importante; los otros tres son formalidades sin impacto real en la validez"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Los cuatro criterios (C) verifican aspectos complementarios y no redundantes: reactivo activo, ausencia de contaminación, rango lineal válido, y precisión aceptable. A es falso: son criterios de calidad analítica, no requisitos legales. B es falso: cada criterio verifica un aspecto técnico distinto. D minimiza incorrectamente la importancia de los otros tres.",
+    "hint": "Piensa en qué aspecto DISTINTO del sistema analítico verifica cada uno de los cuatro criterios —reactivo, blanco, rango de lectura, precisión— y por qué necesitas los cuatro, no solo uno.",
+    "conexion_protocolo": "Estos cuatro criterios son exactamente el checklist de calidad que el semillero debería revisar antes de aceptar los datos de cualquier sesión de derivatización como válidos para análisis posterior.",
+    "dato_extra": "Tener múltiples criterios de aceptación independientes, en vez de uno solo, es una práctica estándar de control de calidad en cualquier laboratorio analítico serio, precisamente porque distintos tipos de fallo (reactivo malo, contaminación, dilución incorrecta, técnica inconsistente) requieren indicadores distintos para detectarse.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qa_003",
+      "dio_qa_006",
+      "dio_qa_010",
+      "dio_qa_016"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_018",
+    "deck": "analitica",
+    "nivel": 2,
+    "tipo": "opcion_multiple",
+    "area": "fuentes_variabilidad",
+    "pregunta": "En el diseño del semillero (n=3 tubérculos biológicos por especie, con 3 réplicas analíticas cada uno), típicamente en fitoquímica de material vegetal fresco, ¿cuál fuente de variación domina —la diferencia entre réplicas analíticas del mismo tubérculo, o la diferencia entre tubérculos distintos de la misma especie?",
+    "opciones": {
+      "A": "La variabilidad analítica domina abrumadoramente, siendo la biológica prácticamente despreciable en cualquier estudio de material fresco",
+      "B": "Ambas fuentes de variación son matemáticamente idénticas por definición en cualquier diseño experimental biológico",
+      "C": "La pregunta no tiene sentido conceptual, porque variabilidad analítica y biológica no pueden compararse de ninguna forma",
+      "D": "La variabilidad biológica entre individuos típicamente domina sobre la analítica, reflejando diferencias reales de genotipo y microambiente"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "En fitoquímica vegetal es un patrón bien documentado que la variabilidad biológica (D) supera considerablemente a la variabilidad técnica, consistente con la variabilidad de 100 veces documentada por Niño 2007 entre tubérculos de la misma especie. A invierte el patrón típico esperado. B es matemáticamente falso sin justificación. C ignora que comparar magnitudes de distintas fuentes de varianza es estándar en análisis de componentes de varianza.",
+    "hint": "Piensa en la magnitud de variación de 100 veces documentada por Niño 2007 entre tubérculos individuales de la misma especie, comparada con la variación típicamente mucho menor de repetir el mismo análisis sobre el mismo material ya homogeneizado.",
+    "conexion_protocolo": "Esta es la razón conceptual por la que el análisis estadístico del semillero debe usar las medias biológicas (promediando las 3 réplicas analíticas de cada tubérculo primero) como unidad de comparación entre especies, no las réplicas analíticas individuales sin promediar.",
+    "dato_extra": "Este principio general —que la variabilidad biológica entre individuos suele dominar sobre la variabilidad técnica de medición— es la base conceptual del concepto de pseudoreplicación, uno de los errores estadísticos más comunes y más consecuentes en biología experimental cuando se ignora.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qa_003"
+    ],
+    "desbloquea": [
+      "dio_qa_019"
+    ]
+  },
+  {
+    "id": "dio_qa_019",
+    "deck": "analitica",
+    "nivel": 2,
+    "tipo": "abierta",
+    "area": "pseudoreplicacion",
+    "pregunta": "Explica qué es la pseudoreplicación en el contexto del diseño del semillero, y por qué tratar las 9 lecturas de A430 (3 tubérculos × 3 réplicas analíticas) de D. rotundata como si fueran 9 observaciones independientes sería un error estadístico grave.",
+    "respuesta_modelo": "La pseudoreplicación ocurre cuando múltiples mediciones que NO son estadísticamente independientes entre sí —porque provienen del mismo sujeto o unidad biológica subyacente— se tratan en el análisis como si fueran observaciones completamente independientes, inflando artificialmente el tamaño de muestra efectivo y, con ello, la confianza estadística aparente de las conclusiones. En el diseño del semillero, las 3 réplicas analíticas de un mismo tubérculo comparten absolutamente todo excepto el pequeño ruido técnico de la medición misma —son 3 alícuotas del mismo polvo homogeneizado, con la misma composición biológica real subyacente— así que no representan tres 'observaciones' independientes de variabilidad biológica, sino una sola observación biológica medida tres veces con fines de estimar precisión técnica. Si se tratan las 9 lecturas totales de D. rotundata (3 tubérculos × 3 réplicas) como si fueran 9 tubérculos biológicos distintos en un test estadístico de comparación entre especies, se está inflando artificialmente el tamaño de muestra de n=3 (biológico, real) a n=9 (pseudoreplicado, ficticio), lo cual reduce artificialmente el error estándar calculado y, por tanto, produce intervalos de confianza falsamente estrechos y valores de p falsamente pequeños —haciendo que el resultado parezca mucho más confiable estadísticamente de lo que realmente es, dado el tamaño de muestra biológico real y mucho más limitado. La solución correcta es promediar primero las 3 réplicas analíticas de cada tubérculo individual, obteniendo un único valor de IC representativo por tubérculo, y usar esas medias biológicas (n=3 por especie, el tamaño de muestra biológico real) como las unidades de observación que entran al test estadístico de comparación entre especies —exactamente como especifica correctamente el script de R del protocolo del semillero al calcular 'medias_bio' antes de la prueba estadística.",
+    "hint": "Piensa en la diferencia entre 'tres mediciones técnicas del mismo tubérculo' (que comparten toda la variabilidad biológica real, solo difieren en ruido técnico) y 'tres tubérculos biológicamente distintos' (que sí representan variabilidad biológica genuina e independiente).",
+    "conexion_protocolo": "Esto confirma que el script de R del protocolo, al promediar primero las réplicas analíticas en 'medias_bio' antes de correr cualquier test estadístico, ya está manejando correctamente este problema —una buena práctica que vale la pena mantener explícitamente al reportar los resultados.",
+    "dato_extra": "La pseudoreplicación es considerada uno de los errores estadísticos más comunes y más consecuentes en ecología y biología experimental, documentado extensamente desde el artículo clásico de Stuart Hurlbert en 1984, que sigue siendo citado como referencia estándar sobre este problema.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qa_006",
+      "dio_qa_018"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_020",
+    "deck": "analitica",
+    "nivel": 2,
+    "tipo": "abierta",
+    "area": "estandar_interno",
+    "pregunta": "Explica qué es un estándar interno en análisis cuantitativo, cómo se diferencia de un estándar externo usado en una curva de calibración, y por qué podría ser útil para el protocolo del semillero incluso sin tener un estándar de diosgenina auténtico.",
+    "respuesta_modelo": "Un estándar externo es una serie de soluciones de concentración conocida del PROPIO analito de interés, medidas por separado en el mismo instrumento para construir la curva de calibración a la que luego se comparan las muestras desconocidas —es lo que el protocolo del semillero no puede hacer, precisamente por no tener diosgenina pura disponible. Un estándar interno, en cambio, es un compuesto DISTINTO al analito de interés, de concentración conocida y constante, que se añade DIRECTAMENTE a cada muestra (incluyendo blancos y estándares si los hubiera) antes de procesarla completamente a través de todo el método analítico —su función es corregir por variabilidad del PROCESO completo (pérdidas durante extracción, evaporación, derivatización, inyección) que afecta por igual al estándar interno y al analito de interés, permitiendo normalizar la señal del analito respecto a la señal del estándar interno en vez de usar la señal absoluta sin corregir. Para el protocolo del semillero, aunque no se tenga diosgenina pura para un estándar EXTERNO (curva de calibración), sí sería posible incorporar un estándar INTERNO —por ejemplo, una cantidad fija y conocida de un esteroide accesible y económico como colesterol o β-sitosterol, añadido en la misma etapa a todas las muestras antes de la extracción— que permitiría corregir cada resultado de IC por las pérdidas específicas de esa sesión o de esa muestra particular durante el procesamiento completo, en vez de asumir que todas las muestras tuvieron exactamente la misma eficiencia de recuperación a lo largo de todo el protocolo. Esto no resolvería el problema de especificidad (seguiría sin distinguir diosgenina de fitoesteroles interferentes en el ensayo Baccou), pero sí mejoraría la precisión y comparabilidad entre sesiones al corregir por variabilidad de proceso, una mejora metodológica accesible incluso sin acceso a diosgenina pura certificada.",
+    "hint": "La diferencia clave es que el estándar externo es el MISMO compuesto que buscas, medido aparte para hacer una curva; el estándar interno es un compuesto DISTINTO, añadido directamente a cada muestra para corregir pérdidas del proceso completo.",
+    "conexion_protocolo": "Esta es una mejora metodológica concreta y accesible que el semillero podría implementar en fases futuras, sin necesitar conseguir diosgenina pura certificada, para mejorar la comparabilidad de resultados entre sesiones distintas de derivatización.",
+    "dato_extra": "El uso de estándares internos es especialmente valioso en métodos con múltiples pasos de procesamiento propensos a pérdidas variables (como el protocolo del semillero, con hidrólisis, extracción, evaporación y derivatización), precisamente porque corrige por la suma acumulada de todas esas pérdidas potenciales, no solo por la variabilidad del paso final de lectura instrumental.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qa_001"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_021",
+    "deck": "analitica",
+    "nivel": 3,
+    "tipo": "calculo",
+    "area": "calculo_ic",
+    "pregunta": "Una muestra de D. rotundata da A430_muestra=0.82, A430_blanco_reactivo=0.07, A430_blanco_matriz=0.04, con masa seca analizada de 0.115g. Calcula la A430 neta correcta y el IC resultante.",
+    "respuesta_modelo": "N/A",
+    "solucion_detallada": "1) A430 neta debe descontar ambas fuentes de fondo: A430_neta = A430_muestra - A430_blanco_reactivo - A430_blanco_matriz = 0.82 - 0.07 - 0.04 = 0.71. 2) IC = A430_neta / masa_seca = 0.71 / 0.115g = 6.17 u.a./g DW. Nota: si solo se hubiera restado el blanco de reactivo (error común), el resultado habría sido A430_neta=0.75 e IC=6.52 — una sobreestimación de aproximadamente 5.7% por no descontar también la contribución de la matriz.",
+    "hint": "Recuerda restar ambos blancos, no solo uno de ellos — el protocolo tiene dos fuentes distintas de señal de fondo que corregir.",
+    "conexion_protocolo": "Esta es la fórmula operativa exacta que se aplica en cada fila de la tabla T-04 de registro de datos del protocolo.",
+    "dato_extra": "Un error de 5.7% por omitir un blanco puede parecer pequeño, pero se acumula de forma sistemática en la misma dirección en TODAS las muestras de una sesión, lo cual puede introducir sesgo consistente en cualquier comparación entre grupos si el error no es idéntico en magnitud entre especies.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qa_010"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_022",
+    "deck": "analitica",
+    "nivel": 3,
+    "tipo": "calculo",
+    "area": "dilucion",
+    "pregunta": "Una muestra da A430=1.52, fuera del rango lineal válido (0.05-1.20). La diluyes 1:3 con EtOAc (1 parte de extracto original + 2 partes de EtOAc) y re-derivatizas, obteniendo A430=0.58 con masa seca de 0.098g. Calcula el IC corregido considerando el factor de dilución.",
+    "respuesta_modelo": "N/A",
+    "solucion_detallada": "1) IC de la muestra diluida (sin corregir): IC_diluido = 0.58 / 0.098g = 5.92 u.a./g DW. 2) Como la dilución fue 1:3 (factor de dilución = 3, ya que la concentración del cromóforo en el extracto original es 3 veces mayor que en la muestra diluida), hay que multiplicar de vuelta: IC_corregido = 5.92 × 3 = 17.75 u.a./g DW. Este es el valor que debe reportarse como IC real de la muestra.",
+    "hint": "Una dilución 1:3 significa que la concentración se redujo a un tercio — el factor multiplicador para 'devolver' el resultado a su valor original es 3, no 1/3.",
+    "conexion_protocolo": "Este es el ajuste exacto que el protocolo exige cuando una muestra excede A430>1.20 y necesita dilución para volver a la región lineal de Beer-Lambert antes de poder calcular un IC confiable.",
+    "dato_extra": "Confundir el factor de dilución (multiplicar por 3) con su inverso (dividir entre 3) es un error extremadamente común y consecuente en química analítica — siempre vale la pena hacer una verificación de sentido común comparando el resultado corregido con una estimación aproximada del valor sin diluir.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qa_009"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_023",
+    "deck": "analitica",
+    "nivel": 3,
+    "tipo": "abierta",
+    "area": "interpretacion_rsd",
+    "pregunta": "Tu triplicado analítico de una muestra de D. rotundata da un RSD de 22%, por encima del criterio de validez del 15%. Los tres valores individuales son 0.65, 0.71 y 0.94. Diagnostica la causa más probable y propón la solución.",
+    "respuesta_modelo": "Antes de calcular estadísticas descriptivas del conjunto completo, vale la pena inspeccionar visualmente los tres valores individuales: 0.65 y 0.71 están razonablemente cercanos entre sí, mientras que 0.94 se aparta notablemente de ambos. Este patrón —dos valores consistentes y uno claramente atípico— es más consistente con un error puntual en la preparación o lectura de ESE tubo específico (pipeteo impreciso, contaminación cruzada, o lectura fuera de la ventana de 5-15 minutos) que con variabilidad genuina y uniforme en el sistema completo. La solución apropiada no es simplemente promediar los tres valores tal como están, ni descartar arbitrariamente el valor atípico sin justificación documentada. El procedimiento correcto es: primero, revisar el cuaderno de registro de esa sesión para ver si hay alguna anotación de incidente asociada a ese tubo; si se encuentra una razón técnica documentada, excluir ese valor con la razón anotada explícitamente. Si no hay ninguna razón técnica documentada, la opción más honesta es repetir la réplica analítica completa para esa muestra, o como mínimo reportar el RSD alto y discutir la limitación de precisión en esa muestra específica.",
+    "hint": "Primero mira los tres números individuales, no solo el RSD agregado — busca si el patrón es 'dos consistentes y uno atípico' (sugiere error puntual) versus 'los tres dispersos por igual' (sugiere variabilidad genuina del sistema).",
+    "conexion_protocolo": "Esta es exactamente la disciplina de diagnóstico que el protocolo del semillero necesita cuando el RSD de una muestra particular excede el criterio de validez del 15%, en vez de simplemente reportar el promedio sin más análisis.",
+    "dato_extra": "Descartar un valor atípico sin justificación técnica documentada, solo porque 'no encaja bien' con los demás, es una práctica cuestionable conocida informalmente como manipulación de datos cuando se hace sistemáticamente para mejorar la apariencia estadística de los resultados.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qa_006"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_024",
+    "deck": "analitica",
+    "nivel": 3,
+    "tipo": "abierta",
+    "area": "cinetica_lectura",
+    "pregunta": "Si la absorbancia de una muestra sube de 0.65 a 0.95 entre el minuto 5 y el minuto 18 de lectura (fuera de la ventana válida de 5-15 min), ¿qué reacción química continúa ocurriendo en el tubo durante ese tiempo, y por qué esto justifica una ventana de lectura estrecha?",
+    "respuesta_modelo": "El cromóforo del reactivo Baccou se forma por una secuencia de reacciones —deshidratación catalizada por ácido seguida de condensación electrofílica con p-anisaldehído— que no se completa instantáneamente al sacar los tubos del baño de 60°C, sino que continúa evolucionando durante varios minutos mientras el sistema se enfría y el ácido concentrado sigue actuando sobre el producto ya formado. El aumento progresivo de absorbancia observado entre el minuto 5 y el 18 refleja que la reacción de formación del cromóforo, o reacciones secundarias de oxidación y polimerización adicional, siguen avanzando durante ese período, incrementando la señal medida de forma dependiente del tiempo exacto transcurrido desde el enfriamiento. Esto justifica una ventana de lectura estrecha porque, si distintas muestras de la misma sesión se leen en momentos diferentes dentro de un rango amplio y no controlado, la absorbancia medida de cada una reflejaría no solo su contenido real de compuesto reactivo, sino también cuánto tiempo específico transcurrió antes de la lectura —introduciendo una fuente de variabilidad artificial que puede confundirse fácilmente con diferencias biológicas genuinas entre especies si el orden de lectura no está aleatorizado.",
+    "hint": "Piensa en que el cromóforo no se 'congela' instantáneamente al sacar los tubos del baño — la reacción química sigue evolucionando mientras el ácido concentrado permanece en contacto con el producto.",
+    "conexion_protocolo": "Esta cinética es la razón mecanística exacta detrás de la ventana de lectura de 5-15 minutos y de la exigencia de bloques de derivatización pequeños con lectura rápida y ordenada.",
+    "dato_extra": "Este tipo de cinética de color que evoluciona con el tiempo tras la reacción principal es común en química analítica colorimétrica —el ensayo de Biuret para proteínas y varios ensayos de Folin-Ciocalteu tienen ventanas de lectura igualmente estrictas por razones mecanísticas similares.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qa_016"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_025",
+    "deck": "analitica",
+    "nivel": 3,
+    "tipo": "opcion_multiple",
+    "area": "interpretacion_cruzada",
+    "pregunta": "Un tubérculo de D. rotundata da IS₇=320mm, IS₂=15mm (ratio IS₇/IS₂≈21). ¿Qué interpretación es la más consistente con este ratio extremadamente alto, muy distinto del patrón esperado para saponinas puras (ratio cercano a 1)?",
+    "opciones": {
+      "A": "El tubérculo tiene una cantidad excepcionalmente alta de saponinas, lo que siempre se refleja en un ratio IS₇/IS₂ proporcionalmente más alto",
+      "B": "El resultado indica un error instrumental grave, ya que ningún tubérculo de Dioscorea puede mostrar un ratio tan alto en ninguna circunstancia",
+      "C": "Una fracción importante de la espuma a pH7 proviene de dioscorina u otras proteínas, que colapsan a pH2, mientras las saponinas contribuyen menos de lo que sugiere el IS₇ solo",
+      "D": "El ratio alto confirma definitivamente que este tubérculo pertenece a D. cayenensis, no a D. rotundata, sin importar la identificación morfológica previa"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Un ratio IS₇/IS₂ muy por encima de 1 (C) es exactamente el patrón esperado cuando una fracción importante de la actividad espumante a pH neutro proviene de proteínas como dioscorina, que pierden actividad tensioactiva cerca de su punto isoeléctrico al bajar a pH2. A invierte la lógica: un ratio cercano a 1 es lo esperado para saponinas puras dominantes. B rechaza sin justificación un resultado plausible. D es una inferencia taxonómica sin ninguna base.",
+    "hint": "Recuerda que un ratio cercano a 1 indica dominancia de saponinas (pH-independientes), mientras un ratio muy alejado de 1 sugiere contribución significativa de un componente pH-dependiente como proteínas.",
+    "conexion_protocolo": "Esta interpretación es exactamente el tipo de análisis que el protocolo espera al reportar e interpretar el índice espumante diferenciado, más allá de solo mirar los valores absolutos por separado.",
+    "dato_extra": "Un ratio IS₇/IS₂ extremadamente alto en una muestra particular podría ser una señal interesante para investigar más a fondo la composición proteica de ese tubérculo específico, si el semillero decide en el futuro caracterizar contenido de dioscorina de forma más directa.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qa_012"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_026",
+    "deck": "analitica",
+    "nivel": 3,
+    "tipo": "abierta",
+    "area": "fgl_interpretacion",
+    "pregunta": "Una muestra da FGL=9.2 mg/g DW (relativamente alto), pero el mismo tubérculo da IC Baccou=0.06, muy cercano al blanco. ¿Qué contiene probablemente esa fracción gravimétrica que no son saponinas esteroidales?",
+    "respuesta_modelo": "Dado que la FGL se obtiene por maceración directa con DCM sin hidrólisis previa, y no involucra ninguna reacción química selectiva, captura indiscriminadamente cualquier compuesto lipofílico naturalmente soluble en DCM presente en el polvo seco —esto incluye, de forma muy probable en este caso donde el IC específico de sapogeninas esteroidales es bajo, una combinación de fitoesteroles libres (que reaccionan mucho más débilmente que la diosgenina con el Baccou), ceras cuticulares del tubérculo, ácidos grasos libres y sus ésteres, y posiblemente pigmentos liposolubles como carotenoides si están presentes en cantidad detectable. La combinación de FGL alto con IC bajo es exactamente el patrón que ilustra por qué estos dos índices son necesarios como líneas de evidencia independientes: si solo se hubiera medido FGL, se podría concluir erróneamente que el tubérculo tiene mucho contenido lipofílico de interés, cuando en realidad ese contenido parece estar compuesto mayoritariamente por compuestos distintos a las sapogeninas esteroidales específicas que el Baccou detecta selectivamente. Este patrón refuerza la importancia de no usar la FGL aislada como proxy de saponinas o diosgenina, precisamente el tipo de sobreestimación documentada por Le Bot 2022.",
+    "hint": "Piensa en qué tipo de compuestos son solubles en DCM PERO no reaccionan fuertemente con el reactivo Baccou específico para sapogeninas esteroidales — ceras, fitoesteroles libres, ácidos grasos son buenos candidatos.",
+    "conexion_protocolo": "Este patrón de discrepancia entre FGL e IC es exactamente el tipo de resultado que justifica la estrategia de convergencia de tres índices independientes del protocolo, en vez de confiar en uno solo.",
+    "dato_extra": "La sobreestimación de hasta 93% documentada por Le Bot 2022 para métodos gravimétricos similares a la FGL es uno de los datos más contundentes de toda la revisión de literatura para ilustrar por qué la gravimetría simple, aunque accesible, no debe interpretarse como medida cuantitativa de saponinas específicamente sin evidencia adicional convergente.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qa_013"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_027",
+    "deck": "analitica",
+    "nivel": 3,
+    "tipo": "calculo",
+    "area": "loq",
+    "pregunta": "Calcula el límite de cuantificación (LOQ) aproximado del ensayo Baccou, dado que la desviación estándar del blanco (σ_blanco) es 0.0035 unidades de absorbancia, y la pendiente de una curva de calibración hipotética con un estándar sustituto es 0.0048 abs·mL/µg. Usa el criterio convencional de LOQ = 10×σ_blanco/pendiente.",
+    "respuesta_modelo": "N/A",
+    "solucion_detallada": "1) Criterio convencional: LOQ = 10 × σ_blanco / pendiente. 2) Sustituyendo valores: LOQ = 10 × 0.0035 / 0.0048 = 0.035/0.0048 = 7.29 µg/mL. 3) Interpretación: con este sistema hipotético de calibración (usando un estándar sustituto, ya que no hay diosgenina pura disponible), el ensayo podría cuantificar de forma confiable concentraciones del compuesto reactivo por encima de aproximadamente 7.3 µg/mL en el extracto final antes de derivatizar. Este cálculo usa un estándar sustituto, no diosgenina auténtica, así que el LOQ resultante es una aproximación general, no un LOQ validado específicamente para diosgenina.",
+    "hint": "Aplica la fórmula directamente: multiplica la desviación estándar del blanco por 10, y divide entre la pendiente de la curva de calibración.",
+    "conexion_protocolo": "Este tipo de cálculo aproximado, aunque no sea una validación formal por falta de estándar auténtico, aporta información útil sobre la sensibilidad general del sistema analítico del protocolo.",
+    "dato_extra": "El criterio de 10×σ_blanco/pendiente para el LOQ (y 3×σ_blanco/pendiente para el LOD) es una convención ampliamente usada en química analítica, aunque existen otras definiciones estadísticas alternativas según la guía o normativa específica que se siga.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qa_002"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_028",
+    "deck": "analitica",
+    "nivel": 3,
+    "tipo": "calculo",
+    "area": "tamano_muestra",
+    "pregunta": "Usando una fórmula simplificada de tamaño de muestra para un t-test de dos grupos (n≈16×(σ/δ)² por grupo, donde δ es la diferencia mínima detectable y σ es la desviación estándar esperada), estima cuántas réplicas biológicas por especie necesitarías para detectar con buen poder una diferencia de IC de 1.0 u.a./g DW entre especies, si la desviación estándar biológica esperada es σ=1.2.",
+    "respuesta_modelo": "N/A",
+    "solucion_detallada": "1) Aplicando la fórmula simplificada: n ≈ 16 × (σ/δ)² = 16 × (1.2/1.0)² = 16 × 1.44 = 23.04. 2) Redondeando hacia arriba: se necesitarían aproximadamente 23-24 réplicas biológicas POR ESPECIE para detectar con buen poder estadístico (~80%) una diferencia de esta magnitud, dado ese nivel de variabilidad biológica esperada. 3) Comparación con el diseño actual: el semillero usa n=3 por especie, muy por debajo de las ~23 necesarias según esta estimación —consistente con la conclusión de que el diseño actual solo tiene poder adecuado para detectar diferencias MUY grandes (D≥6 según De Winter 2013), no diferencias moderadas como la de este ejercicio (δ=1.0 con σ=1.2 corresponde a D=δ/σ≈0.83, mucho menor que 6).",
+    "hint": "Aplica la fórmula directamente sustituyendo los valores dados, y luego compara el resultado con el n=3 real del diseño del semillero para poner en contexto la limitación de poder estadístico.",
+    "conexion_protocolo": "Este cálculo cuantifica exactamente la brecha entre el tamaño de muestra que el diseño actual del semillero tiene (n=3) y el que necesitaría para detectar diferencias de magnitud moderada con confianza estadística convencional.",
+    "dato_extra": "Este tipo de cálculo de tamaño de muestra debería hacerse idealmente ANTES de diseñar un experimento (análisis de poder a priori), no después de recolectar los datos — hacerlo retrospectivamente es útil para entender limitaciones pero no cambia el diseño ya ejecutado.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qa_018"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_029",
+    "deck": "analitica",
+    "nivel": 3,
+    "tipo": "opcion_multiple",
+    "area": "convergencia_metodos",
+    "pregunta": "Si corres el método Le Bot 2022 (600nm, detecta esteroidales + triterpenoidales) y el Baccou clásico (430nm, selectivo esteroidales) sobre el mismo extracto de D. rotundata, y obtienes una razón Le Bot/Baccou=1.7, ¿qué tipo de compuestos explican mejor esa diferencia?",
+    "opciones": {
+      "A": "Un error experimental sistemático en uno de los dos métodos, ya que ambos deberían dar exactamente el mismo resultado numérico si se ejecutaron correctamente",
+      "B": "Saponinas triterpenoidales presentes en el extracto además de las esteroidales, detectadas por Le Bot pero no (o débilmente) por el Baccou selectivo hacia esteroidales",
+      "C": "Un error de calibración del espectrofotómetro específicamente a 600nm, que sistemáticamente sobreestima cualquier lectura en esa longitud de onda",
+      "D": "La razón de 1.7 es matemáticamente imposible de obtener con estos dos métodos bajo cualquier circunstancia real, indicando que los datos deben descartarse sin más análisis"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Dado que Le Bot 2022 fue diseñado específicamente para detectar tanto saponinas esteroidales como triterpenoidales con el mismo coeficiente molar, mientras el Baccou clásico es más selectivo hacia esteroidales, una razón Le Bot/Baccou>1 (B) es consistente con presencia de saponinas triterpenoidales adicionales en el extracto, no capturadas eficientemente por el Baccou. A y D rechazan sin justificación un resultado perfectamente plausible dado el diseño diferencial conocido de ambos métodos. C inventa una fuente de error específica sin ninguna base técnica real.",
+    "hint": "Recuerda la diferencia de diseño entre ambos métodos: uno es selectivo hacia esteroidales (Baccou), el otro detecta ambas familias con el mismo coeficiente (Le Bot) — piensa en qué tipo de compuesto explicaría que el segundo dé una señal más alta.",
+    "conexion_protocolo": "Correr ambos métodos en paralelo sobre las mismas muestras sería una forma valiosa de obtener información composicional adicional si el semillero logra implementar el método Le Bot 2022 como complemento del Baccou.",
+    "dato_extra": "Este tipo de comparación entre métodos con selectividad diferencial conocida es una estrategia analítica poderosa para inferir composición sin necesidad de cromatografía completa —una forma de deconvolución aproximada usando solo dos mediciones colorimétricas distintas.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_030",
+    "deck": "analitica",
+    "nivel": 3,
+    "tipo": "opcion_multiple",
+    "area": "hidrolisis_cromatografia",
+    "pregunta": "Si el semillero decidiera implementar HPLC con hidrólisis ácida (en vez de la hidrólisis enzimática de Niño 2007), ¿qué cambio esperarías en el cromatograma comparado con usar hidrólisis enzimática, además de la posible presencia de picos adicionales de dienos de degradación?",
+    "opciones": {
+      "A": "El tiempo de retención (tR) de la diosgenina cambiaría completamente según qué tipo de hidrólisis se use, apareciendo en una posición distinta del cromatograma",
+      "B": "El HPLC sería completamente incapaz de detectar cualquier señal si la hidrólisis previa fue ácida en vez de enzimática, sin importar las condiciones usadas",
+      "C": "La hidrólisis ácida haría innecesaria cualquier columna cromatográfica, ya que el ácido residual actuaría como fase estacionaria improvisada",
+      "D": "El tiempo de retención no debería cambiar significativamente, pero el área del pico y la limpieza del cromatograma podrían verse afectadas por subproductos adicionales"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "El tiempo de retención (tR) es una propiedad de la interacción entre la molécula y la fase estacionaria de la columna —no depende de cómo se liberó la molécula previamente (D). Lo que sí cambiaría es la limpieza del cromatograma por subproductos de dieno. A confunde identidad de retención con proceso de liberación previo. B es una afirmación sin base técnica. C es una fantasía sin sentido cromatográfico.",
+    "hint": "Piensa en que el tiempo de retención es una propiedad de la molécula EN LA COLUMNA, no del proceso previo que la liberó — pero SÍ pueden aparecer picos vecinos adicionales de subproductos.",
+    "conexion_protocolo": "Esta distinción es relevante si el semillero considera implementar HPLC en el futuro, para entender qué aspectos del cromatograma cambiarían y cuáles no según el método de hidrólisis elegido.",
+    "dato_extra": "Confundir 'qué compuesto es' (definido por su tR bajo condiciones fijas) con 'cómo se generó ese compuesto' es un error conceptual común en estudiantes nuevos en cromatografía, pero son dos preguntas completamente independientes.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qa_015"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_031",
+    "deck": "analitica",
+    "nivel": 3,
+    "tipo": "abierta",
+    "area": "spike_recovery",
+    "pregunta": "Diseña un experimento de adición estándar (spike-recovery) simple usando un esteroide sustituto accesible (no diosgenina pura), para verificar aproximadamente si el protocolo del semillero recupera de forma razonable un compuesto de estructura similar a través de todo el flujo de trabajo.",
+    "respuesta_modelo": "Diseño: seleccionar un esteroide accesible y económico con reactividad esperada similar a la diosgenina frente al reactivo Baccou (por ejemplo, colesterol o β-sitosterol, ambos con grupo -OH en posición estructuralmente análoga a C3 de la diosgenina). Preparar tres grupos de muestras: (1) polvo de D. rotundata sin adición, (2) el mismo polvo con una cantidad conocida y pesada con precisión del esteroide sustituto añadida ANTES de iniciar la hidrólisis, y (3) el esteroide sustituto puro procesado solo, sin matriz de ñame, a través del mismo protocolo completo, como referencia de recuperación máxima teórica sin interferencia de matriz. Procesar los tres grupos en paralelo a través de todo el protocolo. Calcular la recuperación aparente comparando la señal de muestra+spike menos muestra sola, contra el A430 esperado del spike solo procesado sin matriz, ajustado por la masa del esteroide añadido. Si la recuperación aparente es sustancialmente menor al 100% de lo esperado del spike solo, eso indicaría pérdidas significativas atribuibles a la presencia de la matriz vegetal —información valiosa sobre la eficiencia global del método, con la limitación importante de que el esteroide sustituto no es diosgenina exactamente y su comportamiento a través del protocolo podría diferir en algún grado.",
+    "hint": "El diseño necesita tres grupos comparativos: matriz sola, matriz con el compuesto añadido, y el compuesto añadido solo sin matriz — para poder calcular una recuperación aproximada aislando el efecto específico de la matriz vegetal.",
+    "conexion_protocolo": "Este experimento de recuperación aproximada, aunque limitado por usar un sustituto en vez de diosgenina auténtica, sería una mejora de rigor metodológico accesible sin necesidad de conseguir estándar certificado de diosgenina.",
+    "dato_extra": "El experimento de spike-recovery es una de las herramientas más básicas y ampliamente usadas en validación de métodos analíticos precisamente porque no requiere el estándar del analito exacto en todos los casos —usar un sustituto estructuralmente similar aporta información parcial valiosa cuando el estándar auténtico no está disponible.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qa_020"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_032",
+    "deck": "analitica",
+    "nivel": 3,
+    "tipo": "opcion_multiple",
+    "area": "coeficiente_molar",
+    "pregunta": "Le Bot et al. 2022 reportan un coeficiente de extinción molar UNIFORME de 2707±109 L·mol⁻¹·cm⁻¹ para su método a 600nm, aplicable tanto a saponinas esteroidales como triterpenoidales. ¿Por qué esta uniformidad de coeficiente es una ventaja analítica práctica importante, más allá de la simple curiosidad química?",
+    "opciones": {
+      "A": "Permite cuantificar el contenido total de saponinas usando cualquier estándar de saponina disponible comercialmente, ya que el mismo coeficiente aplica a toda la familia de compuestos con esa reactividad",
+      "B": "Elimina por completo la necesidad de cualquier tipo de blanco de reactivo o blanco de matriz en el método, simplificando considerablemente el protocolo experimental",
+      "C": "Hace innecesaria la ventana de tiempo de lectura después de la derivatización, ya que el cromóforo con coeficiente uniforme es estable indefinidamente sin cambios",
+      "D": "Garantiza que el método nunca podrá sufrir interferencia de ningún compuesto de matriz, independientemente de su estructura química"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "La ventaja práctica central (A) es que un coeficiente molar uniforme entre familias de saponinas significa que, para estimar contenido TOTAL de saponinas, no es indispensable tener el estándar exacto del compuesto de interés —cualquier saponina disponible comercialmente puede servir para construir una curva de calibración aplicable a toda la familia. B, C y D son afirmaciones sin relación lógica con la propiedad específica de uniformidad de coeficiente molar.",
+    "hint": "Piensa específicamente en qué te permite hacer un coeficiente molar IGUAL para distintos compuestos de la misma familia general, en términos de qué estándar necesitarías tener disponible.",
+    "conexion_protocolo": "Esta propiedad específica del método Le Bot es directamente relevante para el semillero, ya que carece de estándar de diosgenina — si tuviera acceso a cualquier otro estándar de saponina, podría potencialmente cuantificar contenido total de saponinas usando este método.",
+    "dato_extra": "Esta característica de coeficiente molar uniforme entre compuestos estructuralmente relacionados es poco común en química analítica —la mayoría de métodos colorimétricos tienen coeficientes distintos para cada compuesto específico, haciendo que Le Bot 2022 sea metodológicamente notable precisamente por esta propiedad.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_033",
+    "deck": "analitica",
+    "nivel": 3,
+    "tipo": "abierta",
+    "area": "verificacion_solventes",
+    "pregunta": "Explica cómo la corrección del ranking de solubilidad de diosgenina de Chen 2012 (acetato de etilo, no ácido acético, como el solvente de mayor solubilidad) ilustra la importancia de verificar terminología química al citar literatura en inglés, más allá de este caso específico.",
+    "respuesta_modelo": "El término 'acetic ether' usado por Chen et al. 2012 es una denominación histórica en inglés para el acetato de etilo, un uso terminológico que sobrevive en química de origen británico o en literatura más antigua, pero que puede confundirse fácilmente con 'acetic acid' (ácido acético) si se traduce o interpreta sin verificar el contexto —son compuestos químicamente muy distintos: el acetato de etilo es un éster de polaridad moderada, ideal para disolver compuestos orgánicos lipofílicos como esteroides, mientras el ácido acético es un ácido carboxílico de polaridad considerablemente mayor. Verificar la Tabla 1 del artículo original (que lista 'acetic ether' como reactivo AR comprado por separado del ácido acético, con su propia pureza especificada) permitió confirmar que efectivamente se trataba de acetato de etilo. Esta verificación ilustra un principio más general y transferible: cuando se trabaja con literatura científica en un idioma distinto al materno, o de distintas épocas o tradiciones nacionales de nomenclatura química, los nombres de compuestos pueden tener sinónimos históricos o regionales no siempre obvios desde una traducción literal o desde snippets de búsqueda que muestran solo fragmentos sin contexto completo. La disciplina de verificar contra el texto completo del artículo original —en vez de confiar en resúmenes automáticos o snippets— es exactamente la práctica que evitó que este error terminológico se propagara a las tarjetas de estudio del semillero.",
+    "hint": "Piensa en la diferencia real entre acetato de etilo (éster, apolar-moderado) y ácido acético (ácido carboxílico, muy polar), y en por qué confundirlos cambiaría completamente la interpretación del ranking de solubilidad.",
+    "conexion_protocolo": "Esta misma disciplina de verificación es la que se aplicó sistemáticamente a lo largo de toda la reconstrucción de los decks del semillero, resultando en el documento de hechos verificados que ancla ahora todas las tarjetas generadas.",
+    "dato_extra": "Este tipo de falso amigo terminológico entre idiomas o entre épocas de una misma lengua es un riesgo real y documentado en revisión de literatura científica internacional, no exclusivo de la química.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_034",
+    "deck": "analitica",
+    "nivel": 4,
+    "tipo": "abierta",
+    "area": "validez_sin_estandar",
+    "pregunta": "Evalúa si el IC es un indicador analíticamente válido para detectar diferencias reales entre especies, cuando el semillero no tiene estándar certificado de diosgenina, considerando tanto el riesgo de falsos positivos como el de falsos negativos.",
+    "respuesta_modelo": "El IC puede ser un indicador válido de DIFERENCIAS RELATIVAS entre muestras procesadas de forma idéntica, incluso sin estándar certificado, porque la ausencia de calibración absoluta no impide comparar señales bajo condiciones controladas y consistentes —el argumento de validez aquí no depende de conocer la concentración exacta de diosgenina, sino de que el mismo protocolo aplicado a distintas muestras produzca una señal comparable y proporcional al contenido relativo del compuesto reactivo. Sin embargo, existen riesgos reales en ambas direcciones. Riesgo de falso positivo: si una especie co-extrae sistemáticamente más fitoesteroles interferentes que otra (por razones no relacionadas con diosgenina, sino con otras diferencias de composición vegetal), el IC podría mostrar una diferencia real entre especies que refleje esa interferencia diferencial, no diferencia genuina de diosgenina —un IC más alto en D. rotundata podría reflejar parcialmente mayor contenido de fitoesteroles co-extraídos, no solo mayor diosgenina. Riesgo de falso negativo: si una especie tiene diosgenina genuina pero en una matriz que dificulta su extracción eficiente (por ejemplo, mayor contenido de fibra que atrapa el compuesto durante la hidrólisis), el IC podría subestimar sistemáticamente su contenido real, generando una diferencia aparentemente menor de la real entre especies. Mitigación parcial de ambos riesgos: la convergencia con los otros dos índices (IS, FGL), cada uno con perfiles de interferencia distintos, reduce (sin eliminar) la probabilidad de que los tres índices coincidan en la misma dirección por la misma fuente de sesgo sistemático no relacionada con diosgenina real. La validez del IC como indicador de diferencias es, por tanto, condicional y probabilística, no absoluta —razonablemente defendible para perfilaje comparativo preliminar, pero requiere reconocimiento explícito de estos riesgos en cualquier conclusión reportada.",
+    "hint": "Evalúa en dos direcciones separadas: ¿qué pasaría si el IC muestra diferencia pero no hay diferencia real de diosgenina? y ¿qué pasaría si hay diferencia real pero el IC no la detecta?",
+    "conexion_protocolo": "Este análisis de riesgo bidireccional es exactamente lo que debería sustentar cualquier afirmación de 'diferencia detectada' en el reporte final del semillero, en vez de presentar el IC como una medida infalible.",
+    "dato_extra": "La distinción entre falsos positivos y falsos negativos, y la evaluación de cuál es más probable o más costoso en un contexto específico, es un marco de análisis de riesgo transferible a prácticamente cualquier método de diagnóstico o detección, no exclusivo de la química analítica.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qa_011"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_035",
+    "deck": "analitica",
+    "nivel": 4,
+    "tipo": "caso_problema",
+    "area": "diagnostico_saturacion",
+    "pregunta": "Todas tus muestras de D. rotundata dan A430 por encima de 1.20, incluso después de diluir 1:2 (siguen por encima de 0.9). ¿Qué diagnóstico harías, y qué acción correctiva tomarías?",
+    "respuesta_modelo": "Que TODAS las muestras de una especie, no solo una particular, estén sistemáticamente fuera del rango lineal incluso tras una dilución moderada, sugiere un problema sistemático de la sesión o del lote de material, no un error aislado de una sola muestra. Primera hipótesis a descartar: la dilución 1:2 puede ser insuficiente si el contenido real de D. rotundata es consistentemente alto en este lote particular —la solución más directa es simplemente aplicar una dilución mayor (por ejemplo 1:5 o 1:10) y repetir la derivatización, verificando que el A430 resultante caiga dentro del rango válido de 0.05-1.20 antes de calcular el IC corregido con el factor de dilución apropiado. Segunda hipótesis: si incluso diluciones considerablemente mayores siguen dando señales altas de forma inesperada, vale la pena verificar si el reactivo de Baccou fue preparado con una concentración de p-anisaldehído mayor a la especificada (error de preparación que inflaría la señal de todas las muestras uniformemente), comparando contra el comportamiento del blanco de reactivo de esa misma sesión —si el blanco también está fuera de su rango esperado (<0.05), eso confirmaría un problema de preparación del reactivo en sí, no de las muestras. Tercera consideración: si el material de D. rotundata de este lote específico proviene de una fuente particularmente rica (posiblemente relacionado con la variabilidad intraespecífica de hasta 100 veces documentada por Niño 2007), simplemente ajustar el protocolo de dilución estándar para futuras sesiones con este tipo de material podría ser la solución permanente, en vez de tratar cada sesión como un problema aislado a resolver caso por caso.",
+    "hint": "Distingue entre 'esta muestra específica tiene un problema' y 'todas las muestras de esta sesión o de esta especie tienen el mismo problema' — el patrón sistemático apunta hacia dilución insuficiente o problema de reactivo, no error individual.",
+    "conexion_protocolo": "Este diagnóstico sistemático evita el error de simplemente re-diluir sin verificar la causa raíz, lo cual podría hacer perder tiempo de laboratorio repitiendo el mismo error de dilución insuficiente en múltiples rondas.",
+    "dato_extra": "Cuando un problema afecta a TODAS las muestras de un grupo de forma consistente, la causa casi siempre está en algo compartido por ese grupo (el reactivo, la dilución estándar, o características genuinas del material), no en errores individuales aleatorios de cada muestra por separado.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qa_022"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_036",
+    "deck": "analitica",
+    "nivel": 4,
+    "tipo": "abierta",
+    "area": "limitaciones_is",
+    "pregunta": "Evalúa las limitaciones del índice espumante (IS) como proxy de contenido de saponinas, sintetizando lo aprendido de Goral 2021 (correlación débil con contenido real medido por UPLC-MS) y considerando cuándo el IS debería usarse y cuándo no.",
+    "respuesta_modelo": "Las limitaciones documentadas del IS son sustanciales pero no lo invalidan completamente para el propósito específico con que el protocolo lo usa. Goral et al. 2021 encontraron que la actividad de superficie de varios extractos vegetales no correlacionaba fuertemente con el contenido de saponinas medido por un método cuantitativo independiente (UPLC-MS), atribuyendo la actividad tensioactiva observada, en parte, a componentes no-saponínicos de la matriz —esto significa que usar el IS como medida CUANTITATIVA AISLADA del contenido de saponinas, especialmente entre especies vegetales muy distintas con composiciones de matriz potencialmente muy diferentes, sería metodológicamente débil. Sin embargo, el protocolo del semillero no usa el IS de esta forma aislada e ingenua: lo usa DIFERENCIADO por pH (IS₇ vs IS₂) específicamente para intentar distinguir la contribución proteica de la contribución de saponinas —un diseño más sofisticado que el simple 'medir espuma y asumir que es saponina' que critica Goral. Además, lo usa como UNA de tres líneas de evidencia convergentes, no como medida única y suficiente. El IS debería usarse: como indicador cualitativo-comparativo dentro de un mismo tipo de matriz vegetal relativamente similar (comparando D. rotundata vs D. alata, ambas Dioscorea, en vez de comparando entre familias de plantas muy distintas donde la composición de matriz podría variar mucho más), y siempre en conjunto con otros índices, nunca aisladamente para afirmar contenido cuantitativo de saponinas. El IS NO debería usarse: como medida cuantitativa absoluta de ningún compuesto específico, ni como evidencia única y suficiente para cualquier conclusión sobre contenido de saponinas sin corroboración de al menos un índice adicional independiente.",
+    "hint": "Distingue entre 'el IS es completamente inútil' (falso, según el diseño diferenciado y complementario del protocolo) y 'el IS puede usarse como medida cuantitativa aislada de saponinas entre cualquier tipo de planta' (también falso, según Goral).",
+    "conexion_protocolo": "Esta síntesis es exactamente la posición balanceada que el protocolo del semillero ya adopta implícitamente con su diseño de tres índices convergentes, y que debería hacerse explícita en la discusión metodológica del reporte.",
+    "dato_extra": "El estudio de Goral 2021 comparó plantas de familias taxonómicas muy distintas (avena, castaña, jabonera, soya, quinoa) —una comparación mucho más heterogénea en composición de matriz que la comparación del semillero entre dos especies del mismo género Dioscorea, lo cual podría hacer que la limitación documentada por Goral sea algo menos severa para el caso específico del semillero, aunque sigue siendo una limitación real a reconocer.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_037",
+    "deck": "analitica",
+    "nivel": 4,
+    "tipo": "caso_problema",
+    "area": "diagnostico_blanco",
+    "pregunta": "El blanco de reactivo de una sesión da A430=0.18, muy por encima del criterio de validez (<0.05). ¿Qué podría estar contaminando el reactivo, y cómo lo reprepararías correctamente?",
+    "respuesta_modelo": "Un blanco de reactivo elevado indica que el propio sistema de reactivos (p-anisaldehído + EtOAc + H₂SO₄, sin extracto de muestra) está generando señal a 430nm por sí mismo, más allá del fondo esperado y normal. Las causas más probables, en orden de plausibilidad: primero, contaminación cruzada del EtOAc usado —si el mismo frasco de EtOAc se usó previamente para reconstituir extractos de muestras reales sin limpiar adecuadamente el material de vidrio o sin usar EtOAc fresco específicamente para el blanco, trazas de compuesto reactivo de muestras anteriores podrían contaminar el blanco. Segundo, degradación o envejecimiento del p-anisaldehído —este reactivo puede oxidarse parcialmente con el tiempo y la exposición a luz o aire, generando productos de descomposición coloreados incluso sin reaccionar con ningún analito; si el frasco de p-anisaldehído lleva tiempo abierto o mal almacenado, esto es una causa plausible. Tercero, error de proporción en la preparación —si accidentalmente se usó más p-anisaldehído o menos EtOAc de lo especificado en la proporción 0.5:50:1, la concentración efectiva del reactivo colorante sería mayor de lo esperado, generando más color de fondo incluso sin analito presente. La repreparación correcta: usar EtOAc fresco directamente de un frasco no usado previamente para reconstitución de muestras (o al menos verificado como limpio), verificar la fecha de apertura y condiciones de almacenamiento del p-anisaldehído (idealmente en refrigeración y protegido de luz, reemplazando si lleva mucho tiempo abierto), y medir cuidadosamente las proporciones exactas 0.5:50:1 con material volumétrico calibrado, preparando un blanco de prueba INMEDIATAMENTE después de la preparación del nuevo lote de reactivo, antes de proceder con cualquier muestra real, para confirmar que el blanco esta vez sí cumple el criterio de <0.05 antes de continuar con la sesión completa.",
+    "hint": "Piensa en las tres fuentes más probables de un fondo elevado en un reactivo que no debería tener color: contaminación cruzada de solvente, degradación de un reactivo específico por el tiempo, o error simple de proporción en la preparación.",
+    "conexion_protocolo": "Este protocolo de diagnóstico y repreparación es exactamente lo que el semillero debería seguir cada vez que el criterio de validez del blanco de reactivo no se cumpla, en vez de simplemente proceder con la sesión ignorando el criterio.",
+    "dato_extra": "Verificar el blanco INMEDIATAMENTE después de repreparar el reactivo, antes de comprometer muestras reales a la sesión, es una práctica de control de calidad que ahorra tiempo y material valioso comparado con descubrir el problema después de haber procesado todas las muestras de esa sesión.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qa_004"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_038",
+    "deck": "analitica",
+    "nivel": 4,
+    "tipo": "diseno_experimental",
+    "area": "validacion_minima",
+    "pregunta": "Diseña el plan de validación mínima —no la validación formal completa, imposible sin estándar— que el semillero podría implementar realísticamente para el método Baccou en su contexto específico, priorizando lo más importante primero.",
+    "respuesta_modelo": "Priorizando por relación costo-beneficio, en orden de implementación recomendada: primero (más barato, más urgente), formalizar los cuatro criterios de validez de sesión ya identificados en el protocolo (ratio FEN/BLK>5, blanco<0.05, rango 0.05-1.20, RSD<15%) como un checklist obligatorio antes de aceptar CUALQUIER dato de una sesión, documentado explícitamente en cada sesión en vez de verificado informalmente. Segundo, establecer el control positivo de fenogreco como una muestra rutinaria en TODA sesión de derivatización (no solo ocasionalmente), permitiendo construir una serie temporal del IC de fenogreco a lo largo de múltiples sesiones —si ese valor se mantiene razonablemente estable sesión tras sesión, eso demuestra reproducibilidad del método en el tiempo, un componente clave de validación aunque no sea exactitud absoluta. Tercero, implementar el experimento de spike-recovery con un esteroide sustituto accesible (colesterol o β-sitosterol), aunque sea una sola vez de forma exploratoria, para tener al menos una estimación aproximada de la eficiencia de recuperación del protocolo completo. Cuarto, si los recursos lo permiten en algún punto, una validación cruzada puntual con un método más específico (TLC simple, o colaboración externa para HPLC) en 2-3 muestras representativas del rango de valores observados (una muestra de IC alto, una de IC bajo, una intermedia), para verificar que la especificidad del Baccou no está distorsionando gravemente la interpretación en los extremos del rango. Este plan de cuatro pasos, ejecutable con recursos modestos y sin necesidad de estándar certificado, no constituye una validación analítica formal en el sentido regulatorio estricto, pero eleva sustancialmente la credibilidad y defendibilidad de los resultados del semillero comparado con simplemente aplicar el protocolo sin ninguna de estas verificaciones adicionales.",
+    "hint": "Ordena las acciones por relación costo-beneficio: empieza con lo que ya tienes pero necesitas formalizar (los 4 criterios), sigue con lo que es barato de añadir (control positivo rutinario), y termina con lo más costoso (validación cruzada externa).",
+    "conexion_protocolo": "Este plan priorizado de cuatro pasos es un roadmap concreto y accionable para elevar el rigor metodológico del semillero de forma incremental, sin necesitar todos los recursos de golpe.",
+    "dato_extra": "La validación analítica formal completa (siguiendo guías como ICH Q2) es un estándar diseñado para la industria farmacéutica regulada, con recursos y plazos muy distintos a los de un semillero universitario de pregrado —el objetivo realista aquí es maximizar credibilidad dentro de las restricciones reales de recursos, no replicar un estándar industrial completo.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qa_031"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_039",
+    "deck": "analitica",
+    "nivel": 4,
+    "tipo": "abierta",
+    "area": "poder_estadistico_n3",
+    "pregunta": "Evalúa si n=3 réplicas biológicas por especie es suficiente para comparar D. rotundata vs D. alata con el test estadístico apropiado (t-test, según la corrección ya identificada), considerando específicamente el tipo de diferencia esperada según Lebot 2019.",
+    "respuesta_modelo": "Como se estableció en la reconstrucción del deck de fisicoquímica, De Winter 2013 demuestra que n=3 por grupo en diseño no pareado solo alcanza poder estadístico aceptable (80%) con un tamaño de efecto extremadamente grande (D≥6). La pregunta clave para el semillero es si la diferencia esperada entre D. rotundata y D. alata, según Lebot 2019, es de esta magnitud extrema. Dado que Lebot reporta ausencia TOTAL (no solo baja, sino consistentemente indetectable en 208 accesiones) en D. alata frente a una media de 17.44 mg/g en D. rotundata, la distribución esperada de D. alata estaría esencialmente concentrada en o cerca del límite de detección, mientras la de D. rotundata estaría centrada considerablemente por encima de cero —una diferencia categórica (presencia vs. ausencia) más que una diferencia de grado entre dos poblaciones que se solapan. Este tipo de diferencia categórica SÍ podría producir un tamaño de efecto compatible con D≥6, haciendo que n=3 sea potencialmente suficiente ESPECÍFICAMENTE para esta comparación particular. Sin embargo, esta expectativa depende completamente de que el patrón de Lebot se replique en el material colombiano del semillero —si en cambio el material colombiano sigue más el patrón sugerido por Hata 2003 (presencia parcial en ambas especies, diferencia de grado en vez de categórica), el tamaño de efecto real sería mucho menor, y n=3 sería claramente insuficiente para detectar esa diferencia más sutil con confianza estadística. La conclusión es condicional: n=3 podría ser adecuado SI la hipótesis de ausencia categórica de Lebot aplica al material del semillero, pero sería claramente insuficiente si aplica el patrón más sutil sugerido por Hata —una ambigüedad que solo los propios datos del semillero, una vez generados, podrán resolver retrospectivamente evaluando el tamaño de efecto observado.",
+    "hint": "Conecta dos piezas de conocimiento ya establecidas: el poder estadístico de n=3 depende del tamaño de efecto (De Winter 2013), y el tamaño de efecto esperado depende de si el patrón real es 'ausencia total' (Lebot) o 'presencia parcial' (Hata) — la respuesta correcta reconoce esta dependencia condicional, no da un sí o no absoluto.",
+    "conexion_protocolo": "Esta evaluación condicional debería aparecer explícitamente en la sección de limitaciones del reporte del semillero, reconociendo que la adecuación de n=3 depende de una hipótesis (ausencia categórica) que el propio estudio busca poner a prueba.",
+    "dato_extra": "Esta situación —donde la adecuación del diseño experimental depende de la propia hipótesis que se está probando— es una tensión metodológica interesante y no poco común en investigación exploratoria con recursos limitados, que solo se resuelve completamente después de observar los datos reales.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": false,
+    "prerequisito": [
+      "dio_qa_028"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_040",
+    "deck": "analitica",
+    "nivel": 4,
+    "tipo": "abierta",
+    "area": "comparacion_metodos",
+    "pregunta": "Compara Baccou, HPTLC (Lebot) y HPLC-DAD (Niño) en cuanto a cuándo cada uno es el método más adecuado, considerando específicamente las restricciones reales de recursos de un semillero universitario de pregrado colombiano.",
+    "respuesta_modelo": "El Baccou es el método más adecuado para la Fase 1 actual del semillero: perfilaje comparativo rápido y económico entre múltiples muestras (n=3 biológicas × 2 especies × réplicas analíticas ya representa 18+ derivatizaciones), sin necesitar estándar auténtico costoso, con el trade-off aceptado de menor especificidad hacia diosgenina específicamente frente a otros esteroides con reactividad similar. Es la opción correcta cuando el objetivo es 'screening amplio y barato' más que 'identificación estructural precisa'. El HPTLC de Lebot sería el siguiente paso lógico si el semillero logra acceso, aunque sea puntual, a placas de sílice, cámara de desarrollo, y al menos algunos estándares de referencia (dioscina, gracillin, o sustitutos parciales como fenogreco procesado) —su costo por muestra es mayor que el Baccou pero considerablemente menor que HPLC, y aporta resolución estructural (separación de compuestos individuales por Rf) que el Baccou no puede dar. Sería el método adecuado para una segunda fase de confirmación estructural sobre un subconjunto reducido de muestras más prometedoras (por ejemplo, las de IC más alto de cada especie), no para el screening inicial completo por su mayor costo relativo. El HPLC-DAD de Niño es el método más costoso y con mayor exigencia de equipo especializado (columna cromatográfica, bomba de alta presión, detector DAD) que un semillero de pregrado probablemente no posee internamente, requiriendo colaboración externa con un laboratorio equipado —sería el método ideal para una validación cuantitativa final y rigurosa, pero solo justificable económicamente para un número reducido de muestras clave (posiblemente solo 2-3, las más representativas o las de mayor interés científico, como candidatas a resolver la controversia D. alata), no para analizar el conjunto completo de muestras del estudio. La estrategia general recomendada es exactamente esta cascada de costo creciente y especificidad creciente: Baccou para todo, HPTLC para un subconjunto, HPLC solo para los casos más críticos con acceso a colaboración externa.",
+    "hint": "Organiza la comparación en una cascada de costo-especificidad creciente: barato y amplio (Baccou) para todo el screening, intermedio (HPTLC) para confirmación de un subconjunto, caro y específico (HPLC) solo para los casos más críticos.",
+    "conexion_protocolo": "Esta cascada de métodos por costo-especificidad es exactamente la estrategia de investigación escalonada que el semillero debería seguir a medida que sus recursos y colaboraciones externas se expandan en fases futuras.",
+    "dato_extra": "Esta estrategia de 'método barato para todo, método caro solo para lo más prometedor' es la misma lógica de embudo (funnel) usada en programas de descubrimiento de fármacos, donde miles de compuestos se filtran con ensayos baratos antes de que solo unos pocos candidatos avancen a caracterización costosa y detallada.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qa_014",
+      "dio_qa_015"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_041",
+    "deck": "analitica",
+    "nivel": 4,
+    "tipo": "abierta",
+    "area": "correccion_batch",
+    "pregunta": "Evalúa si el batch effect en el ensayo Baccou puede corregirse matemáticamente después de los hechos (por ejemplo, con un modelo lineal que incluya el orden de lectura como covariable), o si esto invalida irremediablemente los datos afectados.",
+    "respuesta_modelo": "La corrección matemática retrospectiva del batch effect, mediante un modelo estadístico que incluya explícitamente el orden de lectura (o el tiempo transcurrido) como covariable —como el modelo lm(IC ~ read_order + species) mencionado en el script de R del protocolo—, es posible y útil, pero tiene limitaciones importantes que deben reconocerse. Es posible porque, si el efecto del tiempo sobre la absorbancia sigue una relación razonablemente sistemática y consistente (por ejemplo, aproximadamente lineal dentro del rango de tiempos observado), incluir esa variable en el modelo permite estimar y remover estadísticamente su contribución a la variación total, aislando mejor el efecto de la especie una vez controlado por el momento de lectura. Sin embargo, esta corrección NO es equivalente a haber prevenido el batch effect mediante buen diseño experimental (aleatorización) desde el principio, por varias razones: primero, la corrección matemática asume que conoces la forma funcional correcta de la relación entre tiempo y absorbancia (lineal, cuadrática, u otra), lo cual introduce un supuesto adicional que podría estar equivocado; segundo, si el orden de lectura estuvo sistemáticamente correlacionado con la especie (por ejemplo, si todas las D. rotundata se leyeron antes que todas las D. alata, sin aleatorización), el modelo estadístico tiene dificultad severa para separar el efecto del tiempo del efecto de la especie porque ambas variables están casi perfectamente confundidas (colinealidad), haciendo la corrección matemáticamente inestable o directamente inválida. La corrección funciona razonablemente bien cuando el orden SÍ estuvo aleatorizado (como especifica el protocolo), sirviendo como una capa adicional de control estadístico sobre datos ya razonablemente bien diseñados —pero no es un sustituto mágico para datos donde la aleatorización falló o no se aplicó, en cuyo caso la única solución honesta es reconocer la limitación explícitamente o repetir la sesión con diseño correcto.",
+    "hint": "La clave está en si el orden de lectura estuvo o no correlacionado con la variable de interés (especie) — si SÍ aleatorizaste, la corrección matemática es un refuerzo útil; si NO aleatorizaste, la corrección matemática tiene serios problemas de colinealidad.",
+    "conexion_protocolo": "Esto confirma que la aleatorización del orden de lectura, ya especificada en el protocolo, no es opcional ni reemplazable completamente por corrección estadística posterior — ambas estrategias son complementarias, no sustitutas una de la otra.",
+    "dato_extra": "El problema de colinealidad entre una variable de interés (especie) y una variable de confusión (tiempo de lectura) cuando no hay aleatorización es uno de los problemas más fundamentales y menos solucionables retrospectivamente en estadística aplicada — la prevención por diseño experimental es siempre preferible a la corrección posterior.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qa_016"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_042",
+    "deck": "analitica",
+    "nivel": 4,
+    "tipo": "diseno_experimental",
+    "area": "control_filtro",
+    "pregunta": "Diseña un control de calidad simple para verificar si el filtro de café (blanqueado o no) usado en la filtración del hidrolizado introduce interferentes detectables a 430nm, resolviendo la ambigüedad que quedó abierta en la literatura sobre este tema específico.",
+    "respuesta_modelo": "Diseño: preparar dos matraces con exactamente la misma composición —Solución A (H₂SO₄ 2N en iPrOH 70:30) sin ningún polvo de ñame, simplemente el solvente puro—, sometidos al mismo reflujo de 4h que el protocolo estándar aplicaría a una muestra real, para simular las condiciones de reacción sin la variable de interés (el compuesto vegetal). Filtrar uno de estos dos 'blancos de reflujo' con papel Whatman No.4 estándar (control de referencia) y el otro con un filtro de café específicamente del tipo que el semillero usaría en la práctica (idealmente probar tanto un filtro blanqueado como uno sin blanquear, en dos matraces adicionales, para tener las tres condiciones comparadas: Whatman, filtro café blanqueado, filtro café natural). Continuar cada uno de estos tres 'blancos filtrados' a través del resto del protocolo completo (neutralización, extracción, evaporación, derivatización, lectura) exactamente como si fueran muestras reales, y comparar la A430 resultante entre los tres. Si el filtro de café (blanqueado o natural) introduce algún interferente detectable, la A430 de esos blancos debería ser sistemáticamente mayor que la del blanco filtrado con Whatman, más allá de lo que se explicaría por variabilidad aleatoria entre réplicas. Este control es directo y resuelve empíricamente, para el sistema específico del semillero, la ambigüedad que quedó abierta en la literatura general (donde no se encontró evidencia directa ni a favor ni en contra específicamente para filtros de café en ácido caliente) —es un experimento de 20-30 minutos adicionales de laboratorio que da una respuesta definitiva y específica al contexto real del protocolo, en vez de depender de literatura indirecta sobre sistemas distintos.",
+    "hint": "El diseño necesita un 'blanco de reflujo' (solvente puro, sin muestra vegetal, pero sometido al mismo tratamiento térmico y ácido) filtrado con cada tipo de filtro a comparar, para aislar específicamente si el filtro en sí introduce señal, sin la variable adicional de la muestra real.",
+    "conexion_protocolo": "Este experimento resuelve directamente, con evidencia propia del sistema exacto del semillero, una pregunta que la literatura general no pudo responder con certeza durante la revisión bibliográfica.",
+    "dato_extra": "Cuando la literatura general no da una respuesta clara para un sistema específico (como en este caso, filtro de café en ácido caliente concentrado, un escenario poco estudiado directamente), un experimento de control simple y rápido, diseñado específicamente para la pregunta exacta, es frecuentemente más eficiente que seguir buscando en la literatura una respuesta que quizás no exista publicada.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": false,
+    "prerequisito": [],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_043",
+    "deck": "analitica",
+    "nivel": 4,
+    "tipo": "diseno_experimental",
+    "area": "logistica_lectura",
+    "pregunta": "Tienes 6 muestras para derivatizar y leer, pero el espectrofotómetro disponible solo permite leer de a dos tubos a la vez, y el tiempo total entre la primera y la última lectura terminaría siendo de 40 minutos —mucho más allá de la ventana válida de 15 minutos post-enfriamiento. Diseña una estrategia logística para minimizar el batch effect bajo esta restricción de equipo.",
+    "respuesta_modelo": "La restricción del instrumento (solo 2 tubos a la vez) es real y no se puede eliminar, pero se puede compensar con una estrategia de escalonamiento de la derivatización misma, en vez de derivatizar los 6 tubos simultáneamente y luego intentar leerlos todos dentro de una ventana que el instrumento no permite cumplir. Estrategia: en vez de iniciar la derivatización de los 6 tubos al mismo tiempo, escalonar el INICIO de la derivatización en pares, con un desfase de tiempo calculado para que cada par esté listo para leer justo cuando el espectrofotómetro esté disponible para ese par específico. Concretamente: iniciar la derivatización (llevar al baño de 60°C) del primer par de tubos en el tiempo t=0; iniciar el segundo par en t=X minutos después (donde X es aproximadamente el tiempo que toma leer el par anterior más un margen); iniciar el tercer par en t=2X. De esta forma, cada par completa sus 20 minutos de derivatización y llega a su ventana de lectura de 5-15 minutos post-enfriamiento en secuencia, coincidiendo con cuando el instrumento está disponible para ese par específico, en vez de que todos compitan simultáneamente por el mismo instrumento limitado. Crucialmente, la asignación de qué muestras van en qué par debe seguir siendo ALEATORIA respecto a la variable de interés (especie) —no agrupar todas las D. rotundata en los primeros pares y D. alata en los últimos, sino mezclar aleatoriamente qué especie va en cada par escalonado, para que el efecto residual del momento de derivatización (que ahora sí puede controlarse mejor dentro de la ventana válida) no esté sistemáticamente correlacionado con la especie que se está comparando.",
+    "hint": "En vez de derivatizar todo junto y competir por el instrumento limitado, escalona el INICIO de la derivatización en pares, sincronizando cada par para que esté listo justo cuando el instrumento esté disponible — y mantén la asignación aleatoria de especies a cada par.",
+    "conexion_protocolo": "Esta estrategia de escalonamiento sincronizado permite al semillero trabajar dentro de las limitaciones reales de su equipo disponible sin sacrificar el control de calidad de la ventana de lectura ni la aleatorización necesaria para evitar batch effect.",
+    "dato_extra": "Este tipo de escalonamiento sincronizado con restricciones de equipo es un problema de logística experimental muy común en laboratorios con recursos limitados, y resolver este tipo de restricciones creativamente, sin sacrificar rigor metodológico, es una habilidad práctica tan importante como el conocimiento químico en sí.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qa_024"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_044",
+    "deck": "analitica",
+    "nivel": 4,
+    "tipo": "abierta",
+    "area": "convergencia_triangulacion",
+    "pregunta": "Evalúa la estrategia de convergencia de tres índices (IC + IS + FGL) del semillero: enumera al menos tres combinaciones posibles de resultados entre los tres índices, y qué interpretación distinta correspondería a cada una.",
+    "respuesta_modelo": "Combinación 1 — Convergencia total positiva: IC alto, IS alto (particularmente IS₂ alto, indicando contribución pH-independiente), y FGL alto. Esta combinación es la evidencia más robusta posible de contenido genuino de saponinas esteroidales, ya que tres líneas de evidencia con mecanismos y limitaciones distintas coinciden en la misma dirección —la probabilidad de que las tres coincidan por coincidencia de sesgos no relacionados es relativamente baja. Combinación 2 — Divergencia FGL-alto/IC-bajo: como se analizó en una tarjeta anterior, esta combinación sugiere que el contenido lipofílico detectado por FGL corresponde mayoritariamente a compuestos no-esteroidales (ceras, fitoesteroles libres) en vez de sapogeninas esteroidales específicas —FGL sobreestima, IC es la medida más confiable en este caso particular. Combinación 3 — Divergencia IS-alto/IC-bajo: como se analizó también en una tarjeta anterior, sugiere contribución proteica dominante (dioscorina) a la espuma, con contenido real de saponinas esteroidales menor de lo que el IS aislado sugeriría —de nuevo, el IC sería la medida más confiable de esteroidales específicamente en este escenario. Combinación 4 — Convergencia total negativa (los tres cercanos a sus respectivos blancos o valores mínimos esperados): evidencia razonablemente sólida de ausencia genuina del compuesto de interés, consistente con lo esperado para D. alata según Lebot 2019 —aunque, como se discutió extensamente, siempre queda la posibilidad de extracción ineficiente en vez de ausencia real, que debe descartarse con controles adicionales antes de concluir ausencia con confianza. Combinación 5 — Resultados mixtos sin patrón claro (por ejemplo, IC intermedio, IS alto, FGL bajo, sin ninguna combinación clara de las anteriores): esta es la situación más difícil de interpretar, y honestamente debería reportarse como resultado ambiguo que requiere investigación adicional (posiblemente TLC o HPLC puntual), en vez de forzar una interpretación definitiva que los datos no respaldan claramente.",
+    "hint": "Para cada combinación, pregúntate qué mecanismo bioquímico o de interferencia explicaría esa combinación específica de resultados, no solo si son 'altos' o 'bajos' de forma aislada.",
+    "conexion_protocolo": "Esta matriz de interpretación de combinaciones posibles es exactamente la guía de decisión que el protocolo del semillero necesita para interpretar sistemáticamente sus propios resultados, más allá de mirar cada índice por separado sin conexión entre ellos.",
+    "dato_extra": "Construir explícitamente una matriz de interpretación de combinaciones posibles ANTES de tener los datos reales (como se hace en este ejercicio) es una buena práctica de diseño experimental, porque evita el riesgo de interpretar los resultados de forma sesgada o ad-hoc después de verlos, ajustando la narrativa a lo que ya se obtuvo.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qa_025",
+      "dio_qa_026"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_045",
+    "deck": "analitica",
+    "nivel": 4,
+    "tipo": "abierta",
+    "area": "estadistica_pretratamiento",
+    "pregunta": "Evalúa si la comparación entre los dos polvos del semillero (con y sin antipardeamiento) es estadísticamente interpretable dado el mismo diseño de n=3, y qué tamaño de efecto esperarías para ESTA comparación específica, distinta de la comparación entre especies.",
+    "respuesta_modelo": "A diferencia de la comparación entre especies (donde, según lo analizado, la diferencia esperada según Lebot podría ser categórica y por tanto de tamaño de efecto muy grande), la comparación entre los dos tratamientos de antipardeamiento del mismo material biológico es de naturaleza fundamentalmente distinta y probablemente de tamaño de efecto mucho más modesto. Aquí no se está comparando presencia vs. ausencia de un compuesto, sino el efecto de un pretratamiento sobre la preservación o pérdida parcial del mismo compuesto ya presente en el material —un efecto de grado, no categórico. Basándose en el mecanismo de Egwim (interferencia mixta: inhibición parcial de PPO más autooxidación no-enzimática del ascórbico), es plausible que la diferencia real de IC entre ambos tratamientos sea de magnitud pequeña a moderada, no de la magnitud extrema necesaria para que n=3 tenga poder adecuado. Esto significa que, a diferencia de la comparación entre especies (que podría estar razonablemente bien servida por n=3 SI el patrón de Lebot aplica), la comparación entre tratamientos de antipardeamiento probablemente SÍ está subdimensionada con n=3, y cualquier diferencia observada (significativa o no) entre los dos polvos del semillero debería interpretarse con considerablemente más cautela que la comparación principal entre especies. Esto tiene una implicación práctica importante: si el semillero observa una diferencia aparente entre los dos tratamientos con n=3, no debería presentarla con el mismo nivel de confianza que la comparación entre especies, precisamente porque la naturaleza del efecto esperado es distinta (de grado vs. categórica) y el diseño actual está mejor equipado para detectar diferencias categóricas grandes que diferencias de grado más sutiles.",
+    "hint": "Distingue el TIPO de diferencia esperada en cada comparación: entre especies podría ser categórica (presencia vs. ausencia, efecto grande), mientras entre tratamientos de antipardeamiento es más probablemente de grado (preservación parcial vs. pérdida parcial, efecto más pequeño) — y el poder de n=3 depende fuertemente de esa distinción.",
+    "conexion_protocolo": "Esta distinción debería llevar al semillero a reportar la comparación entre especies con más confianza que la comparación entre tratamientos de antipardeamiento, tratando esta última explícitamente como exploratoria y preliminar en el reporte final.",
+    "dato_extra": "Un mismo diseño experimental (mismo n, mismo test estadístico) puede ser adecuado para una comparación dentro de un estudio y claramente insuficiente para otra comparación dentro del MISMO estudio, dependiendo del tamaño de efecto esperado específico de cada pregunta — una sutileza que a menudo se pasa por alto cuando se evalúa la 'adecuación' de un diseño de forma genérica sin especificar para qué comparación exacta.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": false,
+    "prerequisito": [
+      "dio_qa_039"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_046",
+    "deck": "analitica",
+    "nivel": 5,
+    "tipo": "diseno_experimental",
+    "area": "validacion_completa",
+    "pregunta": "Diseña desde cero la validación analítica más completa posible del método Baccou para el contexto del semillero, usando únicamente recursos que razonablemente podría tener la UIS, sin estándar certificado de diosgenina.",
+    "respuesta_modelo": "Un plan de validación completo dentro de las restricciones reales incluiría, organizado por parámetro de validación: (1) Especificidad — correr el ensayo Baccou sobre fenogreco (control positivo con diosgenina conocida por literatura) y sobre arroz (control negativo de matriz), estableciendo el rango esperado de señal para 'presencia clara' vs 'ausencia'; complementar con Liebermann-Burchard como método de detección alternativo sobre las mismas muestras, para verificar consistencia de la señal esteroidal detectada por dos mecanismos químicos distintos. (2) Precisión — triplicados analíticos en cada muestra (ya implementado), calculando RSD sistemáticamente y estableciendo un umbral de aceptación documentado (15% como ya especifica el protocolo), además de repetir la sesión completa de una misma muestra representativa en al menos dos días distintos para evaluar precisión intermedia (reproducibilidad entre sesiones), no solo repetibilidad dentro de una sesión. (3) Linealidad aproximada — aunque sin estándar de diosgenina, construir una curva con diluciones seriadas conocidas de un extracto de fenogreco de concentración relativa conocida, para verificar que el sistema responde linealmente en el rango de trabajo esperado. (4) Robustez — variar deliberadamente parámetros del protocolo dentro de rangos pequeños y razonables (por ejemplo, tiempo de derivatización 18 vs 20 vs 22 minutos, temperatura de baño 58 vs 60 vs 62°C) para verificar que pequeñas desviaciones operativas normales no cambian dramáticamente el resultado, dando confianza en que el método es razonablemente tolerante a variación operativa normal entre distintos estudiantes ejecutando el protocolo. (5) Recuperación aproximada — el experimento de spike-recovery con esteroide sustituto ya diseñado en una tarjeta anterior. (6) Estabilidad — verificar que los extractos reconstituidos mantienen su comportamiento durante el tiempo de almacenamiento especificado (7 días a -20°C según el protocolo), derivatizando la misma muestra en día 1 y en día 7 para comparar resultados. Documentar todos estos experimentos formalmente, incluso si no alcanzan el rigor de una validación regulatoria completa, constituye la mejor aproximación razonable dentro de las restricciones reales de recursos de un semillero de pregrado.",
+    "hint": "Organiza el plan por los parámetros estándar de validación analítica (especificidad, precisión, linealidad, robustez, recuperación, estabilidad), adaptando cada uno a lo que es realmente posible sin estándar certificado.",
+    "conexion_protocolo": "Este es el plan de validación más ambicioso y completo que el semillero podría ejecutar, sirviendo como meta aspiracional hacia la cual ir implementando piezas individuales según los recursos lo permitan en cada fase.",
+    "dato_extra": "Ningún estudio académico de pregrado con recursos limitados alcanza típicamente el nivel completo de validación regulatoria industrial —el valor de este ejercicio es identificar qué piezas SÍ son alcanzables y priorizarlas, no sentirse obligado a completar las seis dimensiones simultáneamente.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qa_038"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_047",
+    "deck": "analitica",
+    "nivel": 5,
+    "tipo": "abierta",
+    "area": "analisis_para_publicacion",
+    "pregunta": "Propón el análisis estadístico completo, con todas sus piezas, que el semillero debería ejecutar y reportar para que la comparación IC(D. rotundata) vs IC(D. alata) con n=3 sea presentable de forma rigurosa y defendible en un contexto de publicación o sustentación.",
+    "respuesta_modelo": "El análisis estadístico completo debería incluir, en este orden de presentación: primero, estadística descriptiva completa por especie —media, desviación estándar, RSD, y los tres valores individuales de cada réplica biológica (no solo el promedio), presentados en una tabla clara que permita al lector evaluar por sí mismo la dispersión de los datos. Segundo, verificación de supuestos —aunque con n=3 la verificación formal de normalidad tiene poder muy limitado, al menos reportar si los datos parecen razonablemente simétricos o si hay algún valor claramente atípico dentro de cada grupo, siendo transparente sobre esta limitación en vez de omitirla. Tercero, el test de comparación principal —t-test de dos muestras (Welch, asumiendo posible heterogeneidad de varianzas entre especies salvo evidencia de lo contrario), con el p-valor reportado junto a, no en lugar de, el tamaño de efecto. Cuarto, el tamaño de efecto explícito —Cohen's D calculado y reportado numéricamente, con su intervalo de confianza si es calculable, permitiendo al lector evaluar la magnitud práctica de la diferencia más allá de la significancia binaria del p-valor. Quinto, intervalo de confianza de la diferencia de medias —complementario al p-valor, comunica tanto dirección como magnitud con su incertidumbre asociada de forma más informativa que un solo número de p-valor. Sexto, análisis de convergencia entre los tres índices —reportar si IS y FGL muestran el mismo patrón direccional que IC, como evidencia adicional de robustez del hallazgo principal más allá de un solo índice aislado. Séptimo, y crucial, una discusión explícita de limitaciones estadísticas —reconociendo el tamaño de muestra pequeño, citando la literatura metodológica (Fay & Proschan 2010, De Winter 2013) que justifica la elección del t-test sobre pruebas de rango, y siendo honesto sobre las condiciones bajo las cuales n=3 es o no adecuado para el tamaño de efecto esperado específicamente en esta comparación.",
+    "hint": "Organiza el análisis en capas: descripción de los datos crudos, verificación de supuestos, test principal, tamaño de efecto e intervalo de confianza (no solo p-valor), convergencia entre índices, y honestidad explícita sobre limitaciones.",
+    "conexion_protocolo": "Este es el análisis estadístico completo que debería reemplazar la versión simplificada del script de R original del protocolo, incorporando todas las correcciones metodológicas identificadas durante esta reconstrucción de decks.",
+    "dato_extra": "La diferencia entre un análisis estadístico 'técnicamente correcto pero mínimo' (solo el test y el p-valor) y uno 'completo y defendible' (todas las siete capas descritas) es frecuentemente lo que distingue un trabajo que un revisor de journal o de tesis acepta sin objeciones mayores de uno que genera rondas adicionales de correcciones solicitadas.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qa_039"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_048",
+    "deck": "analitica",
+    "nivel": 5,
+    "tipo": "abierta",
+    "area": "cuarto_indice",
+    "pregunta": "Si pudieras agregar UN cuarto índice analítico a la estrategia del semillero (más allá de IC, IS y FGL) usando recursos razonablemente accesibles en la UIS, ¿cuál elegirías y por qué maximizaría el valor agregado de información sobre los tres ya existentes?",
+    "respuesta_modelo": "El candidato más valioso sería una TLC simple (no necesariamente HPTLC de alto rendimiento, sino cromatografía en capa fina convencional con placas de sílice comerciales estándar), por una razón específica de complementariedad: los tres índices actuales (IC, IS, FGL) son todos mediciones AGREGADAS —dan un solo número que representa la suma de todo lo que reacciona o contribuye a esa propiedad particular en la muestra, sin ninguna capacidad de resolución estructural que permita distinguir CUÁNTOS compuestos distintos están presentes o si su patrón es consistente entre réplicas. La TLC, en cambio, aporta una dimensión de información cualitativamente distinta: visualizar directamente cuántas bandas (compuestos separados) hay en el extracto, comparar el patrón de bandas entre especies, y evaluar si ese patrón es consistente entre réplicas biológicas de la misma especie —información que ningún índice numérico agregado puede dar, sin importar cuántos índices numéricos adicionales se agreguen. Esto es particularmente valioso para la pregunta específica más incierta del proyecto (la controversia D. alata): si D. alata muestra IC bajo pero se observa AL MENOS UNA banda visible por TLC con Rf consistente con alguna saponina conocida, eso sería evidencia cualitativa directa de presencia composicional, distinta y complementaria a cualquier valor numérico de IC cercano al blanco. La TLC tiene además la ventaja práctica de ser considerablemente más barata que HPLC pero aportar información estructural que ningún ensayo colorimétrico puede dar, siendo accesible con equipo básico de laboratorio (placas comerciales, cámara de desarrollo simple, el mismo reactivo Baccou ya disponible para revelado). Frente a otras opciones consideradas y descartadas: un cuarto índice colorimétrico distinto (como Liebermann-Burchard) aportaría relativamente poca información nueva por seguir siendo una medida agregada sin resolución estructural, similar en naturaleza a los tres ya existentes.",
+    "hint": "Piensa en qué TIPO de información los tres índices actuales NO pueden dar en absoluto, sin importar cuántos números adicionales se calculen — resolución estructural (cuántos compuestos distintos hay) es la dimensión ausente.",
+    "conexion_protocolo": "Esta recomendación de TLC como cuarto índice se conecta directamente con los diseños experimentales de HPTLC ya propuestos en tarjetas anteriores del deck de bioquímica, confirmando la convergencia de ambas líneas de análisis hacia la misma prioridad de mejora metodológica.",
+    "dato_extra": "La complementariedad entre medidas 'agregadas' (un solo número que resume toda la muestra) y medidas 'resueltas' (que separan y distinguen componentes individuales) es un principio general en análisis de datos y en química analítica, aplicable mucho más allá de este caso específico de saponinas.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qa_044"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_049",
+    "deck": "analitica",
+    "nivel": 5,
+    "tipo": "abierta",
+    "area": "seccion_metodologia",
+    "pregunta": "Escribe la sección de 'Análisis estadístico y criterios de validez' (aproximadamente 200 palabras) que debería aparecer en el reporte de Fase 1 del semillero, incorporando todas las correcciones estadísticas identificadas durante esta reconstrucción.",
+    "respuesta_modelo": "Análisis estadístico y criterios de validez: Las comparaciones entre especies (D. rotundata vs. D. alata) se realizaron mediante prueba t de dos muestras (Welch, asumiendo posible heterogeneidad de varianzas), utilizando como unidad de análisis la media de las tres réplicas analíticas por tubérculo biológico, evitando así pseudoreplicación. Se optó por t-test en lugar de pruebas de rango no paramétricas (como Wilcoxon-Mann-Whitney), siguiendo la recomendación metodológica de Fay & Proschan (2010) y De Winter (2013), quienes demuestran que las pruebas de rango exactas requieren un mínimo de cuatro observaciones por grupo para tener alguna posibilidad de rechazar la hipótesis nula, mientras el t-test es válido con muestras tan pequeñas como n=2 por grupo si el tamaño de efecto esperado es suficientemente grande. Se reporta el tamaño de efecto (Cohen's D) junto al valor de p en todas las comparaciones, reconociendo que el diseño con n=3 réplicas biológicas por especie tiene poder estadístico adecuado (80%) únicamente para detectar diferencias de magnitud considerable (D≥6 en diseño no pareado), consistente con la diferencia categórica (presencia vs. ausencia total) reportada previamente en la literatura internacional para estas especies. Cada sesión analítica se consideró válida únicamente si cumplía simultáneamente cuatro criterios: ratio de absorbancia control positivo/blanco superior a 5, absorbancia de blanco inferior a 0.05, absorbancia de muestra dentro del rango lineal 0.05-1.20, y coeficiente de variación analítico inferior al 15%.",
+    "hint": "Estructura el párrafo en el orden que un revisor esperaría: qué test se usó y por qué, qué limitación de poder estadístico se reconoce, y qué criterios de calidad de sesión se aplicaron — todo con las citas metodológicas apropiadas.",
+    "conexion_protocolo": "Este párrafo, tal como está escrito, es directamente insertable en el reporte de Fase 1 del semillero, incorporando literalmente las correcciones identificadas durante toda esta reconstrucción de decks.",
+    "dato_extra": "Escribir la sección de métodos estadísticos ANTES de tener todos los resultados finales, como ejercicio de planificación, es una práctica recomendada que ayuda a evitar decisiones estadísticas post-hoc que podrían sesgar la interpretación —aunque los números finales de esta sección específica del semillero se completarán una vez los datos reales estén disponibles.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qa_047"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_050",
+    "deck": "analitica",
+    "nivel": 5,
+    "tipo": "diseno_experimental",
+    "area": "experimento_interferentes",
+    "pregunta": "Diseña el experimento que cuantificaría específicamente cuánto contribuyen los fitoesteroles co-extraídos (no diosgenina) a la señal del ensayo Baccou en el material real del semillero, usando recursos accesibles.",
+    "respuesta_modelo": "Diseño de dos etapas: primera etapa, purificación parcial por polaridad diferencial —tomar el extracto crudo de DCM tras hidrólisis de una muestra de D. rotundata (con señal Baccou fuerte confirmada), y someterlo a una separación simple por cromatografía en columna abierta de sílica gel, usando un gradiente de solventes de polaridad creciente (por ejemplo, comenzando con hexano puro y aumentando gradualmente la proporción de acetato de etilo), recolectando fracciones separadas según su polaridad de elución. Dado que los fitoesteroles y la diosgenina tienen polaridades ligeramente distintas (aunque similares, ambos son esteroides con un solo grupo -OH), es razonable esperar que, aunque no se logre una separación perfecta con esta técnica simple, SÍ pueda lograrse un enriquecimiento parcial diferencial entre fracciones —algunas fracciones más ricas relativamente en diosgenina, otras más ricas relativamente en fitoesteroles acompañantes. Segunda etapa, correr el ensayo Baccou sobre cada fracción recolectada por separado, y comparar el patrón de señal a 430nm entre fracciones contra el patrón esperado si se tuviera acceso a TLC comparativa de las mismas fracciones (usando el protocolo de TLC ya diseñado en tarjetas anteriores) para verificar cualitativamente qué fracciones contienen predominantemente diosgenina (por comparación de Rf con fenogreco procesado como referencia) versus qué fracciones contienen predominantemente otros esteroles. Si las fracciones identificadas por TLC como 'más ricas en diosgenina' muestran proporcionalmente más señal Baccou por unidad de masa que las fracciones identificadas como 'más ricas en otros fitoesteroles', eso confirmaría cuantitativamente que la señal Baccou está genuinamente dominada por diosgenina en el material del semillero, en vez de estar sustancialmente distorsionada por interferentes —o, si el patrón es el contrario, cuantificaría aproximadamente cuánta de la señal total observada en el extracto crudo sin fraccionar corresponde probablemente a interferentes no-diosgenina.",
+    "hint": "Combina dos técnicas ya diseñadas en tarjetas anteriores (cromatografía en columna para separar parcialmente por polaridad, y TLC para identificar cualitativamente qué hay en cada fracción) para responder cuantitativamente la pregunta de contribución de interferentes.",
+    "conexion_protocolo": "Este experimento, aunque ambicioso en tiempo de laboratorio, respondería directamente la limitación de especificidad más citada del ensayo Baccou a lo largo de toda esta reconstrucción de decks.",
+    "dato_extra": "La cromatografía en columna abierta de sílica gel, aunque menos precisa que HPLC preparativa, sigue siendo una técnica de separación completamente viable y accesible en un laboratorio de pregrado bien equipado, y ha sido la base de la purificación de productos naturales durante décadas antes de la disponibilidad generalizada de HPLC.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": false,
+    "prerequisito": [
+      "dio_qa_011"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_051",
+    "deck": "analitica",
+    "nivel": 5,
+    "tipo": "abierta",
+    "area": "mejoras_diseno",
+    "pregunta": "Evalúa el diseño experimental actual del semillero (dos especies × dos tratamientos de antipardeamiento × tres réplicas analíticas) y propón mejoras estadísticas concretas, considerando que el número de tubérculos biológicos disponibles podría ser limitado.",
+    "respuesta_modelo": "El diseño actual, tal como está estructurado, mezcla dos comparaciones de naturaleza estadística muy distinta (entre especies, probablemente de efecto grande; entre tratamientos de antipardeamiento, probablemente de efecto más sutil) bajo el mismo n=3, lo cual —como se estableció en tarjetas anteriores— resulta en niveles de confianza muy desiguales entre ambas comparaciones sin que el diseño actual lo distinga explícitamente. Una mejora estadística concreta, sin necesariamente aumentar drásticamente el número total de tubérculos procesados, sería reestructurar el diseño como un diseño factorial explícito de 2×2 (especie × tratamiento antipardeamiento) con réplicas biológicas suficientes para poder estimar formalmente, mediante ANOVA de dos factores, tanto los efectos principales de cada factor como su posible INTERACCIÓN —es decir, si el efecto del antipardeamiento es distinto en D. rotundata que en D. alata, una pregunta que el diseño actual, analizado como dos comparaciones separadas, no puede responder directamente. Con recursos limitados de tubérculos, una alternativa más eficiente sería priorizar réplicas biológicas hacia la comparación de mayor interés científico actual (especies) y tratar la comparación de tratamientos de antipardeamiento explícitamente como un análisis secundario y exploratorio con menor n, en vez de dar a ambas comparaciones el mismo peso de diseño y n como si tuvieran la misma importancia o el mismo tamaño de efecto esperado. Otra mejora, si los recursos lo permiten en fases futuras, sería un diseño pareado parcial —usando SECCIONES del mismo tubérculo individual para comparar tratamientos (por ejemplo, dividir un tubérculo en dos mitades, tratando una con antipardeamiento y la otra sin él), lo cual, según lo aprendido de De Winter 2013 sobre el mayor poder de diseños pareados con correlación intra-par alta, podría mejorar sustancialmente el poder estadístico de la comparación de tratamientos específicamente, sin necesitar aumentar dramáticamente el número total de tubérculos usados.",
+    "hint": "Piensa en dos direcciones de mejora: reestructurar como diseño factorial formal para capturar interacciones, y considerar un diseño pareado (mismo tubérculo dividido) específicamente para la comparación de tratamientos, que podría necesitar menos recursos nuevos que aumentar n uniformemente.",
+    "conexion_protocolo": "Esta reestructuración factorial, combinada con la posibilidad de diseño pareado para el factor de tratamiento, representa la evolución natural del diseño actual del semillero hacia mayor rigor estadístico sin necesariamente requerir recursos de campo desproporcionadamente mayores.",
+    "dato_extra": "El diseño pareado (mismo tubérculo dividido en dos tratamientos) es una estrategia clásica para mejorar poder estadístico cuando la variabilidad biológica entre individuos es grande comparada con el efecto de interés —exactamente la situación del semillero dada la enorme variabilidad intraespecífica ya documentada por Niño 2007.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": false,
+    "prerequisito": [
+      "dio_qa_045"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_052",
+    "deck": "analitica",
+    "nivel": 5,
+    "tipo": "abierta",
+    "area": "estandar_referencia_interno",
+    "pregunta": "Propón cómo establecer un 'estándar de referencia interno' del propio semillero —no un estándar certificado externo, sino un material de referencia interno consistente— para el IC, cuando no se tiene diosgenina pura disponible.",
+    "respuesta_modelo": "La estrategia consiste en seleccionar y caracterizar exhaustivamente UN lote grande y homogéneo de material de referencia interno —por ejemplo, procesar una cantidad considerable de fenogreco comercial (fuente conocida y consistente de diosgenina, aunque de otra especie) siguiendo exactamente el protocolo del semillero, en una única sesión grande, y dividir el polvo resultante en muchas alícuotas idénticas selladas individualmente y almacenadas en condiciones óptimas (-20°C, protegidas de luz y humedad) para uso a lo largo de meses o años de trabajo futuro del semillero. Este material de referencia interno, aunque no tenga un valor de concentración absoluta certificado externamente, tiene la ventaja crucial de dar SIEMPRE la misma composición real subyacente en cada alícuota (al provenir de un único lote grande homogéneo), permitiendo usarlo como control positivo consistente en cada sesión de derivatización —no solo cualitativamente ('¿dio señal fuerte?') como se usa actualmente el control de fenogreco, sino CUANTITATIVAMENTE, registrando el IC exacto de este material de referencia en cada sesión a lo largo del tiempo. Si el IC de este material de referencia interno se mantiene razonablemente estable (dentro de un RSD aceptable) a través de múltiples sesiones distintas, meses o incluso años apar, eso demuestra que el método completo (reactivo, técnica, instrumento) mantiene reproducibilidad temporal consistente —y cualquier desviación notable del IC de este material de referencia en una sesión particular podría servir como una alerta temprana de que algo cambió en el sistema analítico esa sesión específica (reactivo mal preparado, instrumento descalibrado, etc.), incluso antes de evaluar las muestras reales de esa sesión. Esta estrategia no resuelve el problema de especificidad hacia diosgenina exactamente, pero sí resuelve un problema distinto y valioso: la trazabilidad y consistencia temporal del método a lo largo de la vida útil del proyecto del semillero.",
+    "hint": "La clave es que un 'estándar interno del semillero' no necesita valor de concentración certificado externamente para ser útil — necesita ser un material HOMOGÉNEO Y CONSISTENTE que sirva como referencia de comparación entre sesiones distintas a lo largo del tiempo.",
+    "conexion_protocolo": "Este material de referencia interno complementaría, sin sustituir, el control positivo de fenogreco cualitativo ya usado en el protocolo, añadiendo una dimensión cuantitativa de seguimiento temporal de la consistencia del método.",
+    "dato_extra": "Muchos laboratorios de investigación con recursos limitados, sin acceso rutinario a estándares certificados costosos, desarrollan exactamente este tipo de 'material de referencia interno propio' como práctica estándar para monitorear consistencia metodológica a través del tiempo, incluso sin poder afirmar valores de concentración absolutos certificados.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qa_020"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_053",
+    "deck": "analitica",
+    "nivel": 5,
+    "tipo": "caso_problema",
+    "area": "revision_articulo",
+    "pregunta": "Eres revisor de un artículo enviado por otro grupo de investigación que usa solo el IC Baccou (sin ningún índice complementario, sin estándar, sin discusión de limitaciones) para concluir que 'D. rotundata colombiana es rica en diosgenina'. Escribe los comentarios críticos principales que enviarías a los autores.",
+    "respuesta_modelo": "Comentario principal sobre la afirmación central: el título y las conclusiones del manuscrito usan 'rica en diosgenina' como afirmación cuantitativa específica, pero la metodología descrita (únicamente ensayo colorimétrico Baccou, sin estándar certificado, sin validación cruzada con ningún método más específico) no respalda una afirmación tan específica sobre el compuesto exacto. Recomiendo que los autores reformulen hacia 'perfilaje colorimétrico sugiere presencia de sapogeninas esteroidales con reactividad similar a diosgenina', un lenguaje que describe con precisión lo que el método realmente puede respaldar. Comentario sobre especificidad: el manuscrito no menciona ni discute la conocida interferencia de fitoesteroles co-extraídos con el reactivo de Baccou, documentada extensamente en la literatura (Le Bot 2022, entre otros) —esta omisión es una falla metodológica significativa que debe corregirse, ya sea con un experimento adicional de discriminación (aunque sea aproximado, como TLC simple) o al menos con una discusión honesta de esta limitación en la sección de discusión. Comentario sobre ausencia de líneas de evidencia complementarias: el manuscrito depende de un único índice sin ninguna corroboración independiente —recomiendo fuertemente que los autores incorporen al menos un índice adicional con mecanismo distinto (por ejemplo, un índice espumante diferenciado por pH, de bajo costo y fácil implementación) antes de presentar conclusiones tan definitivas basadas en una sola línea de evidencia. Comentario estadístico: el tamaño de muestra no está claramente especificado en el resumen —si es pequeño (n<5 por grupo), los autores deben justificar explícitamente su elección de test estadístico a la luz de la literatura metodológica reciente sobre pruebas con muestras extremadamente pequeñas, y reportar tamaño de efecto además de significancia. Comentario positivo: el material colombiano estudiado es de interés genuino y poco representado en la literatura internacional existente sobre Dioscorea, y con las correcciones metodológicas señaladas, el trabajo podría constituir una contribución válida como estudio de perfilaje preliminar.",
+    "hint": "Organiza tus comentarios de crítico exactamente como lo harías para el propio semillero: cuestiona la palabra 'diosgenina' específica sin especificidad demostrada, la ausencia de líneas de evidencia complementarias, y el rigor estadístico — pero termina reconociendo el valor genuino del material estudiado.",
+    "conexion_protocolo": "Este ejercicio de revisión crítica externa entrena exactamente la misma disciplina de evaluación que el semillero debería aplicar a su PROPIO trabajo antes de someterlo a revisión real, anticipando objeciones antes de que un revisor externo las plantee.",
+    "dato_extra": "Practicar la revisión crítica de trabajo AJENO con el mismo rigor que se aplicaría al trabajo propio es un ejercicio pedagógico valioso porque es más fácil identificar debilidades metodológicas en el trabajo de otros que en el propio, y esa habilidad de crítica externa, una vez desarrollada, se vuelve más fácil de aplicar retrospectivamente al trabajo propio también.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qa_034",
+      "dio_qa_047"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_054",
+    "deck": "analitica",
+    "nivel": 5,
+    "tipo": "diseno_experimental",
+    "area": "hptlc_adaptado",
+    "pregunta": "Diseña el protocolo completo y detallado de HPTLC adaptado a los recursos de la UIS, usando como referencia el método de Lebot 2019 pero ajustado explícitamente a lo que un laboratorio de pregrado colombiano probablemente tiene disponible, incluyendo alternativas si algún reactivo específico no está accesible.",
+    "respuesta_modelo": "Protocolo adaptado con alternativas explícitas: (1) Placas — usar placas de gel de sílice 60 F254 comerciales estándar (ampliamente disponibles de proveedores químicos generales, no requieren ser las placas HPTLC de alta resolución específicas que usó Lebot, aceptando menor resolución a cambio de mayor accesibilidad). (2) Extracción — macerar 200mg de polvo seco en 5mL de metanol durante toda la noche con agitación suave (protocolo simple, sin equipo especializado). (3) Aplicación de muestra — usar capilares de vidrio simples o micropipetas para aplicar spots pequeños y concentrados en la línea base de la placa, si no se dispone de aplicador automático de HPTLC (alternativa accesible a la aplicación automatizada de precisión que usa HPTLC profesional). (4) Fase móvil — replicar cloroformo:metanol:agua 26:8:1; SI el cloroformo no está disponible o su manejo presenta restricciones de seguridad en el laboratorio de la UIS, una alternativa razonable sería diclorometano:metanol:agua en proporción similar, reconociendo que esto podría alterar ligeramente los valores de Rf obtenidos respecto a la referencia de Lebot, por lo que la comparación debería hacerse principalmente entre las propias muestras del semillero corridas en la misma placa, no directamente contra los Rf publicados por Lebot. (5) Desarrollo — cámara de desarrollo saturada con la fase móvil, placa desarrollada hasta 8cm desde el punto de aplicación. (6) Derivatización — el mismo reactivo de anisaldehído-H₂SO₄ ya usado en el ensayo Baccou en solución, rociado sobre la placa seca y calentado brevemente en plancha o estufa a ~100°C. (7) Documentación — fotografía estandarizada bajo luz visible con escala de referencia, y si se dispone de lámpara UV portátil (equipo relativamente accesible y económico), documentación adicional bajo 254nm y 366nm. (8) Análisis — cálculo de Rf para cada banda visible, comparación de patrones entre D. rotundata y D. alata corridas en la misma placa el mismo día, con fenogreco procesado igual como referencia positiva de posición esperada aproximada para compuestos con diosgenina.",
+    "hint": "Para cada paso del protocolo original de Lebot, identifica si la UIS probablemente tiene el equipo exacto o necesita una alternativa razonable, y sé explícito sobre qué compromiso de resolución implica cada alternativa.",
+    "conexion_protocolo": "Este protocolo detallado y adaptado es directamente ejecutable por el semillero como la mejora analítica de mayor prioridad identificada a lo largo de toda esta reconstrucción del deck de química analítica.",
+    "dato_extra": "La disposición a aceptar alternativas de menor resolución (placas comerciales estándar en vez de HPTLC profesional, DCM en vez de cloroformo si es necesario) sin abandonar el experimento por completo, es exactamente el tipo de pragmatismo metodológico que distingue la investigación productiva con recursos limitados de la parálisis por perfeccionismo inalcanzable.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qa_040",
+      "dio_qa_048"
+    ],
+    "desbloquea": []
+  },
+  {
+    "id": "dio_qa_055",
+    "deck": "analitica",
+    "nivel": 5,
+    "tipo": "diseno_experimental",
+    "area": "diseno_poster",
+    "pregunta": "Si los resultados del semillero van a presentarse en un congreso científico, diseña la estructura completa del póster, incluyendo qué elementos analíticos específicos deberían destacarse dado todo lo revisado en la reconstrucción de este deck.",
+    "respuesta_modelo": "Estructura del póster: Título — evitar la palabra 'diosgenina' de forma tan directa como podría sugerir cuantificación absoluta; preferir algo como 'Perfilaje diferencial de sapogeninas esteroidales en Dioscorea colombiana: un enfoque de múltiples índices'. Sección de Hipótesis — presentar explícitamente la controversia D. alata (Lebot vs. Hata) como motivación científica del estudio, posicionando el trabajo del semillero como una contribución específica a resolver esa pregunta abierta en la literatura, no solo como perfilaje descriptivo aislado. Sección de Métodos — resumen visual de los tres índices convergentes (IC, IS diferenciado, FGL) con un diagrama simple mostrando qué mide cada uno y sus limitaciones complementarias, más una nota explícita y visible de que el análisis estadístico usa t-test (no Wilcoxon) con justificación metodológica breve citada. Sección de Resultados — presentar los tres índices en un panel gráfico único (boxplot o similar) permitiendo ver de un vistazo si convergen en la misma dirección entre especies, con el tamaño de efecto (Cohen's D) reportado explícitamente junto a cualquier p-valor, no solo el p-valor aislado. Si el resultado de D. alata muestra cualquier señal por encima del blanco (incluso pequeña), destacarla visualmente como hallazgo potencialmente relevante para la controversia Lebot-Hata, en vez de simplemente reportarla como 'no significativa' sin contexto. Sección de Limitaciones — un recuadro visible y honesto (no escondido en letra pequeña) reconociendo: ausencia de estándar certificado, n=3 con las implicaciones de poder estadístico ya discutidas, y la naturaleza comparativa (no cuantificación absoluta) del IC. Sección de Trabajo Futuro — mencionar explícitamente los próximos pasos identificados durante esta reconstrucción: TLC como cuarto índice, verificación empírica de tiempo de hidrólisis (2h vs 4h), y seguimiento específico de cualquier señal residual en D. alata como pista para la controversia internacional. Este diseño de póster comunica tanto los hallazgos como el rigor metodológico del semillero, sin sobre-vender las conclusiones más allá de lo que los datos permiten defender.",
+    "hint": "Estructura el póster para que cada sección refleje una lección específica aprendida durante esta reconstrucción: el título evita sobreclamar, los métodos muestran la triangulación de tres índices, los resultados incluyen tamaño de efecto no solo p-valor, y las limitaciones son visibles, no escondidas.",
+    "conexion_protocolo": "Este diseño de póster es la culminación práctica y comunicable de absolutamente todo el trabajo de reconstrucción de decks FQ, BQ y QA completado hasta este punto — traduce el rigor metodológico interno en una presentación pública defendible.",
+    "dato_extra": "Un póster científico que reconoce explícitamente sus propias limitaciones metodológicas, en vez de esconderlas, generalmente genera más credibilidad y preguntas constructivas por parte de evaluadores experimentados que uno que presenta conclusiones sin ninguna sombra de duda —los evaluadores experimentados suelen valorar más la honestidad metodológica que la aparente perfección de los resultados.",
+    "proyecto_origen": "semillero_diosgenina_2026",
+    "generalizable": true,
+    "prerequisito": [
+      "dio_qa_049",
+      "dio_qa_053"
+    ],
+    "desbloquea": []
+  }
+]
